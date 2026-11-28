@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-11-28T06:37:52.682Z",
+  "lastUpdate": "2026-11-28T15:58:49.742Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4066,
   "emails": {
-    "email1": 1539,
+    "email1": 1555,
     "email2": 66,
     "email3": 0,
-    "total": 1605
+    "total": 1621
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 16
     }
   ],
   "monthly": [
@@ -160,10 +160,10 @@
     },
     {
       "month": "2026-11",
-      "email1": 1434,
+      "email1": 1450,
       "email2": 65,
       "email3": 0,
-      "total": 1499
+      "total": 1515
     }
   ],
   "topNeighborhoods": [
@@ -218,134 +218,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Dona Vitamina",
+      "name": "ROPERTO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "DUAS TEREZAS",
+      "name": "GALETO DI PAOLO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "DUE CUOCHI CUCINA",
+      "name": "PIPO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "Danielle Andrade Sweet & Cake",
+      "name": "Caf├â┬® Mesti├â┬ºo",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "Fleur de Sucre P├â┬ótisserie",
+      "name": "SOZAI JAPANESE DELI",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "IL BARISTA CAF├â┬ëS ESPECIAIS",
+      "name": "TAMMY MONTAGNA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "INSALATA",
+      "name": "FOGO DE CH├â┬âO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "L'amiti├â┬® Bistrot Parisiense",
+      "name": "FEED",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "La Piadina Cucina Italiana",
+      "name": "TORDESILHAS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "MAULI BOWLS",
+      "name": "NICE TO MEAT U",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "Quintal do Espeto",
+      "name": "TAPIOCA DA DINDA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     },
     {
-      "name": "Tartuferia San Paolo",
+      "name": "NELLO`S",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-27"
+      "date1": "2026-11-28"
     }
   ],
   "funnel": {
     "leads": 4066,
-    "email1": 1539,
+    "email1": 1555,
     "email2": 66,
     "email3": 0,
     "responded": 8
   },
   "week": {
-    "leads": 393,
+    "leads": 409,
     "emails": {
-      "email1": 393,
+      "email1": 409,
       "email2": 0,
       "email3": 0,
-      "total": 393,
+      "total": 409,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1434,
+    "leads": 1450,
     "emails": {
-      "email1": 1434,
+      "email1": 1450,
       "email2": 65,
       "email3": 0,
-      "total": 1499,
+      "total": 1515,
       "responses": 2
     }
   },
   "year": {
-    "leads": 1540,
+    "leads": 1556,
     "emails": {
-      "email1": 1539,
+      "email1": 1555,
       "email2": 66,
       "email3": 0,
-      "total": 1605,
+      "total": 1621,
       "responses": 8
     }
   },
   "sinceBeginning": {
     "leads": 4066,
     "emails": {
-      "email1": 1539,
+      "email1": 1555,
       "email2": 66,
       "email3": 0,
-      "total": 1605
+      "total": 1621
     },
     "responses": 8,
     "whatsapp": 262,
@@ -355,7 +355,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 425,
+      "email1": 441,
       "responded": 0
     },
     {
