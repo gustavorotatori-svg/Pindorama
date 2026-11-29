@@ -13068,9 +13068,10 @@
     "phone": "3881-8110 / 99221-2525 WEVERTON",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "FARABBUD",
@@ -13124,9 +13125,10 @@
     "phone": "11 2872-1289 ESCRITORIO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "MANTEIGARIA LISBOA",
@@ -13138,9 +13140,10 @@
     "phone": "11 3062-4913 / (11) 3032-2229 / 19 998158984 VITOR",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "TENDALL GRILL",
@@ -13166,9 +13169,10 @@
     "phone": "3085-3873/ 2594-3873 / 11 996583357 Zupa/ 11 977427896 ROGER",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "CRISTALLO",
@@ -13180,9 +13184,10 @@
     "phone": "940773611",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "Cervejaria Patriarca",
@@ -13194,9 +13199,10 @@
     "phone": "3816-2280",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "COCO BAMBU",
@@ -13222,9 +13228,10 @@
     "phone": "3328-8799 / 3063-0522",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "PADARIA DA ESQUINA",
@@ -13236,9 +13243,10 @@
     "phone": "11 3167-6489 WHATS",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "Pizzeria Piarello Perdizes SP",
@@ -13278,9 +13286,10 @@
     "phone": "(11) 96193-6151 LOJA / 953538742 JULIUS",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "Salada Grill Comida Brasileira",
@@ -13306,9 +13315,10 @@
     "phone": "11 3061-2010",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "TARTELIER",
@@ -13320,9 +13330,10 @@
     "phone": "(11) 3459-2996 / 2577-0020 MKT",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "LANCHONETE SALSICH├â┬âO",
@@ -13348,9 +13359,10 @@
     "phone": "3885-7601",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "LOUP",
@@ -13362,9 +13374,10 @@
     "phone": "3078-1089/0484",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "IKKOUSHA",
@@ -13376,9 +13389,10 @@
     "phone": "3132-6033/ 3133-6033 // 11 94130-8386",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "SURI CEVICHE BAR",
@@ -13390,9 +13404,10 @@
     "phone": "3034-1451 / 3034-1763 / 1198983-1468",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "SUSHI ISAO",
@@ -13474,9 +13489,10 @@
     "phone": "11 2359-8141 / 3062-9797",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-11-29"
   },
   {
     "name": "Vila Tupiniquim",
