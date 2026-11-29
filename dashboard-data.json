@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-28T22:27:17.237Z",
+  "lastUpdate": "2026-11-29T03:30:54.849Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4066,
   "emails": {
@@ -15,10 +15,6 @@
   "responses": 8,
   "pending": 543,
   "daily": [
-    {
-      "date": "2026-10-30",
-      "count": 100
-    },
     {
       "date": "2026-10-31",
       "count": 0
@@ -134,6 +130,10 @@
     {
       "date": "2026-11-28",
       "count": 16
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "monthly": [
@@ -310,12 +310,12 @@
     "responded": 8
   },
   "week": {
-    "leads": 409,
+    "leads": 400,
     "emails": {
-      "email1": 409,
+      "email1": 400,
       "email2": 0,
       "email3": 0,
-      "total": 409,
+      "total": 400,
       "responses": 0
     }
   },
