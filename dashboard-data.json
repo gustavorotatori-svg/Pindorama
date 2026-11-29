@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-11-29T03:30:54.849Z",
+  "lastUpdate": "2026-11-29T12:59:19.736Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4066,
   "emails": {
-    "email1": 1555,
+    "email1": 1638,
     "email2": 66,
     "email3": 0,
-    "total": 1621
+    "total": 1704
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 0
+      "count": 83
     }
   ],
   "monthly": [
@@ -160,10 +160,10 @@
     },
     {
       "month": "2026-11",
-      "email1": 1450,
+      "email1": 1533,
       "email2": 65,
       "email3": 0,
-      "total": 1515
+      "total": 1598
     }
   ],
   "topNeighborhoods": [
@@ -218,134 +218,134 @@
   ],
   "recentLeads": [
     {
-      "name": "ROPERTO",
+      "name": "Fo├î┬érma de Pudim",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "GALETO DI PAOLO",
+      "name": "NOU",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "PIPO",
+      "name": "UM COFFE CO.",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "Caf├â┬® Mesti├â┬ºo",
+      "name": "DAVVERO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "SOZAI JAPANESE DELI",
+      "name": "LOW BBQ",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "TAMMY MONTAGNA",
+      "name": "Albero dei Gelati Brasil",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "FOGO DE CH├â┬âO",
+      "name": "Doce Arte",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "FEED",
+      "name": "Condimento",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "TORDESILHAS",
+      "name": "Caf├â┬® Journal",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "NICE TO MEAT U",
+      "name": "TOT├â┬ô",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "TAPIOCA DA DINDA",
+      "name": "Deveras Pizza",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     },
     {
-      "name": "NELLO`S",
+      "name": "DAMP SORVETES",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-28"
+      "date1": "2026-11-29"
     }
   ],
   "funnel": {
     "leads": 4066,
-    "email1": 1555,
+    "email1": 1638,
     "email2": 66,
     "email3": 0,
     "responded": 8
   },
   "week": {
-    "leads": 400,
+    "leads": 483,
     "emails": {
-      "email1": 400,
+      "email1": 483,
       "email2": 0,
       "email3": 0,
-      "total": 400,
+      "total": 483,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1450,
+    "leads": 1533,
     "emails": {
-      "email1": 1450,
+      "email1": 1533,
       "email2": 65,
       "email3": 0,
-      "total": 1515,
+      "total": 1598,
       "responses": 2
     }
   },
   "year": {
-    "leads": 1556,
+    "leads": 1639,
     "emails": {
-      "email1": 1555,
+      "email1": 1638,
       "email2": 66,
       "email3": 0,
-      "total": 1621,
+      "total": 1704,
       "responses": 8
     }
   },
   "sinceBeginning": {
     "leads": 4066,
     "emails": {
-      "email1": 1555,
+      "email1": 1638,
       "email2": 66,
       "email3": 0,
-      "total": 1621
+      "total": 1704
     },
     "responses": 8,
     "whatsapp": 262,
@@ -355,7 +355,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 441,
+      "email1": 524,
       "responded": 0
     },
     {
