@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-11-29T12:59:19.736Z",
+  "lastUpdate": "2026-11-29T21:15:18.290Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4066,
   "emails": {
-    "email1": 1638,
+    "email1": 1654,
     "email2": 66,
     "email3": 0,
-    "total": 1704
+    "total": 1720
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 83
+      "count": 99
     }
   ],
   "monthly": [
@@ -160,10 +160,10 @@
     },
     {
       "month": "2026-11",
-      "email1": 1533,
+      "email1": 1549,
       "email2": 65,
       "email3": 0,
-      "total": 1598
+      "total": 1614
     }
   ],
   "topNeighborhoods": [
@@ -304,48 +304,48 @@
   ],
   "funnel": {
     "leads": 4066,
-    "email1": 1638,
+    "email1": 1654,
     "email2": 66,
     "email3": 0,
     "responded": 8
   },
   "week": {
-    "leads": 483,
+    "leads": 499,
     "emails": {
-      "email1": 483,
+      "email1": 499,
       "email2": 0,
       "email3": 0,
-      "total": 483,
+      "total": 499,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1533,
+    "leads": 1549,
     "emails": {
-      "email1": 1533,
+      "email1": 1549,
       "email2": 65,
       "email3": 0,
-      "total": 1598,
+      "total": 1614,
       "responses": 2
     }
   },
   "year": {
-    "leads": 1639,
+    "leads": 1655,
     "emails": {
-      "email1": 1638,
+      "email1": 1654,
       "email2": 66,
       "email3": 0,
-      "total": 1704,
+      "total": 1720,
       "responses": 8
     }
   },
   "sinceBeginning": {
     "leads": 4066,
     "emails": {
-      "email1": 1638,
+      "email1": 1654,
       "email2": 66,
       "email3": 0,
-      "total": 1704
+      "total": 1720
     },
     "responses": 8,
     "whatsapp": 262,
@@ -355,7 +355,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 524,
+      "email1": 540,
       "responded": 0
     },
     {
