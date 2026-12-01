@@ -9956,7 +9956,10 @@
     "email2": false,
     "targetProfile": "C/D",
     "email3": false,
-    "date1": "2026-11-27"
+    "date1": "2026-11-27",
+    "invalidEmail": true,
+    "invalidEmailReason": "domain_without_mx",
+    "invalidEmailDate": "2026-12-01"
   },
   {
     "name": "VARAL 87",
@@ -16618,8 +16621,9 @@
     "phone": "11 2538-7494",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BAR DO BIU",
@@ -16670,8 +16674,9 @@
     "phone": "11 2769-7348  / 1198911-6830 LOJA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Burger Makers",
@@ -16683,8 +16688,9 @@
     "phone": "11 22290790 WPP/ 1195657-2113 Marcelo",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "URBE CAFE├î┬ü",
@@ -16696,8 +16702,9 @@
     "phone": "(11) 99344-8165 / 11 989075715 Rogerio / 11 966026310 Fabio",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PINOCCHIO CUCINA",
@@ -16709,8 +16716,9 @@
     "phone": "11 970833552  / 11 99766-9222 GISA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Hinode",
@@ -16800,8 +16808,9 @@
     "phone": "11 27764100 / 11 26742445 DELIVERY",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Mr. Mill's Burger",
@@ -16826,8 +16835,9 @@
     "phone": "11 3598-9622/ 11 5555-9458 ESCRITORIO / 11 913076559 Karina  /  11 98050-5157 ADRIANA / 11 50491503 ME",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "REPUBLIQUE DU CAFE├î┬ü",
@@ -16852,8 +16862,9 @@
     "phone": "11 3648-5898 / 11 3647-9797 do mkt / 1198393-0102 passa da patria / 1196430-0118 alto da lapa /",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Kyodo Temaki House",
@@ -16946,8 +16957,9 @@
     "phone": "(11) 3035-6268 /  (11) 98691-0215 / 1194507-3118",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Benza Restaurante",
@@ -17138,8 +17150,9 @@
     "phone": "11 3078-2900",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Picanharia dos Amigos",
@@ -17151,8 +17164,9 @@
     "phone": "(11) 36454586 / 5062-4242 / 96223-0544 DIEGO /  11 965002047 DANIEL / 11964737685 PAULO / 11 97578-1381 ARTHUR",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Shihoma Pasta Fresca",
@@ -17203,8 +17217,9 @@
     "phone": "11 3065-5560",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "KURO",
@@ -17258,8 +17273,9 @@
     "phone": "11 3085 5037 TEM WHATS",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "THE BEAR BURGER",
@@ -17271,8 +17287,9 @@
     "phone": "4114-5962 / 11 98896-4972 BRUNO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Ruvi's Hamburgueria",
@@ -17297,8 +17314,9 @@
     "phone": "11 23066000 / 11 950235398 SAMANTA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Komei Restaurante",
@@ -17310,8 +17328,9 @@
     "phone": "11 26883783 WPP",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CONFEITARIA MARILIA ZYLBERSZTAJN",
@@ -17323,8 +17342,9 @@
     "phone": "(11) 4301-6003/ 1196570-0094",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BELLATUCCI CAF├â┬ë",
@@ -17362,8 +17382,9 @@
     "phone": "11 5575-1900 tem wpp",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Padaria Piriquito",
@@ -17388,8 +17409,9 @@
     "phone": "11 97227-6336 / 1193060-2515 / 1197213-6290 Anabella",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Churrascaria e Pizzaria S├â┬úo Judas Tadeu Penha",
@@ -17414,8 +17436,9 @@
     "phone": "1123739258 wpp",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "ANDIAMO RISTORANTE",
@@ -17427,8 +17450,9 @@
     "phone": "11 5561 3682  / 11 5543-7076 LIGAR NESSE / 11 5535-7052",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "L'entrec├â┬┤te d'Olivier",
@@ -17440,8 +17464,9 @@
     "phone": "011 3034-3308 ESCRITORIO /  11 3034-5324  / 11 3034-4808",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "L'entrec├â┬┤te d'Olivier",
@@ -17505,8 +17530,9 @@
     "phone": "21 99936-7135 visto 02/12",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Las Chicas",
@@ -17518,8 +17544,9 @@
     "phone": "11 3063-0533 / 11 3063-4468 ESCRITORIO / 11994353950 DELIVERY /  11 98668.3220 CAROLINA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PAULO LANCHES",
@@ -17557,8 +17584,9 @@
     "phone": "11 27691247 / 11 41134995",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "York Burguer Shop",
@@ -17661,8 +17689,9 @@
     "phone": "11 37144981 / 11  983520861",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "AGELLO CUCINA",
@@ -17674,8 +17703,9 @@
     "phone": "11 5096 2979 / 11 968571265 / 11 997035289",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "ARIZONA P├â┬âES",
@@ -17713,8 +17743,9 @@
     "phone": "11 3873-0150 / 11 976353626",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "GON-GON Sushi Bar",
@@ -17778,8 +17809,9 @@
     "phone": "11 5054-9999  / 11 38469695",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CASA B├â┬ÜLGARA",
@@ -17804,8 +17836,9 @@
     "phone": "11 3288-2573 wpp",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "LA TAMBOUILLE",
@@ -17817,8 +17850,9 @@
     "phone": "11 3079-6277 RAMAL 209 / 3079-6276  / reservas  11 30796277",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Empo├î┬ürio Coisas de Minas",
@@ -17830,8 +17864,9 @@
     "phone": "11-4226-3147 unidade s├â┬úo Caetano / 11-99893-7850 JULIANO / 11 26399137",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "NEW YORK GASTROBAR",
@@ -17856,8 +17891,9 @@
     "phone": "11 3615 2121",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "MUSEO VERONICA",
@@ -17882,8 +17918,9 @@
     "phone": "(11) 2774-1888 / 11 3384-5818 / (11) 966247882 DELIVERY / 11 933809900 / 11 966247882 ELISANGELA",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CORT├â┬ëS",
@@ -17895,8 +17932,9 @@
     "phone": "11 3024-4301 / 11 3474-6030 / 11 35767200",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PACE E BENE PADARIA ARTESANAL",
@@ -17921,8 +17959,9 @@
     "phone": "11 3672-6014 wpp / 1196062-7001 Vivian",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PANNI PADARIA ARTESANAL",
@@ -17934,8 +17973,9 @@
     "phone": "(11) 2476-1341 wpp",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Jacques CAF├â┬ë",
@@ -17960,8 +18000,9 @@
     "phone": "11 3082-9969 /  (11) 97196-3718 whats / 11 986514292 THAIS / RENATA 01198457-7093",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "VELHO BURGER",
@@ -17986,8 +18027,9 @@
     "phone": "(011) 2099-3668 /  11 96459-0039 / 1198196-9486 SANDRA DE MIDIAS",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "HIR├â┬ü RAMEN IZAKAYA",
@@ -17999,8 +18041,9 @@
     "phone": "11 30313025",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "MOELA",
@@ -18025,8 +18068,9 @@
     "phone": "11 3284-4854 / 11 913409960",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PUDIM DA BIA OFICIAL",
@@ -18064,8 +18108,9 @@
     "phone": "(11) 3819-6282",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "J.B BURGUER E BARBECUE",
@@ -18116,8 +18161,9 @@
     "phone": "11 24429376 GUARULHOS / 11 37337303 BONFIGLIOLI  / 11 99530-8828 Mari",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "TAPPO TRATTORIA",
@@ -18142,8 +18188,9 @@
     "phone": "113083-6998 / 113060 8586",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "POKER BURGER SP",
@@ -18155,8 +18202,9 @@
     "phone": "(11) 94289-0861 /  11 95317-6555",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Santo Arnulfo Espetos",
@@ -18181,8 +18229,9 @@
     "phone": "(11) 93450.4233 / 3262-0881 WPP",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Vila daLi├î┬ü",
@@ -18194,8 +18243,9 @@
     "phone": "11 2671-3332 WPP",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Violeta Bar e Restaurante",
@@ -18233,8 +18283,9 @@
     "phone": "11 3097-9856 / 11 983083801 /",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BUSY BEE CHOCOLATES",
@@ -18298,8 +18349,9 @@
     "phone": "11 3758-0561/ 11 3168-2720 WPP",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Doceria Mirabella",
@@ -18311,8 +18363,9 @@
     "phone": "11 2941-5966 / 1194720-7193 / 991103917",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "TANUKI SUSHI",
@@ -18324,8 +18377,9 @@
     "phone": "113812-8618 / 113814-3760",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "VISTA CAF├â┬ë",
@@ -18337,8 +18391,9 @@
     "phone": "11 2658-3188 wpp",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CHEF VIVI",
@@ -18350,8 +18405,9 @@
     "phone": "113031-0079 / 9 9888-0064 VIVIANE",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "COMEDORIA GONZALES",
@@ -18402,8 +18458,9 @@
     "phone": "113061-3588 / 11 955777703 RAFAEL",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "TOCCO BURGER",
@@ -18415,8 +18472,9 @@
     "phone": "11 2362-1891     /   11 2872-7273   /  11 98264-7446 RODOLFO DO MKT",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "KOMAH",
@@ -18493,8 +18551,9 @@
     "phone": "11 3853-0954 / 11 973830000 ELINE",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BOLO DE ROLO CORDEL ENCANTADO",
@@ -18506,8 +18565,9 @@
     "phone": "(11) 4179-1543 wpp",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "LA PASTA GIALLA",
@@ -18519,8 +18579,9 @@
     "phone": "11 2361-0410 / 13 98127-6795 cris",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Okazami Sushi Oficial",
@@ -18584,8 +18645,9 @@
     "phone": "112501-4777 / 11932357003 SAMILE / 92 984295715 glauber",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "VILLARES O COSTELLONE",
@@ -18623,8 +18685,9 @@
     "phone": "11 32621654 / 11 50839837 DIRETO / 11 948048426 Schumacher",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "TUY BAR, COCINA",
@@ -18636,8 +18699,9 @@
     "phone": "(11) 3167-7774 DIRETO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CHIMICHURRI PARRILLA",
@@ -18662,8 +18726,9 @@
     "phone": "112672-8800 / 11 93947-7538 Isabel / 11 999150582 RENATA / 11 943094393  SANDRA / 93945 -1447  / 11 943012022",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "CASA EUROPA",
@@ -18675,8 +18740,9 @@
     "phone": "11 3063-5577 / 11 3083-3133 MKT / 11 947287598  / 11 982646546 Guilherme / 1197615-7910 Rafael",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "HOLY CREPE",
@@ -18688,8 +18754,9 @@
     "phone": "PINHEIROS - 11 2640-8447 / SANTO AMARO - 11 94540-1865 / 11 91369-3092 / 11 98209-8458 TOM MKT",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "HALIM",
@@ -18714,8 +18781,9 @@
     "phone": "11 994423517 / 11 99442-3517 Pierri",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Almada Chocolates",
@@ -18727,8 +18795,9 @@
     "phone": "011 2605-5434  / 11 940066154",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "ESTELLA BURGER",
@@ -18779,8 +18848,9 @@
     "phone": "11 959337272  / 1198772-9589 PEDRO",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BADEBEC",
@@ -18792,8 +18862,9 @@
     "phone": "11 5188-2200 escritorio / 11 964707067",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Consulado Mineiro",
@@ -18831,8 +18902,9 @@
     "phone": "11 2308-9499 WPP / 11 94266-5597 Fernanda",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Freddo",
@@ -18844,8 +18916,9 @@
     "phone": "11 3152-6128 / 11 34301866 / 21 99003-4428 Pamela",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "JARDINEIRA GRILL",
@@ -18857,8 +18930,9 @@
     "phone": "11 30480299 /11 981527095",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Kotori",
@@ -18912,8 +18986,9 @@
     "phone": "(11) 3819-4990 / 11 982240244 Sonia / 11 981389309 FATINHA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Terra Brasa",
@@ -18938,8 +19013,9 @@
     "phone": "11 3083-7363 / 11 954462933",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Expresso 1901",
@@ -19003,8 +19079,9 @@
     "phone": "11 3061-2787 / 11 932297676 LOJA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Sushi do Papa",
@@ -19094,8 +19171,9 @@
     "phone": "1198367-0200",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "P├â┬® no Parque",
@@ -19120,8 +19198,9 @@
     "phone": "11 5041-6081 / 11 5096-5357",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Litoral Norte Bar",
@@ -19172,8 +19251,9 @@
     "phone": "11 5523-6366 / 5521-2402 / 5686-0421 / 11987980044 ANDRE / 11957630702",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Tradicional Vila Madalena",
@@ -19185,8 +19265,9 @@
     "phone": "11 3037-7048 / 1199710-1338 JOSELIA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "BANANA JUICE",
@@ -19224,8 +19305,9 @@
     "phone": "11 3735 2651  / 1195386-2614 GUILHERME PROP",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Flor do Para├â┬¡so",
@@ -19250,8 +19332,9 @@
     "phone": "11 5524-7921 / 5687-0998",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "Mule Mule",
@@ -19263,8 +19346,9 @@
     "phone": "(11) 3614-9098 / 1197612-2498 bruna",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "HAMBURGUERIA SP",
@@ -19354,8 +19438,9 @@
     "phone": "11 3289-3111",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "PITA KEBAB",
@@ -19406,8 +19491,9 @@
     "phone": "(11) 2609-5060 / 11 2609.5057 /  11 996583096 EVENTOS",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "MIMO",
@@ -19512,8 +19598,9 @@
     "phone": "3825-0917 /   3040-0391 //  3030-0390 / (11) 3552-3150 / 11 95916-5678 ANDRESSA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-01"
   },
   {
     "name": "RUBAIYAT",
