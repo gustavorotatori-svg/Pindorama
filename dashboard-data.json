@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-01T01:44:21.326Z",
+  "lastUpdate": "2026-12-02T01:58:53.953Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4066,
   "emails": {
-    "email1": 1754,
+    "email1": 1838,
     "email2": 66,
     "email3": 0,
-    "total": 1820
+    "total": 1904
   },
   "whatsapp": {
     "today": 0,
@@ -15,10 +15,6 @@
   "responses": 8,
   "pending": 543,
   "daily": [
-    {
-      "date": "2026-11-02",
-      "count": 100
-    },
     {
       "date": "2026-11-03",
       "count": 101
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-01",
+      "count": 84
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ],
@@ -164,6 +164,13 @@
       "email2": 65,
       "email3": 0,
       "total": 1714
+    },
+    {
+      "month": "2026-12",
+      "email1": 84,
+      "email2": 0,
+      "email3": 0,
+      "total": 84
     }
   ],
   "topNeighborhoods": [
@@ -218,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Vila Tupiniquim",
+      "name": "DON PANCHO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "SERT├â┬ô",
+      "name": "Lolla's Confeitaria e Cafe├î┬ü",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "DA FEIRA AO BAILE",
+      "name": "Burger Makers",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "Bistr├â┬┤ Faria Lima",
+      "name": "URBE CAFE├î┬ü",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "Paellas Pepe",
+      "name": "PINOCCHIO CUCINA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "DONA DOCEIRA",
+      "name": "Frutaria Pitaya",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "BASSANO RESTAURANTE",
+      "name": "Restaurante Kame Kami",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "La Caballeriza",
+      "name": "Brascatta Pizzaria",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "Dib Especialidades ├â┬ürabes",
+      "name": "HUEVOS DE ORO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "BLACK ROCK BURGER & BEER",
+      "name": "De Segunda",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "LUZ, C├â┬éMERA, BURGER!",
+      "name": "Picanharia dos Amigos",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     },
     {
-      "name": "BUZINA BURGERS",
+      "name": "Picchi",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-11-30"
+      "date1": "2026-12-01"
     }
   ],
   "funnel": {
     "leads": 4066,
-    "email1": 1754,
+    "email1": 1838,
     "email2": 66,
     "email3": 0,
     "responded": 8
   },
   "week": {
-    "leads": 599,
+    "leads": 583,
     "emails": {
-      "email1": 599,
+      "email1": 583,
       "email2": 0,
       "email3": 0,
-      "total": 599,
+      "total": 583,
       "responses": 0
     }
   },
   "month": {
-    "leads": 0,
+    "leads": 84,
     "emails": {
-      "email1": 0,
+      "email1": 84,
       "email2": 0,
       "email3": 0,
-      "total": 0,
+      "total": 84,
       "responses": 0
     }
   },
   "year": {
-    "leads": 1755,
+    "leads": 1839,
     "emails": {
-      "email1": 1754,
+      "email1": 1838,
       "email2": 66,
       "email3": 0,
-      "total": 1820,
+      "total": 1904,
       "responses": 8
     }
   },
   "sinceBeginning": {
     "leads": 4066,
     "emails": {
-      "email1": 1754,
+      "email1": 1838,
       "email2": 66,
       "email3": 0,
-      "total": 1820
+      "total": 1904
     },
     "responses": 8,
     "whatsapp": 262,
@@ -355,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 640,
+      "email1": 724,
       "responded": 0
     },
     {
