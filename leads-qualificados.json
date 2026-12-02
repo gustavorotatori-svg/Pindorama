@@ -14756,9 +14756,23 @@
     "phone": "11 3051 3330",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "responded": true,
+    "respondedAt": "2026-11-30",
+    "responseDate": "2026-11-30",
+    "response": "Interesse em cachaça artesanal para drinks e caipirinhas no Kiichi; contato (responsavel) Paulo Franca confirmou interesse e entregou WhatsApp 11 98542-3451.",
+    "interested": true,
+    "interestDate": "2026-11-30",
+    "status": "interested",
+    "hot": true,
+    "contactName": "Paulo Franca",
+    "contactRole": "responsavel",
+    "whatsapp": "11 98542-3451",
+    "email3": false,
+    "emailCycleClosed": false,
+    "date1": "2026-11-30"
   },
   {
     "name": "Restaurante IT Sushi",
@@ -66512,5 +66526,21 @@
     "emailSource": "https://emporiotartufo.com.br/moema/produto/m/vinho-monte-velho-tinto-750ml-esporao-180",
     "targetProfile": "C/D",
     "date1": "2026-11-25"
+  },
+  {
+    "name": "Mica Chocolates",
+    "email": "pedidos@micachocolates.com.br",
+    "type": "fabrica_alimentos",
+    "city": "São Paulo",
+    "neighborhood": "",
+    "address": "",
+    "context": "Mica Chocolates",
+    "phone": "",
+    "website": "https://www.micachocolates.com.br/",
+    "emailVerified": true,
+    "emailSource": "https://www.micachocolates.com.br",
+    "emailVerifiedAt": "2026-12-02",
+    "mxVerified": true,
+    "template": "consultivo"
   }
 ]
