@@ -21908,8 +21908,9 @@
     "phone": "11 94906-4687",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Izumi Sushi Tatuap├â┬®",
@@ -21999,8 +22000,9 @@
     "phone": "2691-5548 / 11 98884-3636 LUCIANA / RAIZA 011 98271-7959",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "JIM BURGER",
@@ -22038,8 +22040,9 @@
     "phone": "11 23595937",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Fam├â┬¡lia Burger",
@@ -22051,8 +22054,9 @@
     "phone": "11 3872-2824 direto  TEM WPP /  (11) 3672-8989",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Cupcake.ito",
@@ -22064,8 +22068,9 @@
     "phone": "11 3044-1994 /  11 99279-2121",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Trige├î┬émeos Burger",
@@ -22090,8 +22095,9 @@
     "phone": "11 94037-9618",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Padaria P├â┬úo do Gr├â┬úo",
@@ -22119,8 +22125,9 @@
     "phone": "113815-0300 / 1193030-3858",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "MR. WONG",
@@ -22132,8 +22139,9 @@
     "phone": "1191329-4091",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "P├â┬ë DE FAVA",
@@ -22223,10 +22231,11 @@
     "phone": "3061-5132/ 26200700 / 11 98512-5713 BEATRIZ",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "targetProfile": "C/D",
     "mxVerified": true,
-    "mxVerifiedAt": "2026-11-04"
+    "mxVerifiedAt": "2026-11-04",
+    "date1": "2026-12-03"
   },
   {
     "name": "MOCOT├â┬ô",
@@ -22257,8 +22266,9 @@
     "phone": "11 4040-9179",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "MII Rooftop",
@@ -22270,8 +22280,9 @@
     "phone": "(11) 2674-0843 / Fernanda 11942665597",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Al Mare Ristorante",
@@ -22283,8 +22294,9 @@
     "phone": "11 5041 7179 /  (11) 5533.5116 / 11 5055-7472 ESCRITORIO  /11910882065 MARIANA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Zestzing Padaria Artesanal",
@@ -22296,14 +22308,15 @@
     "phone": "1194340-9515",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "askedCadastro": true,
     "responded": false,
     "responseDate": null,
     "respostaFollowupDate": "2026-09-04",
     "response": null,
     "emailVerifiedAt": "2026-10-13",
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "BOTTEGA 21",
@@ -22315,8 +22328,9 @@
     "phone": "1199342-2332",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "PISTOR P├â┬âES ARTESANAIS",
@@ -22357,8 +22371,9 @@
     "phone": "11 94906-4687",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "Dois tro├î┬üpicos",
@@ -22370,8 +22385,9 @@
     "phone": "1198432-8495",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-03"
   },
   {
     "name": "J. Cafe├î┬ü",
