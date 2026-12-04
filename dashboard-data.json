@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-03T06:55:10.077Z",
+  "lastUpdate": "2026-12-04T07:43:21.262Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 1938,
+    "email1": 2038,
     "email2": 66,
     "email3": 0,
-    "total": 2004
+    "total": 2104
   },
   "whatsapp": {
     "today": 0,
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 544,
   "daily": [
-    {
-      "date": "2026-11-04",
-      "count": 100
-    },
     {
       "date": "2026-11-05",
       "count": 47
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-03",
+      "count": 100
+    },
+    {
+      "date": "2026-12-04",
       "count": 0
     }
   ],
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 184,
+      "email1": 284,
       "email2": 0,
       "email3": 0,
-      "total": 184
+      "total": 284
     }
   ],
   "topNeighborhoods": [
@@ -225,93 +225,93 @@
   ],
   "recentLeads": [
     {
-      "name": "Grecco Cozinha Ru├î┬üstica",
+      "name": "N2",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "Padaria Michelli",
+      "name": "TUJU├â┬ìNA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "ITZZA",
+      "name": "K'Pop Chicken",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "JUNJI SAKAMOTO",
+      "name": "Fam├â┬¡lia Burger",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "J1 SAKAMOTO - Jun Sakamoto",
+      "name": "Cupcake.ito",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "Taberna 474",
+      "name": "WHITEBOX SMASHOUSE",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "TAT├â┬ü SUSHI & NOODLE BAR",
+      "name": "Cora P├â┬ótisserie",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "Sorveteria Italian Dessert",
+      "name": "MR. WONG",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "Restaurante Cepa",
+      "name": "BRA├î┬üZ ELETTRICA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "HAYASHI SUSHI",
+      "name": "Betsy",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "EMP├â┬ôRIO SANTA MARIA",
+      "name": "MII Rooftop",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     },
     {
-      "name": "Rosso Burguer",
+      "name": "Al Mare Ristorante",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-02"
+      "date1": "2026-12-03"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 1938,
+    "email1": 2038,
     "email2": 66,
     "email3": 0,
     "responded": 9
@@ -327,32 +327,32 @@
     }
   },
   "month": {
-    "leads": 184,
+    "leads": 284,
     "emails": {
-      "email1": 184,
+      "email1": 284,
       "email2": 0,
       "email3": 0,
-      "total": 184,
+      "total": 284,
       "responses": 0
     }
   },
   "year": {
-    "leads": 1939,
+    "leads": 2039,
     "emails": {
-      "email1": 1938,
+      "email1": 2038,
       "email2": 66,
       "email3": 0,
-      "total": 2004,
+      "total": 2104,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 1938,
+      "email1": 2038,
       "email2": 66,
       "email3": 0,
-      "total": 2004
+      "total": 2104
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 824,
+      "email1": 924,
       "responded": 1
     },
     {
