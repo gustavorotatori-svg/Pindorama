@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-04T21:49:55.741Z",
+  "lastUpdate": "2026-12-05T03:22:47.480Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2038,
+    "email1": 2119,
     "email2": 66,
     "email3": 0,
-    "total": 2104
+    "total": 2185
   },
   "whatsapp": {
     "today": 0,
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 544,
   "daily": [
-    {
-      "date": "2026-11-05",
-      "count": 47
-    },
     {
       "date": "2026-11-06",
       "count": 9
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-04",
+      "count": 81
+    },
+    {
+      "date": "2026-12-05",
       "count": 0
     }
   ],
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 284,
+      "email1": 365,
       "email2": 0,
       "email3": 0,
-      "total": 284
+      "total": 365
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "N2",
+      "name": "Vila Don Patto",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "TUJU├â┬ìNA",
+      "name": "Baby Beef Jardim",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "K'Pop Chicken",
+      "name": "Mica Chocolates",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "Fam├â┬¡lia Burger",
+      "name": "BACHIR",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "Cupcake.ito",
+      "name": "Altrui├î┬üsta Osteria e Enoteca",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "WHITEBOX SMASHOUSE",
+      "name": "FOGLIA FORNERIA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "Cora P├â┬ótisserie",
+      "name": "Avec gastronomie",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "MR. WONG",
+      "name": "A├î┬üthor",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "BRA├î┬üZ ELETTRICA",
+      "name": "Cenoradas",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "Betsy",
+      "name": "Temaki Station",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "MII Rooftop",
+      "name": "Villa Girardi",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     },
     {
-      "name": "Al Mare Ristorante",
+      "name": "New Shin La Kwan",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-03"
+      "date1": "2026-12-04"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2038,
+    "email1": 2119,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 583,
+    "leads": 580,
     "emails": {
-      "email1": 583,
+      "email1": 580,
       "email2": 0,
       "email3": 0,
-      "total": 583,
+      "total": 580,
       "responses": 1
     }
   },
   "month": {
-    "leads": 284,
+    "leads": 365,
     "emails": {
-      "email1": 284,
+      "email1": 365,
       "email2": 0,
       "email3": 0,
-      "total": 284,
+      "total": 365,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2039,
+    "leads": 2120,
     "emails": {
-      "email1": 2038,
+      "email1": 2119,
       "email2": 66,
       "email3": 0,
-      "total": 2104,
+      "total": 2185,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2038,
+      "email1": 2119,
       "email2": 66,
       "email3": 0,
-      "total": 2104
+      "total": 2185
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 924,
+      "email1": 1005,
       "responded": 1
     },
     {
