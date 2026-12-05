@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-05T07:20:33.296Z",
+  "lastUpdate": "2026-12-05T20:17:32.691Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2119,
+    "email1": 2138,
     "email2": 66,
     "email3": 0,
-    "total": 2185
+    "total": 2204
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0
+      "count": 19
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 365,
+      "email1": 384,
       "email2": 0,
       "email3": 0,
-      "total": 365
+      "total": 384
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Vila Don Patto",
+      "name": "Caetano├ó┬Ç┬Ös Bar Zona Sul",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Baby Beef Jardim",
+      "name": "Cabruca",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Mica Chocolates",
+      "name": "PIZZARIA PLAY BRASIL",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "BACHIR",
+      "name": "Ian Restaurante",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Altrui├î┬üsta Osteria e Enoteca",
+      "name": "Just a bite",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "FOGLIA FORNERIA",
+      "name": "Mamma Vanzetto",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Avec gastronomie",
+      "name": "Casa Tavares",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "A├î┬üthor",
+      "name": "Restaurante Neto",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Cenoradas",
+      "name": "JABAL├â┬ì",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Temaki Station",
+      "name": "CASA SANTA LUZIA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "Villa Girardi",
+      "name": "AK Deli",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     },
     {
-      "name": "New Shin La Kwan",
+      "name": "Ref├â┬║gio",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-04"
+      "date1": "2026-12-05"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2119,
+    "email1": 2138,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 580,
+    "leads": 599,
     "emails": {
-      "email1": 580,
+      "email1": 599,
       "email2": 0,
       "email3": 0,
-      "total": 580,
+      "total": 599,
       "responses": 1
     }
   },
   "month": {
-    "leads": 365,
+    "leads": 384,
     "emails": {
-      "email1": 365,
+      "email1": 384,
       "email2": 0,
       "email3": 0,
-      "total": 365,
+      "total": 384,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2120,
+    "leads": 2139,
     "emails": {
-      "email1": 2119,
+      "email1": 2138,
       "email2": 66,
       "email3": 0,
-      "total": 2185,
+      "total": 2204,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2119,
+      "email1": 2138,
       "email2": 66,
       "email3": 0,
-      "total": 2185
+      "total": 2204
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1005,
+      "email1": 1024,
       "responded": 1
     },
     {
