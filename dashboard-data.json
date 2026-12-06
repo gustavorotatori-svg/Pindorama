@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-06T11:42:21.653Z",
+  "lastUpdate": "2026-12-06T19:56:48.573Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2218,
+    "email1": 2237,
     "email2": 66,
     "email3": 0,
-    "total": 2284
+    "total": 2303
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 0
+      "count": 19
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 464,
+      "email1": 483,
       "email2": 0,
       "email3": 0,
-      "total": 464
+      "total": 483
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Caetano├ó┬Ç┬Ös Bar Zona Sul",
+      "name": "Las Quecas",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Cabruca",
+      "name": "GALETERIA METR├â┬ôPOLIS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "PIZZARIA PLAY BRASIL",
+      "name": "Manduu Restaurante",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Ian Restaurante",
+      "name": "Questo Pasta",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Just a bite",
+      "name": "Pizza Crek ABC",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Mamma Vanzetto",
+      "name": "Bar do Bolinho",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Casa Tavares",
+      "name": "SANTO BOLINHO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Restaurante Neto",
+      "name": "Mono Cafe├î┬üs Especiais",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "JABAL├â┬ì",
+      "name": "KA'NALU Poke And Salad Bowl",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "CASA SANTA LUZIA",
+      "name": "Castelo Azul",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "AK Deli",
+      "name": "Balderi Pasta & Arte ├░┬ƒ┬ç┬«├░┬ƒ┬ç┬╣ #2014",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     },
     {
-      "name": "Ref├â┬║gio",
+      "name": "Restaurante Do Vad├â┬úo",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-05"
+      "date1": "2026-12-06"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2218,
+    "email1": 2237,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 663,
+    "leads": 682,
     "emails": {
-      "email1": 663,
+      "email1": 682,
       "email2": 0,
       "email3": 0,
-      "total": 663,
+      "total": 682,
       "responses": 1
     }
   },
   "month": {
-    "leads": 464,
+    "leads": 483,
     "emails": {
-      "email1": 464,
+      "email1": 483,
       "email2": 0,
       "email3": 0,
-      "total": 464,
+      "total": 483,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2219,
+    "leads": 2238,
     "emails": {
-      "email1": 2218,
+      "email1": 2237,
       "email2": 66,
       "email3": 0,
-      "total": 2284,
+      "total": 2303,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2218,
+      "email1": 2237,
       "email2": 66,
       "email3": 0,
-      "total": 2284
+      "total": 2303
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1104,
+      "email1": 1123,
       "responded": 1
     },
     {
