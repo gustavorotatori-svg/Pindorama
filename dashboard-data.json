@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-05T20:17:32.691Z",
+  "lastUpdate": "2026-12-06T07:07:06.532Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2138,
+    "email1": 2218,
     "email2": 66,
     "email3": 0,
-    "total": 2204
+    "total": 2284
   },
   "whatsapp": {
     "today": 0,
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 544,
   "daily": [
-    {
-      "date": "2026-11-06",
-      "count": 9
-    },
     {
       "date": "2026-11-07",
       "count": 6
@@ -133,7 +129,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 19
+      "count": 99
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 384,
+      "email1": 464,
       "email2": 0,
       "email3": 0,
-      "total": 384
+      "total": 464
     }
   ],
   "topNeighborhoods": [
@@ -311,48 +311,48 @@
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2138,
+    "email1": 2218,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 599,
+    "leads": 663,
     "emails": {
-      "email1": 599,
+      "email1": 663,
       "email2": 0,
       "email3": 0,
-      "total": 599,
+      "total": 663,
       "responses": 1
     }
   },
   "month": {
-    "leads": 384,
+    "leads": 464,
     "emails": {
-      "email1": 384,
+      "email1": 464,
       "email2": 0,
       "email3": 0,
-      "total": 384,
+      "total": 464,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2139,
+    "leads": 2219,
     "emails": {
-      "email1": 2138,
+      "email1": 2218,
       "email2": 66,
       "email3": 0,
-      "total": 2204,
+      "total": 2284,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2138,
+      "email1": 2218,
       "email2": 66,
       "email3": 0,
-      "total": 2204
+      "total": 2284
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1024,
+      "email1": 1104,
       "responded": 1
     },
     {
