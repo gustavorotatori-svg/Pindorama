@@ -171,7 +171,7 @@ Vi que {contexto}.
 
 Sou o Gustavo, da Pindorama (cachaça artesanal do Vale do Café/RJ). Temos rótulos como Clássica, Ouro e Cobra Coral (jabuticaba) que funcionam bem em caipirinhas e drinks autorais.
 
-Faz sentido eu te enviar 2 sugestões de drinks pensadas para a casa + condições? Se quiser, posso separar uma amostra para teste.
+Faz sentido eu te enviar 2 sugestões de drinks pensadas para a casa? Topa 15 min ou uma visita para apresentação dos produtos?
 
 Se não for o momento, é só responder "não" que encerro por aqui.`,
   email1_prova_social: `Olá {nome},
@@ -180,7 +180,7 @@ Vi que {contexto}.
 
 Sou o Gustavo, da Pindorama — cachaça artesanal do Vale do Café (RJ), presente em casas como Fasano, Hilton e Rosewood. A Clássica, a Ouro e a Cobra Coral (jabuticaba) têm ido bem em cartas de coquetelaria.
 
-Posso te mandar uma sugestão de aplicação no bar e as condições para a {nome}? Também consigo levar amostra.
+Posso te mostrar uma sugestão de aplicação no bar em 15 min ou uma visita para apresentação dos produtos para a {nome}?
 
 Se não fizer sentido, responda "não" que não insisto.`,
   email1_pergunta: `Olá {nome},
@@ -189,7 +189,7 @@ Pergunta rápida: a {nome} já trabalha com alguma cachaça artesanal premium na
 
 Vi que {contexto}. Sou o Gustavo, da Pindorama (Vale do Café/RJ) — Clássica, Ouro e Cobra Coral (jabuticaba) costumam funcionar bem em caipirinhas e coquetéis autorais.
 
-Se fizer sentido, te envio condições e posso separar uma amostra. Se não, é só responder "não".`,
+Se fizer sentido, topa 15 min ou uma visita para apresentação dos produtos? Se não, é só responder "não".`,
   email1_revenda: `Olá {nome},
 
 Vi que {contexto}.
@@ -210,7 +210,7 @@ Se não for interesse, responda "não" que paro por aqui.`,
 
 Último toque por aqui para não insistir.
 
-Se em algum momento fizer sentido testar a Pindorama (Clássica, Ouro ou Cobra Coral) na carta da {nome}, é só responder este e-mail que te envio condições e opções de amostra.
+Se em algum momento fizer sentido conhecer a Pindorama (Clássica, Ouro ou Cobra Coral) na carta da {nome}, é só responder este e-mail que agendo 15 min ou uma visita para apresentação.
 
 Sucesso aí!`,
 };
