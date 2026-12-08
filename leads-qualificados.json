@@ -13051,9 +13051,10 @@
     "phone": "11 3862-5975 / (11) 93242-6545 DELIVERY / 99865-9101 livia / (11)93431-7919",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Sass├â┬í Sushi",
@@ -13080,9 +13081,10 @@
     "phone": "3729-1077 / 3082-1568 / 3085-9423",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Niwa Sushi",
@@ -13094,9 +13096,10 @@
     "phone": "11 4432-1911",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Sweet Cake",
@@ -13123,9 +13126,10 @@
     "phone": "99734-8150",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "EL TRANV├â┬ìA",
@@ -13152,9 +13156,10 @@
     "phone": "5044-7809",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "ZENSEI SUSHI SBC",
@@ -13166,9 +13171,10 @@
     "phone": "11 2897-2806 / 99325-4085 FABRICIO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Mei Mei Culina├î┬üria Asia├î┬ütica",
@@ -13195,9 +13201,10 @@
     "phone": "(11) 2978-6864 / 11 986660181 BRUNO",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "RYO GASTRONOMIA",
@@ -13224,9 +13231,10 @@
     "phone": "5054-1648 / 5055-0231 / 3044-4358",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Nossa Casa Padaria",
@@ -13238,9 +13246,10 @@
     "phone": "11 5034-5000 / 97053-7779 PAULO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Padaria Baronesa",
@@ -13252,9 +13261,10 @@
     "phone": "11 3666-1528 /  (11) 99882-5283 JESSICA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Corrientes 348",
@@ -13296,9 +13306,10 @@
     "phone": "5072-7516",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Consulado da Bahia",
@@ -13400,9 +13411,10 @@
     "phone": "(11) 3673-0991",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "MAGIC CHICKEN",
@@ -13414,9 +13426,10 @@
     "phone": "11 2215-0719 / 11 2063-9106 DIRETO / 22159789 DIRETO / 11979891664 SANDRA",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Espaco Tambiu",
@@ -13443,9 +13456,10 @@
     "phone": "3085-4366 TEM WHATS",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Bolinha Restaurante",
@@ -13487,9 +13501,10 @@
     "phone": "2781-2337 / 11 967600287",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "TATINI",
@@ -13561,9 +13576,10 @@
     "phone": "3105-7625 / 11 973401030 LUIZ / 97723-0150 LOJA / 99719-2444 cesar",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Joy Sushi",
@@ -13575,9 +13591,10 @@
     "phone": "11 2950-0987 / 2613-9549",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Buonissimo Pizza italiana",
@@ -13589,9 +13606,10 @@
     "phone": "3032-0040",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "ITOKO CULIN├â┬üRIA JAPONESA",
@@ -13603,9 +13621,10 @@
     "phone": "11 2872 7798",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "ZENI SUSHI",
@@ -13617,9 +13636,10 @@
     "phone": "11 98794-5111 / (11) 3034-6500 / 11 5055-7701",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Le Jazz Brasserie",
@@ -13708,9 +13728,10 @@
     "phone": "11 3586-4730",
     "template": "prova_social",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "YOSHI IZAKAYA",
@@ -13722,9 +13743,10 @@
     "phone": "5063-4317 /  (11) 94314-1313 THAIS / 11 96331-1515",
     "template": "consultivo",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Yorimichi Izakaya",
@@ -13736,9 +13758,10 @@
     "phone": "3052-0029",
     "template": "pergunta",
     "website": "",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-08"
   },
   {
     "name": "Bistr├â┬┤ Faria Lima",
