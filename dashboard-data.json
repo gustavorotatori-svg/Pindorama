@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-08T01:46:45.991Z",
+  "lastUpdate": "2026-12-08T18:02:14.517Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2318,
+    "email1": 2418,
     "email2": 66,
     "email3": 0,
-    "total": 2384
+    "total": 2484
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 0
+      "count": 100
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 564,
+      "email1": 664,
       "email2": 0,
       "email3": 0,
-      "total": 564
+      "total": 664
     }
   ],
   "topNeighborhoods": [
@@ -225,137 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Pullman S├úo Paulo Vila Ol├¡mpia",
-      "type": "hotel",
-      "neighborhood": "Vila Ol├¡mpia",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-07"
-    },
-    {
-      "name": "The World Hotels Vila Ol├¡mpia",
-      "type": "hotel",
-      "neighborhood": "Vila Ol├¡mpia",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-07"
-    },
-    {
-      "name": "Santo Gr├úo Higien├│polis",
-      "type": "restaurante",
-      "neighborhood": "Higien├│polis",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-07"
-    },
-    {
-      "name": "Soffio Pizzeria",
+      "name": "MYK",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "Sebo Pura Poesia",
+      "name": "KOUZINA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "HANDZ BURGER",
+      "name": "AMAZO COZINHA PERUANA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "BEEF Burger & Beer",
+      "name": "BENEDITA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "THE BURGERY",
+      "name": "MART├â┬ìN FIERRO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "Butter Carnes",
+      "name": "CAF├â┬ë HABITUAL",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "LA PIZZA BURGER",
+      "name": "TASCA DA ESQUINA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "Fast Frango Original",
+      "name": "LE CHEF BOUCHER",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
     },
     {
-      "name": "BlackRock Burger & Beer",
+      "name": "Prazeres Da Gula",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-07"
+      "date1": "2026-12-08"
+    },
+    {
+      "name": "YOKA",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-08"
+    },
+    {
+      "name": "RENATA ARASSIRO CHOCOLATES",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-08"
+    },
+    {
+      "name": "TENDA DO NILO",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-08"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2318,
+    "email1": 2418,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 564,
+    "leads": 664,
     "emails": {
-      "email1": 564,
+      "email1": 664,
       "email2": 0,
       "email3": 0,
-      "total": 564,
+      "total": 664,
       "responses": 0
     }
   },
   "month": {
-    "leads": 564,
+    "leads": 664,
     "emails": {
-      "email1": 564,
+      "email1": 664,
       "email2": 0,
       "email3": 0,
-      "total": 564,
+      "total": 664,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2319,
+    "leads": 2419,
     "emails": {
-      "email1": 2318,
+      "email1": 2418,
       "email2": 66,
       "email3": 0,
-      "total": 2384,
+      "total": 2484,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2318,
+      "email1": 2418,
       "email2": 66,
       "email3": 0,
-      "total": 2384
+      "total": 2484
     },
     "responses": 9,
     "whatsapp": 262,
@@ -365,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1201,
+      "email1": 1301,
       "responded": 1
     },
     {
