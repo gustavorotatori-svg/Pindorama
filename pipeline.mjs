@@ -171,7 +171,7 @@ Vi que {contexto}.
 
 Sou o Gustavo, da Pindorama (cachaça artesanal do Vale do Café/RJ). Temos rótulos como Clássica, Ouro e Cobra Coral (jabuticaba) que funcionam bem em caipirinhas e drinks autorais.
 
-Faz sentido eu te enviar 2 sugestões de drinks pensadas para a casa + condições? Se quiser, posso separar uma amostra para teste.
+Topa 15 min ou uma visita para apresentação dos produtos?
 
 Se não for o momento, é só responder "não" que encerro por aqui.`,
   email1_prova_social: `Olá {nome},
@@ -180,7 +180,7 @@ Vi que {contexto}.
 
 Sou o Gustavo, da Pindorama — cachaça artesanal do Vale do Café (RJ), presente em casas como Fasano, Hilton e Rosewood. A Clássica, a Ouro e a Cobra Coral (jabuticaba) têm ido bem em cartas de coquetelaria.
 
-Posso te mandar uma sugestão de aplicação no bar e as condições para a {nome}? Também consigo levar amostra.
+Posso te mostrar uma sugestão de aplicação no bar em 15 min ou uma visita para apresentação dos produtos para a {nome}?
 
 Se não fizer sentido, responda "não" que não insisto.`,
   email1_pergunta: `Olá {nome},
@@ -189,30 +189,28 @@ Pergunta rápida: a {nome} já trabalha com alguma cachaça artesanal premium na
 
 Vi que {contexto}. Sou o Gustavo, da Pindorama (Vale do Café/RJ) — Clássica, Ouro e Cobra Coral (jabuticaba) costumam funcionar bem em caipirinhas e coquetéis autorais.
 
-Se fizer sentido, te envio condições e posso separar uma amostra. Se não, é só responder "não".`,
+Se fizer sentido, topa 15 min ou uma visita para apresentação dos produtos? Se não, é só responder "não".`,
   email1_revenda: `Olá {nome},
 
 Vi que {contexto}.
 
 Sou o Gustavo, da Pindorama (cachaça artesanal do Vale do Café/RJ). Temos rótulos premium (Clássica, Ouro e Cobra Coral de jabuticaba) com boa saída no canal premium.
 
-Posso te enviar mix sugerido e condições para avaliar na {nome}?
+Posso te mostrar um mix sugerido em 15 min ou uma visita para apresentação dos produtos para avaliar na {nome}?
 
 Se não fizer sentido, responda "não" que não insisto.`,
   email2: `Olá {nome},
 
 Retomando rápido: falei há alguns dias da Pindorama (cachaça artesanal do Vale do Café/RJ) para a {nome}.
 
-Se quiser, te envio 2 ideias de drinks com a Clássica/Ouro/Cobra Coral e as condições em uma mensagem curta. Faz sentido?
+Só queria ver se valem 15 min para uma apresentação curta da Clássica, Ouro e Cobra Coral encaixada na carta da {nome}. Faz sentido?
 
 Se não for interesse, responda "não" que paro por aqui.`,
   email3: `Olá {nome},
 
-Último toque por aqui para não insistir.
+Último toque para não insistir.
 
-Se em algum momento fizer sentido testar a Pindorama (Clássica, Ouro ou Cobra Coral) na carta da {nome}, é só responder este e-mail que te envio condições e opções de amostra.
-
-Sucesso aí!`,
+Se fizer sentido conhecer a Pindorama (Clássica, Ouro ou Cobra Coral) na carta da {nome}, responder este e-mail agenda 15 min ou uma visita para apresentação. Se não, responder "não" encerra.`
 };
 
 Object.keys(TEMPLATES).forEach(k => { TEMPLATES[k] += SIGNATURE; });
