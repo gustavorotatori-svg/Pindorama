@@ -14,7 +14,7 @@ if (!MAIL_USER || !MAIL_PASS) {
 const LEADS_FILE = 'leads-qualificados.json';
 const OLD_FILE = 'leads.json';
 const SUPPRESSED_EMAILS_FILE = 'suppressed-emails.json';
-const GIF_TAG = '<br><br><img src="https://iili.io/CkQ8gFR.gif" style="display:block;margin-top:12px;max-width:400px" />';
+const GIF_TAG = '';
 const DELAY_MS = 800;
 const SIGNATURE = '\n\nAbra\u00e7o,\nGustavo\nPindorama \u2014 Cacha\u00e7a Artesanal\n(11) 91357-7900';
 
@@ -253,16 +253,22 @@ function getSubject(lead, step) {
     }
     return `Cachaça artesanal para os drinks da ${first}?`;
   }
-  if (step === 'email2') return `Posso te enviar sugestões de drinks para a ${first}?`;
+  if (step === 'email2') return `Posso agendar 15 min para apresentação para a ${first}?`;
   if (step === 'email3') return `Último toque — Pindorama para a ${first}`;
   return 'Pindorama';
 }
 
 async function sendEmail(lead, step) {
   const text = pickTemplate(lead, step).replace(/{nome}/g, (lead.name || '').split(' ')[0] || lead.name || '').replace(/{contexto}/g, lead.context || '');
+  const escapeHtml = value => String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
   const bodyHtml = text
     .split(/\n{2,}/)
-    .map(p => `<p style="margin:0 0 14px 0;">${p.replace(/\n/g, '<br>')}</p>`)
+    .map(p => `<p style="margin:0 0 14px 0;">${escapeHtml(p).replace(/\n/g, '<br>')}</p>`)
     .join('');
   const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1f2937;max-width:640px;">
     <div style="padding:4px 0 8px 0;">
