@@ -7,18 +7,28 @@ try { dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']); } catch {}
 
 const MAIL_USER = process.env.GMAIL_USER;
 const MAIL_PASS = process.env.GMAIL_APP_PASSWORD;
+const DRY_RUN_CLI = process.argv.includes('--dry-run');
 
-if (!MAIL_USER || !MAIL_PASS) {
-  throw new Error('GMAIL_USER e GMAIL_APP_PASSWORD sao obrigatorios');
+function requireMailCreds() {
+  if (!MAIL_USER || !MAIL_PASS) {
+    throw new Error('GMAIL_USER e GMAIL_APP_PASSWORD sao obrigatorios');
+  }
 }
+if (!DRY_RUN_CLI) requireMailCreds();
 const LEADS_FILE = 'leads-qualificados.json';
 const OLD_FILE = 'leads.json';
 const SUPPRESSED_EMAILS_FILE = 'suppressed-emails.json';
 const GIF_TAG = '';
 const DELAY_MS = 800;
+const FOLLOWUP_MAX_PER_RUN = 5; // teto por execucao (workflow roda a cada 15 min)
 const SIGNATURE = '\n\nAbra\u00e7o,\nGustavo\nPindorama \u2014 Cacha\u00e7a Artesanal\n(11) 91357-7900';
 
-const transporter = nodemailer.createTransport({service:'gmail',auth:{user:MAIL_USER,pass:MAIL_PASS}});
+let _transporter = null;
+function getTransporter() {
+  requireMailCreds();
+  if (!_transporter) _transporter = nodemailer.createTransport({service:'gmail',auth:{user:MAIL_USER,pass:MAIL_PASS}});
+  return _transporter;
+}
 
 function load(file) { return JSON.parse(readFileSync(file, 'utf-8')); }
 function save(file, data) { writeFileSync(file, JSON.stringify(data, null, 2)); }
@@ -276,7 +286,7 @@ async function sendEmail(lead, step) {
     </div>
     <div style="margin-top:8px;">${GIF_TAG}</div>
   </div>`;
-  const info = await transporter.sendMail({
+  const info = await getTransporter().sendMail({
     from: '"Gustavo - Pindorama" <cachaca011pindorama@gmail.com>',
     to: lead.email,
     subject: getSubject(lead, step),
@@ -344,20 +354,31 @@ async function addLeads(jsonStr) {
 }
 
 // --- Send email1 for new leads ---
-async function sendEmail1(maxSent = Infinity) {
+async function sendEmail1(maxSent = Infinity, opts = {}) {
+  const allow = opts.allowEmails instanceof Set ? opts.allowEmails : null;
+  const dryRun = !!opts.dryRun;
+  const allowOrder = Array.isArray(opts.allowOrder) ? opts.allowOrder : null;
   let sent = 0;
+  let wouldSend = 0;
   const failed = new Set();
+  const seen = new Set();
   for (;;) {
-    if (sent >= maxSent) break;
+    if ((dryRun ? wouldSend : sent) >= maxSent) break;
     const leads = load(LEADS_FILE);
     const contactedEmails = new Set(
       leads.filter(x => x.email1).map(x => String(x.email || '').toLowerCase())
     );
-    const pending = leads
-      .filter(x => x.name && !x.email1 && !contactedEmails.has(String(x.email || '').toLowerCase()) && !x.invalidEmail && !x.doNotContact && !failed.has(x.email) && x.email && isAllowedICP(x) && (x.targetProfile === 'A/B' || x.targetProfile === 'C/D') && !emailFrozen(x) && !x.emailCycleClosed)
-      .sort((a, b) => leadPriority(b) - leadPriority(a));
+    let pending = leads
+      .filter(x => x.name && !x.email1 && !contactedEmails.has(String(x.email || '').toLowerCase()) && !x.invalidEmail && !x.doNotContact && !failed.has(x.email) && !seen.has(String(x.email||'').toLowerCase()) && x.email && isAllowedICP(x) && (x.targetProfile === 'A/B' || x.targetProfile === 'C/D') && !emailFrozen(x) && !x.emailCycleClosed);
+    if (allow) pending = pending.filter(x => allow.has(String(x.email || '').toLowerCase()));
+    if (allowOrder) {
+      const rank = new Map(allowOrder.map((e,i)=>[String(e).toLowerCase(), i]));
+      pending.sort((a,b)=>(rank.get(String(a.email||'').toLowerCase()) ?? 999999)-(rank.get(String(b.email||'').toLowerCase()) ?? 999999));
+    } else {
+      pending.sort((a, b) => leadPriority(b) - leadPriority(a));
+    }
     if (!pending.length) {
-      if (sent === 0) {
+      if ((dryRun ? wouldSend : sent) === 0) {
         const base = leads.filter(x => x.name && !x.email1 && x.email);
         const stages = {
           total: leads.length,
@@ -365,7 +386,7 @@ async function sendEmail1(maxSent = Infinity) {
           semContato: base.filter(x => !contactedEmails.has(String(x.email).toLowerCase())).length,
           semInvalid: base.filter(x => !x.invalidEmail && !x.doNotContact).length,
           verificado: base.filter(x => x.emailVerified === true).length,
-          comSourceData: base.filter(x => /^\d{4}-\d{2}-\d{2}$/.test(String(x.emailVerifiedAt || '').trim())).length,
+          comSourceData: base.filter(x => /^d{4}-d{2}-d{2}$/.test(String(x.emailVerifiedAt || '').trim())).length,
           elegivelTipo: base.filter(x => eligibleFirstContactType(x.type)).length,
           completo: base.filter(x => verifiedFirstContact(x)).length
         };
@@ -373,7 +394,7 @@ async function sendEmail1(maxSent = Infinity) {
       }
       break;
     }
-    if (!emailQuotaAvailable()) break;
+    if (!dryRun && !emailQuotaAvailable()) break;
     const l = pending[0];
     try {
       const valid = l.mxVerified === true || await validateDNS(l.email);
@@ -381,6 +402,12 @@ async function sendEmail1(maxSent = Infinity) {
         suppressInvalidEmail(l.email, 'domain_without_mx');
         failed.add(l.email);
         console.log('EMAIL1 SUPRIMIDO (sem MX): ' + l.name + ' <' + l.email + '>');
+        continue;
+      }
+      if (dryRun) {
+        console.log('DRYRUN EMAIL1: ' + l.name + ' <' + l.email + '>');
+        seen.add(String(l.email||'').toLowerCase());
+        wouldSend++;
         continue;
       }
       await sendEmail(l, 'email1');
@@ -408,31 +435,46 @@ async function sendEmail1(maxSent = Infinity) {
       console.log('EMAIL1 ERR ' + l.name + ': ' + e.message);
     }
   }
-  return sent;
+  return dryRun ? wouldSend : sent;
 }
 
-// --- Follow-ups (reativados 18/11/2026): no maximo 2 toques, 3-5 dias de
-// intervalo, param imediatamente na primeira resposta e respeitam a quota. ---
-const FOLLOWUP_MAX_PER_RUN = 5; // teto por execucao (workflow roda a cada 15 min)
-async function sendFollowups(maxSent = Infinity) {
+async function sendFollowups(maxSent = Infinity, opts = {}) {
+  const allow = opts.allowEmails instanceof Set ? opts.allowEmails : null;
+  const dryRun = !!opts.dryRun;
+  const allowOrder = Array.isArray(opts.allowOrder) ? opts.allowOrder : null;
+  const maxFollow = opts.maxFollowupPerRun ?? FOLLOWUP_MAX_PER_RUN;
   let sent = 0;
+  let wouldSend = 0;
   const failed = new Set();
+  const seen = new Set();
   for (;;) {
-    if (sent >= maxSent || sent >= FOLLOWUP_MAX_PER_RUN) break;
-    if (!emailQuotaAvailable()) break;
+    if ((dryRun ? wouldSend : sent) >= maxSent || (dryRun ? wouldSend : sent) >= maxFollow) break;
+    if (!dryRun && !emailQuotaAvailable()) break;
     const leads = load(LEADS_FILE);
-    const pending = leads
+    let pending = leads
       .filter(x => x.name && x.email && x.email1 && isAllowedICP(x)
         && !hasResponded(x) && !x.invalidEmail && !x.doNotContact
-        && !x.emailFrozenUntil && !x.emailCycleClosed && !failed.has(x.email)
-        && followupStepDue(x))
-      .sort((a, b) => {
-        // Fecha o ciclo de quem ja recebeu o toque 2 primeiro.
+        && !x.emailFrozenUntil && !x.emailCycleClosed && !failed.has(x.email) && !seen.has(String(x.email||'').toLowerCase())
+        && followupStepDue(x));
+    if (allow) pending = pending.filter(x => allow.has(String(x.email || '').toLowerCase()));
+    if (allowOrder) {
+      const rank = new Map(allowOrder.map((e,i)=>[String(e).toLowerCase(), i]));
+      pending.sort((a,b)=>{
+        const sa = followupStepDue(a) === 'email3' ? 0 : 1;
+        const sb = followupStepDue(b) === 'email3' ? 0 : 1;
+        if (sa !== sb) return sa - sb;
+        const ra=(rank.get(String(a.email||'').toLowerCase()) ?? 999999)-(rank.get(String(b.email||'').toLowerCase()) ?? 999999);
+        if (ra !== 0) return ra;
+        return String(b.date2 || b.date1 || '').localeCompare(String(a.date2 || a.date1 || ''));
+      });
+    } else {
+      pending.sort((a, b) => {
         const sa = followupStepDue(a) === 'email3' ? 0 : 1;
         const sb = followupStepDue(b) === 'email3' ? 0 : 1;
         if (sa !== sb) return sa - sb;
         return String(b.date2 || b.date1 || '').localeCompare(String(a.date2 || a.date1 || ''));
       });
+    }
     if (!pending.length) break;
     const l = pending[0];
     const step = followupStepDue(l);
@@ -442,6 +484,12 @@ async function sendFollowups(maxSent = Infinity) {
         suppressInvalidEmail(l.email, 'domain_without_mx');
         failed.add(l.email);
         console.log(`FOLLOWUP SUPRIMIDO (sem MX): ${l.name} <${l.email}>`);
+        continue;
+      }
+      if (dryRun) {
+        console.log(`DRYRUN FOLLOWUP ${step}: ${l.name} <${l.email}>`);
+        seen.add(String(l.email||'').toLowerCase());
+        wouldSend++;
         continue;
       }
       await sendEmail(l, step);
@@ -464,39 +512,68 @@ async function sendFollowups(maxSent = Infinity) {
       console.log(`FOLLOWUP ${step} ERR ${l.name}: ${e.message}`);
     }
   }
-  return sent;
+  return dryRun ? wouldSend : sent;
 }
 
+
 // --- Main ---
+
 const args = process.argv.slice(2);
+function argValue(name) { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; }
+function hasFlag(name) { return args.includes(name); }
 const configuredMaxPerRun = Number.parseInt(process.env.EMAIL_MAX_PER_RUN || '', 10);
-const maxPerRun = Number.isFinite(configuredMaxPerRun) && configuredMaxPerRun > 0
-  ? configuredMaxPerRun
-  : Infinity;
+const limitArg = Number.parseInt(argValue('--limit') || '', 10);
+const maxPerRun = Number.isFinite(limitArg) && limitArg > 0
+  ? limitArg
+  : (Number.isFinite(configuredMaxPerRun) && configuredMaxPerRun > 0 ? configuredMaxPerRun : Infinity);
+const dryRun = hasFlag('--dry-run');
+const fileArg = argValue('--file');
+const stepArg = (argValue('--step') || (args[0] === '--followup' ? 'followup' : args[0] === '--send' ? 'email1' : 'all')).toLowerCase();
+let allowEmails = null;
+let allowOrder = null;
+if (fileArg) {
+  const raw = JSON.parse(readFileSync(fileArg, 'utf-8'));
+  const items = Array.isArray(raw) ? raw : (Array.isArray(raw.leads) ? raw.leads : []);
+  allowOrder = items.map(x => String((x && x.email) || x || '').toLowerCase()).filter(Boolean);
+  allowEmails = new Set(allowOrder);
+  console.log('FILE FILTER: ' + allowEmails.size + ' emails from ' + fileArg);
+}
+const opts = { allowEmails, allowOrder, dryRun, maxFollowupPerRun: (Number.isFinite(limitArg) && limitArg > 0) ? limitArg : undefined };
+if (dryRun) console.log('DRY RUN: no emails will be sent, no state will be written');
+
 if (args[0] === '--add') {
   await addLeads(args[1]);
-  await sendEmail1(maxPerRun);
+  await sendEmail1(maxPerRun, opts);
 } else if (args[0] === '--add-only') {
   await addLeads(args[1]);
 } else if (args[0] === '--add-file') {
   const content = readFileSync(args[1], 'utf-8');
   await addLeads(content);
-  if (args[2] === '--send') await sendEmail1(maxPerRun);
+  if (args[2] === '--send') await sendEmail1(maxPerRun, opts);
 } else if (args[0] === '--send') {
-  await sendEmail1(maxPerRun);
+  const s1 = await sendEmail1(maxPerRun, opts);
+  console.log('Email1: ' + s1 + (dryRun ? ' (dry-run)' : ''));
 } else if (args[0] === '--followup') {
-  const s = await sendFollowups(maxPerRun);
-  console.log('Follow-ups sent: ' + s);
-} else if (args[0] === '--all') {
-  const s1 = await sendEmail1(maxPerRun);
-  const s2 = await sendFollowups(maxPerRun);
-  console.log(`Email1: ${s1}, Follow-ups: ${s2}`);
+  const s2 = await sendFollowups(maxPerRun, opts);
+  console.log('Follow-ups sent: ' + s2 + (dryRun ? ' (dry-run)' : ''));
+} else if (args[0] === '--all' || fileArg) {
+  let s1 = 0, s2 = 0;
+  if (stepArg === 'all' || stepArg === 'email1') s1 = await sendEmail1(maxPerRun, opts);
+  const remaining = Math.max(0, maxPerRun - s1);
+  if ((stepArg === 'all' || stepArg === 'followup') && (remaining > 0 || maxPerRun === Infinity)) {
+    s2 = await sendFollowups(stepArg === 'followup' ? maxPerRun : remaining, opts);
+  }
+  console.log(`Email1: ${s1}, Follow-ups: ${s2}` + (dryRun ? ' (dry-run)' : ''));
 } else {
   console.log('Usage:');
-  console.log('  --add \'[...]\'       Add new leads (JSON string) + send');
+  console.log("  --add '[...]'       Add new leads (JSON string) + send");
   console.log('  --add-file <file>    Add leads from JSON file');
   console.log('  --add-file <file> --send  Add + send');
   console.log('  --send              Send email1 to pending leads');
   console.log('  --followup          Send email2/email3 due follow-ups');
   console.log('  --all               Send all pending (email1 + follow-ups)');
+  console.log('  --file <lote.json>  Restrict to emails in a JSON lote (array or {leads:[...]})');
+  console.log('  --limit <N>         Stop after N sends (stop-on-N)');
+  console.log('  --step <email1|followup|all>  Restrict step when using --file/--all');
+  console.log('  --dry-run           Validate/select only; no sends, no writes');
 }
