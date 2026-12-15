@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-14T03:34:52.443Z",
+  "lastUpdate": "2026-12-15T01:08:16.495Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2600,
+    "email1": 2617,
     "email2": 66,
     "email3": 0,
-    "total": 2666
+    "total": 2683
   },
   "whatsapp": {
     "today": 0,
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 540,
   "daily": [
-    {
-      "date": "2026-11-15",
-      "count": 1
-    },
     {
       "date": "2026-11-16",
       "count": 0
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-14",
+      "count": 17
+    },
+    {
+      "date": "2026-12-15",
       "count": 0
     }
   ],
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 846,
+      "email1": 863,
       "email2": 0,
       "email3": 0,
-      "total": 846
+      "total": 863
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "DR BOTECO",
+      "name": "THE OZZY BURGER",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "CAJUEIRO CULINA├î┬üRIA NORDESTINA",
+      "name": "CHIMICHURRI PARRILLA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Kinki Zushi",
+      "name": "HALIM",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Caspita Pizza",
+      "name": "ESTELLA BURGER",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Hong Bin",
+      "name": "tasty burger",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Sushi Hiroshi",
+      "name": "BETWEEN BUNS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "A├â┬ºa├â┬¡ Villa Saud├â┬ível",
+      "name": "Consulado Mineiro",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "IZAKAYA MATSU",
+      "name": "Zensei Sushi MOOCA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Grace Burgers",
+      "name": "Trato Burger",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "CANTINA ROMA",
+      "name": "FRANK & CHARLES",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "FIREWOOD BURGERS",
+      "name": "Terra Brasa",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     },
     {
-      "name": "Mr.Poke Hawaiian Food",
+      "name": "Expresso 1901",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-13"
+      "date1": "2026-12-14"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2600,
+    "email1": 2617,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 363,
+    "leads": 299,
     "emails": {
-      "email1": 363,
+      "email1": 299,
       "email2": 0,
       "email3": 0,
-      "total": 363,
+      "total": 299,
       "responses": 0
     }
   },
   "month": {
-    "leads": 846,
+    "leads": 863,
     "emails": {
-      "email1": 846,
+      "email1": 863,
       "email2": 0,
       "email3": 0,
-      "total": 846,
+      "total": 863,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2601,
+    "leads": 2618,
     "emails": {
-      "email1": 2600,
+      "email1": 2617,
       "email2": 66,
       "email3": 0,
-      "total": 2666,
+      "total": 2683,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2600,
+      "email1": 2617,
       "email2": 66,
       "email3": 0,
-      "total": 2666
+      "total": 2683
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1483,
+      "email1": 1500,
       "responded": 1
     },
     {
