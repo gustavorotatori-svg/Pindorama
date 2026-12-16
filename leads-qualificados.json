@@ -19501,8 +19501,9 @@
     "phone": "11 95159-5566 / 11985774758 TALITA",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Yamagawa Sushi",
@@ -19514,8 +19515,9 @@
     "phone": "113530-4549 WPP / 11 954260531 / 11 982598443 Nelson Rafael",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "CHERIE DOUCES",
@@ -19527,8 +19529,9 @@
     "phone": "1197193-6233",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "KOI Restaurante",
@@ -19540,8 +19543,9 @@
     "phone": "115051-0664 / 5051-0713 / 1197244-8364 / 11944495245 JULIA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Costelaria Berlin",
@@ -19567,8 +19571,9 @@
     "phone": "11 5051-3376 / 964392002 delivery",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Sushi Nami",
@@ -19594,8 +19599,9 @@
     "phone": "11 978438080(WHATSAAP) / 11 99772-3300 Capella",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "UP COZINHA & BAR",
@@ -19607,8 +19613,9 @@
     "phone": "(11) 2659-1367 / 11 9 6138-4351 JAIRO",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Panificadora Estrela do Sumar├â┬®",
@@ -19620,8 +19627,9 @@
     "phone": "11 3865-8337 / 9 9606-3921 DA LOJA / 99606-5240 JOS├â┬ë",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Di Andr├â┬®a",
@@ -19661,8 +19669,9 @@
     "phone": "11 5102 4918/ 1198146-4056 DA LOJA / 11 970823983 VINICIUS",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "BAR DO PEIXE",
@@ -19674,8 +19683,9 @@
     "phone": "11 2924 4867",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "KAD├â┬ö SUSHI BAR",
