@@ -19992,8 +19992,9 @@
     "phone": "11 99425-9608 CARLA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "POBRE JUAN",
@@ -20047,8 +20048,9 @@
     "phone": "11 3477-4642",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Santiago Padaria Artesanal",
@@ -20158,8 +20160,9 @@
     "phone": "11 99597-2105",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Evvai",
@@ -20188,8 +20191,9 @@
     "phone": "4204-2450 / (11) 4204-2430",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "BACIO DI LATTE",
@@ -20243,8 +20247,9 @@
     "phone": "11 94573-5064 ALEXANDRE/ 11 3846-0389",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Grecco Cozinha Ru├î┬üstica",
@@ -20270,8 +20275,9 @@
     "phone": "(11) 2503-5930",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Padaria Michelli",
@@ -20297,8 +20303,9 @@
     "phone": "011 38850460",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "ITZZA",
@@ -20396,8 +20403,9 @@
     "phone": "(11) 2639-2077",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Cantina do Piero",
@@ -20409,8 +20417,9 @@
     "phone": "(11) 3062-9635",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Sorveteria Italian Dessert",
@@ -20436,8 +20445,9 @@
     "phone": "3813-2017",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Temaki Fry",
@@ -20491,8 +20501,9 @@
     "phone": "11 3360 3651",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "EMP├â┬ôRIO SANTA MARIA",
@@ -20518,8 +20529,9 @@
     "phone": "3502-4341 / 94300-1700 STEPHANIE /  998368652 TATIANA",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "HAMB├â┬ÜRGUER DO SEU OSWALDO",
@@ -20531,8 +20543,9 @@
     "phone": "N TEM",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "CHIP├é┬┤S BURGER",
@@ -20544,8 +20557,9 @@
     "phone": "2099-2803",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "Rosso Burguer",
@@ -20571,8 +20585,9 @@
     "phone": "(11) 99199-6192",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-15"
   },
   {
     "name": "NOSSA CARNE",
