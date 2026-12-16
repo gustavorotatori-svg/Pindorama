@@ -6,6 +6,29 @@ concurrency:
 
 on:
   workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Max sends (stop-on-N). Empty = default'
+        required: false
+        type: string
+      step:
+        description: 'email1 | followup | all'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - email1
+          - followup
+      file:
+        description: 'Optional lote JSON path in repo (lote-only)'
+        required: false
+        type: string
+      dry_run:
+        description: 'Dry run (no sends, no writes)'
+        required: false
+        default: false
+        type: boolean
   schedule:
     - cron: '*/15 * * * *'
 
@@ -43,7 +66,19 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Pipeline (somente destinatarios verificados + followups)
-        run: node pipeline.mjs --all
+        env:
+          INPUT_LIMIT: ${{ github.event.inputs.limit }}
+          INPUT_STEP: ${{ github.event.inputs.step }}
+          INPUT_FILE: ${{ github.event.inputs.file }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          ARGS="--all"
+          if [ -n "$INPUT_FILE" ]; then ARGS="$ARGS --file $INPUT_FILE"; fi
+          if [ -n "$INPUT_LIMIT" ]; then ARGS="$ARGS --limit $INPUT_LIMIT"; fi
+          if [ -n "$INPUT_STEP" ]; then ARGS="$ARGS --step $INPUT_STEP"; fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "RUN: node pipeline.mjs $ARGS"
+          node pipeline.mjs $ARGS
 
       - name: Dashboard metrics
         run: node metrics.mjs
