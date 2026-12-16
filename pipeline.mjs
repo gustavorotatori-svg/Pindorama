@@ -62,12 +62,12 @@ const COCKTAIL_TYPES = new Set([
   'hotel', 'clube', 'lounge', 'pub', 'wine_bar', 'steakhouse',
   'churrascaria', 'cafeteria'
 ]);
-const COCKTAIL_TYPE_RE = /(^|_)(bar|coquetel|coquetelaria|gastrobar|bistro|bistrô|balada|restaurante|hotel|clube|lounge|pub|wine_bar|steakhouse|churrascaria|cafeteria|sushi|japonesa)(_|$)/;
+const COCKTAIL_TYPE_RE = /(^|[\/_\-\s])(bar|coquetel|coquetelaria|gastrobar|bistro|bistrô|balada|restaurante|hotel|clube|lounge|pub|wine_bar|steakhouse|churrascaria|cafeteria|sushi|japonesa)([\/_\-\s]|$)/;
 function isCocktailICP(lead) {
   const t = String(lead?.type || '').toLowerCase().trim();
   return !!t && (COCKTAIL_TYPES.has(t) || COCKTAIL_TYPE_RE.test(t));
 }
-const EMPORIO_TYPE_RE = /(^|_)(emporio|naturais|granel|suplement|loja_bebidas)(_|$)/;
+const EMPORIO_TYPE_RE = /(^|[\/_\-\s])(emporio|naturais|granel|suplement|loja_bebidas)([\/_\-\s]|$)/;
 function isEmporioICP(lead) {
   const t = String(lead?.type || '').toLowerCase().trim();
   return !!t && EMPORIO_TYPE_RE.test(t);
@@ -369,7 +369,7 @@ async function sendEmail1(maxSent = Infinity, opts = {}) {
       leads.filter(x => x.email1).map(x => String(x.email || '').toLowerCase())
     );
     let pending = leads
-      .filter(x => x.name && !x.email1 && !contactedEmails.has(String(x.email || '').toLowerCase()) && !x.invalidEmail && !x.doNotContact && !failed.has(x.email) && !seen.has(String(x.email||'').toLowerCase()) && x.email && isAllowedICP(x) && (x.targetProfile === 'A/B' || x.targetProfile === 'C/D') && !emailFrozen(x) && !x.emailCycleClosed);
+      .filter(x => x.name && !x.email1 && !contactedEmails.has(String(x.email || '').toLowerCase()) && !x.invalidEmail && !x.doNotContact && !failed.has(x.email) && !seen.has(String(x.email||'').toLowerCase()) && x.email && isAllowedICP(x) && (['A','B','C','D','A/B','C/D','AB','CD'].includes(String(x.targetProfile||''))) && !emailFrozen(x) && !x.emailCycleClosed);
     if (allow) pending = pending.filter(x => allow.has(String(x.email || '').toLowerCase()));
     if (allowOrder) {
       const rank = new Map(allowOrder.map((e,i)=>[String(e).toLowerCase(), i]));
