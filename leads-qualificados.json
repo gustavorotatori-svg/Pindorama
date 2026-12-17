@@ -22942,8 +22942,9 @@
     "phone": "1199799-5147",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-17"
   },
   {
     "name": "Canto do Picu├â┬¡",
@@ -22995,8 +22996,9 @@
     "phone": "1197103-6425",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-17"
   },
   {
     "name": "31 RESTAURANTE",
@@ -34452,10 +34454,11 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-10-13",
     "emailSource": "https://www.instagram.com/barexquisito/",
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-17"
   },
   {
     "name": "Padaria St. Chico",
@@ -37945,9 +37948,10 @@
     "emailDomainMxVerified": true,
     "status": "contacted",
     "template": "consultivo",
-    "email1": false,
+    "email1": true,
     "targetProfile": "C/D",
-    "email2": false
+    "email2": false,
+    "date1": "2026-12-17"
   },
   {
     "name": "Varanda do Cambuci",
@@ -58326,9 +58330,10 @@
     "emailVerifiedAt": "2026-10-18",
     "mxVerified": true,
     "template": "consultivo",
-    "email1": false,
+    "email1": true,
     "email2": false,
-    "targetProfile": "C/D"
+    "targetProfile": "C/D",
+    "date1": "2026-12-17"
   },
   {
     "name": "Viva o Churrasco Lapa",
@@ -66879,7 +66884,7 @@
     "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66895,7 +66900,8 @@
     "template": "consultivo",
     "website": "https://unarooftop.com.br/",
     "emailSource": "https://unarooftop.com.br/fale-conosco/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -66917,7 +66923,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66933,7 +66939,8 @@
     "template": "consultivo",
     "website": "https://300skybar.com.br/",
     "emailSource": "https://300skybar.com.br/contato-2/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": true,
@@ -66956,7 +66963,7 @@
     "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66972,7 +66979,8 @@
     "template": "consultivo",
     "website": "https://www.cartolabar.com.br/",
     "emailSource": "https://www.cartolabar.com.br/contato",
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -66994,7 +67002,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67010,7 +67018,8 @@
     "template": "consultivo",
     "website": "https://fasano.com.br/gastronomia/bar-da-piscina-sao-paulo-itaim/",
     "emailSource": "https://fasano.com.br/gastronomia/bar-da-piscina-sao-paulo-itaim/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": true,
@@ -67617,7 +67626,7 @@
     "date1": "2026-11-25"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67634,7 +67643,8 @@
     "template": "consultivo",
     "website": "https://pullmanguarulhos.com/gastronomia/base-bar",
     "emailSource": "https://pullmanguarulhos.com/gastronomia/base-bar",
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "date1": "2026-12-17"
   },
   {
     "email1": true,
