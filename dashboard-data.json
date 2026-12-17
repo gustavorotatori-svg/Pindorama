@@ -1,19 +1,19 @@
 {
-  "lastUpdate": "2026-12-17T10:52:17.894Z",
+  "lastUpdate": "2026-12-17T17:09:36.034Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4067,
   "emails": {
-    "email1": 2652,
+    "email1": 2672,
     "email2": 66,
     "email3": 0,
-    "total": 2718
+    "total": 2738
   },
   "whatsapp": {
     "today": 0,
     "total": 262
   },
   "responses": 9,
-  "pending": 540,
+  "pending": 522,
   "daily": [
     {
       "date": "2026-11-18",
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0
+      "count": 20
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 898,
+      "email1": 918,
       "email2": 0,
       "email3": 0,
-      "total": 898
+      "total": 918
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,144 @@
   ],
   "recentLeads": [
     {
-      "name": "Burguer Game",
+      "name": "Evvai",
       "type": "restaurante",
+      "neighborhood": "Pinheiros",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "Yamagawa Sushi",
+      "name": "VIGGA BAR",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "CHERIE DOUCES",
+      "name": "Barletta Ristorante",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "KOI Restaurante",
+      "name": "Exquisito ! Bar",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "P├â┬® no Parque",
-      "type": "restaurante",
+      "name": "Bar da Zilda",
+      "type": "bar_restaurante_cachaca_cambuci",
+      "neighborhood": "Paranapiacaba",
+      "city": "Santo Andre",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "Litoral Norte Bar",
-      "type": "restaurante",
+      "name": "Premier Haus Brooklin",
+      "type": "churrascaria",
+      "neighborhood": "Brooklin",
+      "city": "Sao Paulo",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "UP COZINHA & BAR",
-      "type": "restaurante",
+      "name": "EXIT - Cocktail Bar",
+      "type": "bar",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "Panificadora Estrela do Sumar├â┬®",
+      "name": "Nelita Restaurante",
       "type": "restaurante",
+      "neighborhood": "Pinheiros",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "BANANA JUICE",
-      "type": "restaurante",
+      "name": "Pé de Manga",
+      "type": "bar/restaurante",
+      "neighborhood": "Vila Madalena",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "BAR DO PEIXE",
-      "type": "restaurante",
+      "name": "Patriarca Bar",
+      "type": "bar",
+      "neighborhood": "Vila Madalena",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "Flor do Para├â┬¡so",
-      "type": "restaurante",
+      "name": "St. Paul's Pub",
+      "type": "bar/pub",
+      "neighborhood": "Vila Madalena",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     },
     {
-      "name": "HAMBURGUERIA SP",
-      "type": "restaurante",
+      "name": "Una Rooftop",
+      "type": "rooftop/bar",
+      "neighborhood": "Santana",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-15"
+      "date1": "2026-12-17"
     }
   ],
   "funnel": {
     "leads": 4067,
-    "email1": 2652,
+    "email1": 2672,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 234,
+    "leads": 254,
     "emails": {
-      "email1": 234,
+      "email1": 254,
       "email2": 0,
       "email3": 0,
-      "total": 234,
+      "total": 254,
       "responses": 0
     }
   },
   "month": {
-    "leads": 898,
+    "leads": 918,
     "emails": {
-      "email1": 898,
+      "email1": 918,
       "email2": 0,
       "email3": 0,
-      "total": 898,
+      "total": 918,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2653,
+    "leads": 2673,
     "emails": {
-      "email1": 2652,
+      "email1": 2672,
       "email2": 66,
       "email3": 0,
-      "total": 2718,
+      "total": 2738,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4067,
     "emails": {
-      "email1": 2652,
+      "email1": 2672,
       "email2": 66,
       "email3": 0,
-      "total": 2718
+      "total": 2738
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,13 +372,13 @@
     {
       "name": "restaurante",
       "total": 2139,
-      "email1": 1535,
+      "email1": 1541,
       "responded": 1
     },
     {
       "name": "bar",
       "total": 624,
-      "email1": 596,
+      "email1": 601,
       "responded": 0
     },
     {
@@ -554,7 +564,7 @@
     {
       "name": "churrascaria",
       "total": 5,
-      "email1": 4,
+      "email1": 5,
       "responded": 0
     },
     {
@@ -590,13 +600,13 @@
     {
       "name": "bar/restaurante",
       "total": 3,
-      "email1": 0,
+      "email1": 2,
       "responded": 0
     },
     {
       "name": "rooftop/bar",
       "total": 3,
-      "email1": 0,
+      "email1": 3,
       "responded": 0
     },
     {
@@ -656,7 +666,7 @@
     {
       "name": "bar_restaurante_cachaca_cambuci",
       "total": 1,
-      "email1": 0,
+      "email1": 1,
       "responded": 0
     },
     {
@@ -956,13 +966,13 @@
     {
       "name": "bar/pub",
       "total": 1,
-      "email1": 0,
+      "email1": 1,
       "responded": 0
     },
     {
       "name": "bar/rooftop",
       "total": 1,
-      "email1": 0,
+      "email1": 1,
       "responded": 0
     }
   ]
