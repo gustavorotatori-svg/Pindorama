@@ -20174,12 +20174,13 @@
     "phone": "(11) 3062-1160",
     "template": "consultivo",
     "website": "https://www.evvai.com.br/",
-    "email1": false,
+    "email1": true,
     "targetProfile": "A",
     "emailVerified": true,
     "emailVerifiedAt": "2026-11-18",
     "mxVerified": true,
-    "emailSource": "https://www.evvai.com.br/"
+    "emailSource": "https://www.evvai.com.br/",
+    "date1": "2026-12-17"
   },
   {
     "name": "CARNES WESSEL",
@@ -66740,7 +66741,7 @@
     "date1": "2026-11-14"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66756,7 +66757,8 @@
     "template": "consultivo",
     "website": "https://exitbarsp.com.br/",
     "emailSource": "https://exitbarsp.com.br/contato",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -66778,7 +66780,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66794,7 +66796,8 @@
     "template": "consultivo",
     "website": "https://nelitarestaurante.com.br/",
     "emailSource": "https://nelitarestaurante.com.br/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -66816,7 +66819,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66832,10 +66835,11 @@
     "template": "consultivo",
     "website": "https://www.pedemanga.com.br/",
     "emailSource": "https://www.pedemanga.com.br/coquetelaria/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66851,10 +66855,11 @@
     "template": "consultivo",
     "website": "https://www.patriarcabar.com.br/",
     "emailSource": "https://www.patriarcabar.com.br/contato",
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66870,7 +66875,8 @@
     "template": "consultivo",
     "website": "https://www.stpaulspub.com.br/",
     "emailSource": "https://www.stpaulspub.com.br/",
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -66930,7 +66936,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -66946,7 +66952,8 @@
     "template": "consultivo",
     "website": "https://garoabar.com.br/",
     "emailSource": "https://garoabar.com.br/contato/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
@@ -67006,7 +67013,7 @@
     "targetProfile": "A"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67022,10 +67029,11 @@
     "template": "consultivo",
     "website": "https://highlinebar.com.br/",
     "emailSource": "https://highlineeventos.com.br/contato",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67041,10 +67049,11 @@
     "template": "consultivo",
     "website": "https://www.paroquiabar.com.br/",
     "emailSource": "https://www.paroquiabar.com.br/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67060,7 +67069,8 @@
     "template": "consultivo",
     "website": "https://www.barprovidencia.com.br/",
     "emailSource": "https://www.barprovidencia.com.br/",
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "date1": "2026-12-17"
   },
   {
     "email1": false,
