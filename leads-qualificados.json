@@ -867,7 +867,7 @@
     "template": "consultivo",
     "phone": "(11) 95663-8464",
     "website": "https://oficialbenedetto.com",
-    "email1": false,
+    "email1": true,
     "whatsappSent": true,
     "whatsappDate": "2026-08-03",
     "email2": false,
@@ -877,7 +877,8 @@
     "source": "site oficial",
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
-    "mxVerified": true
+    "mxVerified": true,
+    "date1": "2026-12-18"
   },
   {
     "name": "├ömad├í Bar",
@@ -67714,7 +67715,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
-    "targetProfile": "A/B"
+    "targetProfile": "A/B",
+    "email1": true,
+    "date1": "2026-12-18"
   },
   {
     "name": "Adega Alentejana",
@@ -67726,7 +67729,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "email1": true,
+    "date1": "2026-12-18"
   },
   {
     "name": "Ryo Gastronomia",
@@ -67738,7 +67743,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-18"
   },
   {
     "name": "Yorimichi Izakaya",
@@ -67750,7 +67757,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-18"
   },
   {
     "name": "Yubari",
@@ -67762,6 +67771,8 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-18"
   }
 ]

@@ -57,7 +57,7 @@ Adega da Vila Mariana;contato@mcastilhocontabil.com.br;;(11) 5555-5555;Rua Tanga
 Degusti Vinhos;atendimento@degusti.com.br;(11) 95666-2244;(11) 95666-2244;Av. Ibirapuera, 3103 - Shopping Ibirapuera, Moema;Moema;adega;2026-10-30;;;2026-10-16
 Adega do Louro;contato@adegadolouro.com.br;(11) 98435-8533;(11) 98435-8533;Rua Rio Grande, 703 - Vila Clementino;Vila Clementino;adega;;;;2026-08-03
 WinePRO;winepro@winepro.com.br;(11) 99662-0398;(11) 99662-0398;Rua Medeiros de Albuquerque, 295 - Vila Madalena;Vila Madalena;adega;2026-10-30;;;2026-08-03
-Benedetto Adega Boutique;contato@oficialbenedetto.com;(11) 95663-8464;(11) 95663-8464;S├úo Paulo - SP;S├úo Paulo;adega;;;;2026-08-03
+Oficial Benedetto;contato@oficialbenedetto.com;(11) 95663-8464;(11) 95663-8464;S├úo Paulo - SP;S├úo Paulo;emporio;2026-12-18;;;2026-08-03
 ├ömad├í Bar;contato@omadabar.com.br;;(11) 3812-4342;Rua Mourato Coelho, 1084 - Vila Madalena;Vila Madalena;bar;2026-11-01;;;
 Adega Corradini;adegacorradini@hotmail.com;;(11) 3791-2388;R. Gon├ºalves Ledo, 551 - Ipiranga;Ipiranga;adega;;;;
 Emp├│rio & Adega Morumbi;emporioadegamorumbi@gmail.com;(11) 94448-9884;(11) 94448-9884;R. Dr. Luiz Migliano, 2050 Loja 6 - Morumbi;Morumbi;adega;2026-10-30;;;2026-08-03
@@ -483,7 +483,7 @@ ST. JOHN`S;stjohns@stjohns.com.br;;2295 0677 / 976934958;;;bar;2026-11-24;;;
 CAUL├â┬ì LOUNGE BAR;carol@grupodrk.com.br;;3197-5838/ 4680-2965 MKT;;;bar;2026-11-24;;;
 Nohar Steak Bar;contato@noharbar.com.br;;11 2097-2819;;;bar;2026-11-24;;;
 PITICO;pitico@opitico.com;;3582-7365 / 3360-5595 MKT;;;bar;2026-11-24;;;
-DUTCH FOOD BEER;contato@dutchfoodbeer.com.br;;3405-3903 / (11) 2507-0477 WPP;;;bar;2026-11-24;;;
+Dutch Food & Beer;contato@dutchfoodbeer.com.br;;3405-3903 / (11) 2507-0477 WPP;;;bar/restaurante;2026-11-24;;;
 GUILHOTINA;contato@guilhotinabar.com.br;;11 3031 0955;;;bar;2026-11-05;;;
 O Pasquim Bar e Prosa;reservas@opasquimbar.com.br;;11 99919-7767 SOMENTE RESERVAS/ 11 2337-9487 / 11  2305 7737;;;bar;2026-11-24;;;
 VILA SARITA;vilasaritabar@gmail.com;;11 3774-5458/ 11 3774-5258 / 971660516;;;bar;2026-11-26;;;
@@ -776,7 +776,7 @@ Sushi Bar Hamatyo;hamatyo@hamatyo.com.br;;11 3813 1586;;;restaurante;2026-11-29;
 PAPILA DELI;mkt@papiladeli.com;;97415-5940;;;restaurante;2026-11-29;;;
 Sapore & Art Pizzaria;saporeart@gmail.com;;11 2939-8705 / 11 98103-4114 LEONARDO;;;restaurante;2026-12-08;;;
 Jullia Pizza Bar;contato@jullia.com.br;;11 2959 5077;;;restaurante;2026-11-29;;;
-├░┬Ø┬Ö┬╗├░┬Ø┬Ö┬┤├░┬Ø┬Ö┬Â├░┬Ø┬Ö┬Â├░┬Ø┬Ö┬┤├░┬Ø┬Ü┬ü├░┬Ø┬Ö┬░ ├░┬Ø┬Ö┬┐├░┬Ø┬Ö┬©├░┬Ø┬Ü┬ë├░┬Ø┬Ü┬ë├░┬Ø┬Ö┬░ ├░┬Ø┬Ö┬¢├░┬Ø┬Ö...;contato@pizzerialeggera.com.br;;11 3862-2581 / 3884-6585;;;restaurante;2026-11-29;;;
+�,�,�,W�,�,�,$�,�,�,��,�,�,��,�,�,$�,�,�,��,�,�,� �,�,�,�,�,�,��,�,�,��,�,�,��,�,�,� �,�,�,��,�,�...;contato@pizzerialeggera.com.br;;11 3862-2581 / 3884-6585;;;restaurante;2026-11-29;;;
 MEIME PIZZARIA;pizzaepizzas@globo.com;;11 2952 8366 / 99684 5607 / 112973-0709 DENIS;;;restaurante;2026-11-29;;;
 Veridiana Pizzaria;ninaloscalzo@gmail.com;;3801-9000 / 3120-5050 / 11 93147-5811 NINA;;;restaurante;2026-12-08;;;
 Moinho Pizzaria;moinhopizzaria@uol.com.br;;11 4472-9140 / 1193099-4576;;;restaurante;2026-12-08;;;
@@ -1685,7 +1685,7 @@ Lo Sal Peruano;losalperuano@gmail.com;;(11) 96841-1098 / 11995337475 / 1198711-2
 EXPEDITO BAR;expeditobarespeto@gmail.com;;1121574808;;;restaurante;;;;
 Sr Gelatto Gourmet;financeiro.srgelatto@gmail.com;;N TEM;;;restaurante;;;;
 NOSOTROS;silva.miranda.sp@gmail.com;;11 2985-5020 / 1196647-7472 ALANA;;;restaurante;;;;
-├░┬Ø┬ù┬ú├░┬Ø┬ù┬Â├░┬Ø┬ù┬░├░┬Ø┬ù┬░├░┬Ø┬ù┬Â├░┬Ø┬ù┬╗├░┬Ø┬ù┬Â ├░┬Ø┬ù┬û├░┬Ø┬ÿ┬é├░┬Ø┬ù┬░├░┬Ø┬ù┬Â├░┬Ø┬ù┬╗├░┬Ø┬ù┬«;mktpiccini@gmail.com;;113476-3393;;;restaurante;;;;
+�,�,�,��,�,�,��,�,�,��,�,�,��,�,�,��,�,�,W�,�,�,� �,�,�,��,�,�,��,�,�,��,�,�,��,�,�,W�,�,�,�;mktpiccini@gmail.com;;113476-3393;;;restaurante;;;;
 KISU;financeiro@kisusp.com.br;;11 3088-3388 / 81 99205-7455 CARLOS PIMENTA;;;restaurante;2026-12-03;;;
 METZI;contato@metzi.com.br;;1198045-5022;;;restaurante;2026-12-03;;;
 Handz By Rodrigo Einsfeld;rodrigo.handz@gmail.com;;1194195-3954;;;restaurante;;;;
@@ -2149,7 +2149,7 @@ Alfarre Restaurante e Forneria;alfarree@gmail.com;;11 4436-1595 / 11 997515392 E
 MAKE PIZZAS;makepizzas2021@gmail.com;;11 971595995;;;restaurante;;;;
 Petit Donuts | Loja de Donuts;petitdonuts@yahoo.com;;11 99326-0593;;;restaurante;;;;
 Padaria karina;padariakarina@padariakarina.com.br;;11 99606-6826;;;restaurante;2026-12-05;;;
-D├â┬Âner Shawarma;falecomdoneshawarma@gmail.com;;11 978972915;;;restaurante;;;;
+D�,�ner Shawarma;falecomdoneshawarma@gmail.com;;11 978972915;;;restaurante;;;;
 302 Burger;302burger@gmail.com;;11 954295952;;;restaurante;;;;
 O Xapero Hamburgueria;ev.pereira@yahoo.com.br;;(11) 95398-6605 /  (11) 4317-3999 / 11 947670209 PATRICIA;;;restaurante;;;;
 Tatu Bola Sa├î┬âo Bernardo;reservas.sb@tatubolabar.com.br;;11 43174727 / alifegroup (11) 5594-8505;;;restaurante;2026-12-05;;;
@@ -2378,7 +2378,7 @@ Yo Ho Pub;contato@yohopub.com;;;Osasco;Vila Campesina;bar;2026-11-12;;;
 Clube Outs;eduouts@gmail.com;;;S├úo Paulo;Consolação;balada;2026-11-03;;;
 Forcato Commerce;contato@forcato.com.br;(11) 91665-0598;;Guarulhos;;distribuidora;2026-11-14;;;2026-08-22
 Distribuidora de Bebidas JG;vendas@distribuidorajg.com.br;;;S├úo Bernardo do Campo;;distribuidora;2026-11-14;;;
-G&T Bar;info@gtginbar.com.br;(11) 98535-8000;;S├úo Paulo;Jardins;bar;2026-11-01;;;2026-09-07
+G&T Gin Bar;info@gtginbar.com.br;;;S├úo Paulo;Jardins;bar_coquetelaria;2026-11-01;;;2026-09-07
 WixBar;comercial4@wixbartenders.com.br;;;S├úo Paulo;São Paulo;bar;2026-11-05;;;
 703 Coquetelaria;contato@703coquetelaria.com.br;;;S├úo Paulo;São Paulo;bar;2026-11-05;;;
 Arte Vieira Coquetelaria;contato@artevieira.com;;;S├úo Paulo;São Paulo;bar;2026-11-05;;;
@@ -2480,7 +2480,7 @@ Boiadeiro Grill Diadema;contato@boiadeirogrill.com.br;;(11) 4075-2248;Avenida Do
 Gaia Restaurante;contato@gaiarestaurante.com.br;;(11) 4396-5606;Rua Mateos Demarchi, 145 - Demarchi - São Bernardo do Campo;Demarchi;restaurante;2026-11-13;;;
 Cantinho do Luiz;contato@cantinhodoluiz.com.br;;(11) 4354-0311;Avenida Amazonas, 168 - Riacho Grande - São Bernardo do Campo;Riacho Grande;restaurante;2026-11-13;;;
 Fahrenheit JK Iguatemi;marketing@restf.com.br;;(11) 3152-6040;Avenida Presidente Juscelino Kubitschek, 2041 - Shopping JK Iguatemi, 3o piso - Vila Olimpia - Sao Paulo;Vila Olimpia;restaurante;2026-11-02;;;
-Seen Restaurant & Bar;reservas@seensp.com;+55 11 91635-3751;+55 11 91635-3751;Alameda Santos, 1437 - 23º andar - São Paulo;Jardins;bar;2026-11-01;;;2026-08-20
+SEEN São Paulo;reservas@seensp.com;+55 11 91635-3751;+55 11 91635-3751;Alameda Santos, 1437 - 23º andar - São Paulo;Jardins;bar/restaurante;2026-11-01;;;2026-08-20
 Adega Morais;;+55 11 99423-9844;+55 11 99423-9844;Barueri;;adega;;;;2026-09-10
 Confianca Atacadista de Bebidas;;(11) 93071-3396;(11) 93071-3396;Avenida Sapopemba, 14710 - Sao Paulo;Sapopemba;distribuidora;;;;2026-09-11
 Nossa Distribuidora Bebidas;;(11) 99950-3806;(11) 99950-3806;Osasco;;distribuidora;;;;2026-10-19
@@ -2868,23 +2868,23 @@ Gorooh Burguer;adm@goroohburguer.com.br;;(11) 94055-0969 N TEM WPP / (11) 930193
 Milk & Mellow;jorge@alvk.com.br;;(11) 4118-7878 wpp / 11 31684516 / 11 99975-2900 ROBERTA / 11 97668-1652 JORGE;São Paulo (SP);;restaurante;2026-11-11;;;
 BLACK TRUNCK BRASIL;financeiro@blacktrunkbrasil.com.br;;112925-2600   /  11 99737-6297 / 11 952970784 LUCAS;São Paulo (SP);;restaurante;2026-11-11;;;
 ANTONIETTA CUCINA;contato@regionaljacaranda.com.br;;11 96511-5684 ALESSANDRO / 3083-3003 NATALIA;São Paulo (SP);;restaurante;2026-11-11;;;
-BIO - COMER SAUDÃVEL;adm@restaurantebio.com.br;;11 3071-1968 / 3071-1789 DIRETO / 982686276 DANIEL;São Paulo (SP);;restaurante;2026-11-11;;;
+BIO - COMER SAUDÁVEL;adm@restaurantebio.com.br;;11 3071-1968 / 3071-1789 DIRETO / 982686276 DANIEL;São Paulo (SP);;restaurante;2026-11-11;;;
 CIAO! VINO & BIRRA;ciao@ciaovinoebirra.com.br;;11 2306-3561;São Paulo (SP);;restaurante;2026-11-10;;;
-KAÃ RESTAURANTE;contato@kaarestaurante.com.br;;11 3045-0043/11 4637-3820 MKT;São Paulo (SP);;restaurante;2026-11-10;;;
+KAÁ RESTAURANTE;contato@kaarestaurante.com.br;;11 3045-0043/11 4637-3820 MKT;São Paulo (SP);;restaurante;2026-11-10;;;
 Doceria Food Shop;contato@doceriafoodshop.com.br;;11 3966-5402;São Paulo (SP);;restaurante;2026-11-11;;;
-AteliÃª Dona Formiga;contato@ateliedonaformiga.com.br;;11 2574-8491 TEM WHATS;São Paulo (SP);;restaurante;2026-11-11;;;
+Ateliê Dona Formiga;contato@ateliedonaformiga.com.br;;11 2574-8491 TEM WHATS;São Paulo (SP);;restaurante;2026-11-11;;;
 Esquina do Fuad;contato@esquinagrill.com.br;;11 3666-4493/ 2679-2593 direto;São Paulo (SP);;restaurante;2026-11-10;;;
-LAPIN CAFÃ ET BISTROT;compras@lapinrestaurante.com.br;;2157-6541 /  11 97133-6541;São Paulo (SP);;restaurante;2026-11-10;;;
-Black`n Load CafÃ©s Especiais;contato@blacknload.com;;N TEM;São Paulo (SP);;restaurante;2026-11-12;;;
+LAPIN CAFÉ ET BISTROT;compras@lapinrestaurante.com.br;;2157-6541 /  11 97133-6541;São Paulo (SP);;restaurante;2026-11-10;;;
+Black`n Load Cafés Especiais;contato@blacknload.com;;N TEM;São Paulo (SP);;restaurante;2026-11-12;;;
 Partisans Pub;contato@partisanspub.com.br;;11 2361-6457;São Paulo (SP);;bar;2026-11-10;;;
 Pita Bar e Kebab;contato@pita.com.br;;(11) 3774-1790;São Paulo (SP);;bar;2026-11-10;;;
-el CarbÃ³n;contato@elcarbon.com.br;;(11) 4171-0727/ 958407871;São Paulo (SP);;restaurante;2026-11-10;;;
+el Carbón;contato@elcarbon.com.br;;(11) 4171-0727/ 958407871;São Paulo (SP);;restaurante;2026-11-10;;;
 TIMO CUCINA;contato@timorestaurante.com.br;;4115-9098/ 95840-7871 RAFAELA MKT;São Paulo (SP);;restaurante;2026-11-10;;;
 TEA CONNECTION;oi@teaconnection.com.br;;11 3063-4018 /  (11) 99531-8468 Delivery;São Paulo (SP);;restaurante;2026-11-10;;;
 PASTAGRANO;atendimento@pastagrano.com.br;;5523-0512 /  (11) 98128-9920 DANIEL / 11 97588-3758;São Paulo (SP);;restaurante;2026-11-10;;;
-MONTE LÃBANO;contato@gastronomiamontelibano.com.br;;11 3229-4413 / 3226-3544;São Paulo (SP);;restaurante;2026-11-10;;;
+MONTE LÍBANO;contato@gastronomiamontelibano.com.br;;11 3229-4413 / 3226-3544;São Paulo (SP);;restaurante;2026-11-10;;;
 LE BON GÃTEAU;eliana@lebongateau.com.br;;3032-0003;São Paulo (SP);;restaurante;2026-11-10;;;
-NOX SANDUÃCHE BAR;atendimento@noxsanduichebar.com;;3675-2745 / 995498849 EDUARDO;São Paulo (SP);;bar;2026-11-10;;;
+NOX SANDUÍCHE BAR;atendimento@noxsanduichebar.com;;3675-2745 / 995498849 EDUARDO;São Paulo (SP);;bar;2026-11-10;;;
 PRIME BEEF;sac@primebeef.com.br;;11 5052-8320/ 1194713-8129 JOSI;São Paulo (SP);;restaurante;2026-11-10;;;
 Lolla Meets Fire;contato@lollameetsfire.com.br;;(11) 36248124 / 11 99798-0509 CAROL;São Paulo (SP);;restaurante;2026-11-10;;;
 Padaria Leticia;contatos@padarialeticia.com.br;;11-3021-5258;São Paulo (SP);;restaurante;2026-11-10;;;
@@ -2896,22 +2896,22 @@ GUADALAJARA MEXICAN FOOD;contato@guadalajaramexicanfood.com.br;;11 2693 1080 / 1
 PINA;info@pina.restaurant;;3071-2501/ 1199611-5529;São Paulo (SP);;restaurante;2026-11-10;;;
 BAROLO TRATTORIA;reservas@barolotrattoriasp.com.br;;3064-3406;São Paulo (SP);;restaurante;2026-11-10;;;
 Cantina San Marco;sanmarco@cantinasanmarco.com.br;;11 2292-3193;São Paulo (SP);Mooca;restaurante;2026-11-10;;;
-CÃR;contato@corgastronomia.com.br;;11 37262908 / 19 998635942 DAVI;São Paulo (SP);;restaurante;2026-11-10;;;
+CÓR;contato@corgastronomia.com.br;;11 37262908 / 19 998635942 DAVI;São Paulo (SP);;restaurante;2026-11-10;;;
 SERAFINA;contato@serafinarestaurante.com.br;;11 3081-3702 / 3081-9591;São Paulo (SP);;restaurante;2026-11-10;;;
 HAKKEN;comercial@hakken.com.br;;11 2268 2461 / 99769-1354;São Paulo (SP);;restaurante;2026-11-10;;;
 SENSI;contato@burgertable.com.br;;2478-5099;São Paulo (SP);;restaurante;2026-11-10;;;
-Rancho da TraÃ­ra;mogi@ranchotraira.com.br;;11 47617142/ 47367544 / 11 98851-4546 delivery / 11 99472-4988 LARISSA DO MKT;São Paulo (SP);;restaurante;2026-11-10;;;
+Rancho da Traíra;mogi@ranchotraira.com.br;;11 47617142/ 47367544 / 11 98851-4546 delivery / 11 99472-4988 LARISSA DO MKT;São Paulo (SP);;restaurante;2026-11-10;;;
 JAPA SUSHI E BAR;contato@japasushi.com.br;;11 2950-9799;São Paulo (SP);;restaurante;2026-11-10;;;
-Rota do AcarajÃ©;restaurante@rotadoacarajã©.com.br;;3668-6222 / (11) 3892-6222;São Paulo;;restaurante;2026-11-13;;;
+Rota do Acarajé;restaurante@rotadoacarajã©.com.br;;3668-6222 / (11) 3892-6222;São Paulo;;restaurante;2026-11-13;;;
 Brado Restaurante;brado@bradorestaurante.com.br;;11 3061-9293 WPP;São Paulo (SP);;restaurante;2026-11-10;;;
 JAPS;marketing@grupojaps.com.br;;11 23731800  // 11 954132818;São Paulo (SP);;restaurante;2026-11-10;;;
 MURAKAMI - chef Tsuyoshi Murakami;suzana@murakami.net.br;;3064-8868 /  971031186;São Paulo (SP);;restaurante;2026-11-10;;;
-Restaurante DÃ´ CulinÃ¡ria Japonesa;contato@doculinariajaponesa.com.br;;Pinheiros 93285-7617 e 3816-3958 / Jardins 93379-6455 e 3061-2835;São Paulo (SP);;restaurante;2026-11-10;;;
+Restaurante Dô Culinária Japonesa;contato@doculinariajaponesa.com.br;;Pinheiros 93285-7617 e 3816-3958 / Jardins 93379-6455 e 3061-2835;São Paulo (SP);;restaurante;2026-11-10;;;
 ARAGON;wori@aragonrestaurante.com.br;;11 3085-1877 / 11 97777-6999;São Paulo (SP);;restaurante;2026-11-10;;;
 Panificadora Vila Monumento;atendimento@panificadoravilamonumento.com.br;;11 2273-0552 / 11 94513-3087 LEANDRO/ 99501-3460 ELIETE;São Paulo (SP);Vila Monumento;restaurante;2026-11-10;;;
 Boteco Coutinho;contato@botecocoutinho.com.br;;11 3031-6586/11 3032-6068;São Paulo (SP);;bar;2026-11-10;;;
 MoDi Gastronomia;fernanda@modi.net.br;;3823-2663  / 3564-7031 / 11 99433-6529;São Paulo (SP);;restaurante;2026-11-10;;;
-TASCA DO ZÃ E DA MARIA;tascazemaria@globomail.com;;3062-5722/3064-0107;São Paulo;;restaurante;2026-11-13;;;
+TASCA DO ZÉ E DA MARIA;tascazemaria@globomail.com;;3062-5722/3064-0107;São Paulo;;restaurante;2026-11-13;;;
 WHAT`S ON TAP;contato@wot.com.br;;3846-1470 / (11) 96311-5227 DELIVERY /  11 98103-9985 SASSA;São Paulo (SP);;bar;2026-11-12;;;
 Pizzaria Monte Vero;contato@pizzariamontevero.com.br;;3167-4166 ITAIM - 96286-3489 JESSICA// 3554-0008 PARAISO // 3938-1111  SANTANA // 11 99253-3285 CARVALHO;São Paulo (SP);;restaurante;2026-11-12;;;
 CAVA BAR;contato@cavabar.com.br;;N TEM;São Paulo (SP);;bar;2026-11-10;;;
@@ -2928,7 +2928,7 @@ BURGER FUN;contato.bf@burguerfun.com.br;;3392-7199 / 97155-7927 loja;São Paulo 
 La Gloria Pizza Bar;lagloria@lagloriapizzabar.com.br;;11 5051-5329 / 11 5054-0909 / 947695830 WILLIAN;São Paulo (SP);;bar;2026-11-10;;;
 BAR DO ARNESTO;paulo@bardoarnesto.com.br;;(11) 3848-9432 / 94141-2404 JULIANO;São Paulo (SP);;bar;2026-11-12;;;
 Bao bar;contato@baobarsp.com.br;;11 25033565;São Paulo (SP);;bar;2026-11-12;;;
-TÃRREO BAR;arouche@terreobar.com.br;;N TEM;São Paulo (SP);;bar;2026-11-12;;;
+TÉRREO BAR;arouche@terreobar.com.br;;N TEM;São Paulo (SP);;bar;2026-11-12;;;
 Tonkotsu Barikote RAMEN MARU;maru@ramenmaru.com.br;;11 987210498;São Paulo (SP);;restaurante;2026-11-12;;;
 Mag Market;pedidos@magmarket.com.br;;11 93459-2024 ANDRINE;São Paulo (SP);;restaurante;2026-11-12;;;
 Coffee Lab;contato@coffelab.com.br;;11 33757400;São Paulo (SP);;restaurante;2026-11-12;;;
@@ -2945,7 +2945,7 @@ AE! Cozinha;contato@aecozinha.com.br;;011 3476-8521 wpp;São Paulo (SP);;restaur
 TGI Fridays Brasil;marketing@tgifridaysbrasil.com.br;;113090-9155 LOJA / 112306-3104 ESCRITORIO / 1130771010 /  11 942627067 AGATHA ATENDIMENTO / 11 98784-1401 DOANE;São Paulo (SP);;restaurante;2026-11-12;;;
 Chef Koji Yokomizo;bykoji@bykojimorumbi.com.br;;11 3624-7710 / 1193034-5454;São Paulo (SP);;restaurante;2026-11-12;;;
 ðððððððððð ðð ðð...;restaurante@strogonoffdavaleria.com;;(11)91000-3366;São Paulo (SP);;restaurante;2026-11-12;;;
-EspaÃ§o ArimbÃ¡;contato@arimbarestaurante.com.br;;11 3477-7063;São Paulo (SP);;restaurante;2026-11-12;;;
+Espaço Arimbá;contato@arimbarestaurante.com.br;;11 3477-7063;São Paulo (SP);;restaurante;2026-11-12;;;
 Nanako;restaurante@nanako.com.br;;(11) 5543-0313 / 11 971415492 ADRIANA / 55310233 DIRETO / 11996218115;São Paulo (SP);;restaurante;2026-11-12;;;
 Burger 700;contato@burger700.com.br;;11 2366-8223  / 11 3875-1029 mkt;São Paulo (SP);;restaurante;2026-11-12;;;
 MUNDIBAR;luciano@mundibar.com.br;;11 2776-8526;São Paulo (SP);;bar;2026-11-12;;;
@@ -2959,15 +2959,15 @@ BOX ST. BURGER BAR;boxst@boxst.com.br;;11 2495-9603;São Paulo (SP);;bar;2026-11
 Yakissoba Mix Sushi;contato@yakissobamix.com.br;;11 2401-3069 WPP;São Paulo (SP);;restaurante;2026-11-12;;;
 BRAVO BAR MOOCA;reservas@bravobar.com.br;;11 3586-3854 / 11 96608-0977 EDUARDO / 11 979992432 HENRIQUE / 11 957448350;São Paulo (SP);Mooca;bar;2026-11-12;;;
 Mila;mila@otito.com.br;;112925-8442 / 11 945370741 TITO PROPIETARIO / 11982025179 Lucas;São Paulo (SP);;restaurante;2026-11-12;;;
-FÃRNO;pedro@garagemdopadeiro.com;;(11) 98195-7207  / 11 984553272 GABRIEL;São Paulo (SP);;restaurante;2026-11-12;;;
+FÔRNO;pedro@garagemdopadeiro.com;;(11) 98195-7207  / 11 984553272 GABRIEL;São Paulo (SP);;restaurante;2026-11-12;;;
 VORTEX BREWHOUSE;gerencia@cervejariavortex.com.br;;112506-5504 WPP / (11) 5184-0526 / 11 976877926 PEDRO;São Paulo (SP);;bar;2026-11-12;;;
 FAIRE LA BOMBE;contato@labombe.com.br;;11 2628-7667/ 11 948791515;São Paulo (SP);;restaurante;2026-11-12;;;
-GENUÃNO BAR;genuino@genuinochopp.com.br;;11 5083 4040 wpp / 11 964761075 NELSO;São Paulo (SP);;bar;2026-11-12;;;
+GENUÍNO BAR;genuino@genuinochopp.com.br;;11 5083 4040 wpp / 11 964761075 NELSO;São Paulo (SP);;bar;2026-11-12;;;
 HB - Hamburgueria & Cia;faleconosco@hbcia.com.br;;11 2692-3466 MOOCA  WPP   / (11) 2376-3958 ABC;São Paulo (SP);;restaurante;2026-11-12;;;
 B Factory Hamburgueria;contato@bfactorybrasil.com.br;;11 4436-2526 / 11 4437-1333 / 11 98508-6444 EVERTON;São Paulo (SP);;restaurante;2026-11-12;;;
 Hi Pokee;contato@hi-pokee.com;;(11) 3819-3394  / 11 9 8897-0144 LUIZ / 11 98582-9460 MIGUEL / 11 988645725 LOJA;São Paulo (SP);;restaurante;2026-11-12;;;
 Huahine;contato@huahinesushi.com.br;;(11) 4304 8398 /  11 9 58083000 DA LOJA / 11 947279322 CRISTIANE;São Paulo (SP);;restaurante;2026-11-12;;;
-ArmazÃ©n Paulista;bar@armazenpaulista.com.br;;11 5052-3106 / 1197641-3273 Marcio;São Paulo (SP);;bar;2026-11-12;;;
+Armazén Paulista;bar@armazenpaulista.com.br;;11 5052-3106 / 1197641-3273 Marcio;São Paulo (SP);;bar;2026-11-12;;;
 MiCi Restaurante;contato@micirestaurante.com.br;;11 3871-5294/ 1198378-8841;São Paulo (SP);;restaurante;2026-11-12;;;
 Caos Brasilis;contato@caosbrasilis.com.br;;11 3037-7431 / 11 97964 2382 tiago gerente;São Paulo (SP);;restaurante;2026-11-12;;;
 Hilda Botequim;falecom@hildabotequim.com;;11 3675-7336 / 11 944612767 ALESSANDRA;São Paulo (SP);;bar;2026-11-12;;;
@@ -2977,11 +2977,11 @@ Estela Passoni;contato@estelapassioni.com;;011 30621353 WPP;São Paulo (SP);;res
 Farfalla Restaurante Pizzaria;farfalla@farfalla.com.br;;11 3085-8146 / 1198087-1280;São Paulo (SP);;restaurante;2026-11-12;;;
 SANDOUI;contato@sandoui.com.br;;(11) 3051-4750 / 11 25976168 DIRETO;São Paulo (SP);;restaurante;2026-11-12;;;
 TonToNi;contato@tontosp.com.br;;(11) 3051-4750 / 93200-5095 / 2597-6168 DIRETO;São Paulo (SP);;restaurante;2026-11-12;;;
-NirÃ¡ Sushi;contato@nirasushi.com.br;;11 2341-2344;São Paulo (SP);;restaurante;2026-11-12;;;
+Nirá Sushi;contato@nirasushi.com.br;;11 2341-2344;São Paulo (SP);;restaurante;2026-11-12;;;
 CHARCO;adm@charcorestaurante.com.br;;3063-0360 / 946314065;São Paulo (SP);;restaurante;2026-11-12;;;
 QUINTANA;gerencia@botica.bar;;11 5507 4125 /  9 9990-6083 SERGIO / 98773-0079 DELIVERY / 11 94822-2458 BRUNA /  998368652 TATIANA;São Paulo (SP);;bar;2026-11-12;;;
 C6 BURGER;gerencia@c6burger.com;;(11) 97315-7842 PINHEIROS / (11) 94300-1700 MORUMBI / 972728685 / 989532605 RH 51 / 998368652 TATIANA;São Paulo (SP);;restaurante;2026-11-12;;;
-VERÃSSIMO BAR;comunicacao@cgc.bar;;11 5506-6748 / (11) 5506-6748 / (11) 98773-0094 LOJA / BRUNA 948222458 /  998368652 TATIANA;São Paulo;;bar;2026-11-12;;;
+VERÍSSIMO BAR;comunicacao@cgc.bar;;11 5506-6748 / (11) 5506-6748 / (11) 98773-0094 LOJA / BRUNA 948222458 /  998368652 TATIANA;São Paulo;;bar;2026-11-12;;;
 THE HIT;contato@thehitburguer.com.br;;2256-4202;São Paulo;;restaurante;2026-11-13;;;
 NILO BURGERS;contato@niloburgers.com.br;;11 3537-9777;São Paulo;;restaurante;2026-11-13;;;
 Bistrot Venuto;reservas@venutosp.com.br;;11 30635074;São Paulo;;restaurante;2026-11-13;;;
@@ -2989,7 +2989,7 @@ Garage Burger;garageburger@garageburger.com.br;;2537-3229 / 3791-7161;São Paulo
 Charada Burguer;contato@charadaburguer.com.br;;11 2476-8498 / (11) 4426-3165 / (11) 94749-5098 / 11 97679-9797 RENAN (PROP);São Paulo;;restaurante;2026-11-13;;;
 PORTO LUNA;reservas@portolunabar.com.br;;011 947470142 / 2533-7436;São Paulo;;bar;2026-11-12;;;
 Eataly Brasil;informacoes@eataly.com.br;;3279-3300/ +55 11 91180-3167;São Paulo;;restaurante;2026-11-13;;;
-BON CAFÃ;bon@bonrestaurante.com.br;;3043-9244;São Paulo;;restaurante;2026-11-13;;;
+BON CAFÉ;bon@bonrestaurante.com.br;;3043-9244;São Paulo;;restaurante;2026-11-13;;;
 Zi Tereza Di Napoli;jardins@ziterezadinapoli.com.br;;Campo Belo: 11 5533-3319 WPP  / Jardins: 112925-2050;São Paulo;;restaurante;2026-11-13;;;
 MAKOTO;supervisordhops@makoto.com.br;;3758-2565 / (11)957593142 / 11 30520527 ESCRITORIO / 041 998221077  Vanessa / 11 98993-4912 TASSIA;São Paulo;;restaurante;2026-11-13;;;
 Rabo di Galo;saopaulo.restaurantes@rosewoodhotels.com;;3797-0500 / (48) 98404-4522 FELIPE;São Paulo;;bar;2026-11-05;;;
@@ -2998,7 +2998,7 @@ Bar das Patroas;contato@umoment.com.br;;(11) 98566-3384;São Paulo;;bar;2026-11-
 BOSSA;contato@bossasp.com.br;;(11) 3492-2058 (11) 3492-2530 / (11) 94507-4242;São Paulo;;restaurante;2026-11-13;;;
 Cafe Donut's;sac.cafedonuts@cfcentral.com.br;;11 3706.1460;São Paulo;;restaurante;2026-11-13;;;
 ECLAIR BAR;eclair@eclairbar.com.br;;11 2737-6853 / 94806-8849;São Paulo;;bar;2026-11-12;;;
-Griffinn CafÃ© & Afins;contato@griffinncafeeafins.com;;11 91358-6058 / 1194700-3562;São Paulo;;restaurante;2026-11-13;;;
+Griffinn Café & Afins;contato@griffinncafeeafins.com;;11 91358-6058 / 1194700-3562;São Paulo;;restaurante;2026-11-13;;;
 Porco Paulista Bar;contato@porcopaulistabar.com.br;;1199183-3067;São Paulo;;restaurante;2026-11-13;;;
 Prego Cucina;adm@pregocucina.com;;11 26594911;São Paulo;;restaurante;2026-11-13;;;
 Nope Loaded Burger;gerencia@nopeburguers.com;;11 30624774 / 998497483 RAFAEL;São Paulo;;restaurante;2026-11-13;;;
@@ -3021,14 +3021,14 @@ Art Bar Speakeasy;marketing@artbarspeakeasy.com.br;;1155338249;São Paulo;;bar;2
 D-KINGS DOGUERIA;contato@dkingsguarulhos.com.br;;(11) 978268939/ 11 93231â2235â¬ Marquinhos;São Paulo;;restaurante;2026-11-13;;;
 Sukiyaki House;sukiyakihouse@sukiyakihouse.com.br;;11 94161-4621  Rogerio/ (11) 3106-4067;São Paulo;;restaurante;2026-11-13;;;
 DoÌzo;contato@dozogastronomia.com.br;;(11) 95775-4522;São Paulo;;restaurante;2026-11-13;;;
-Boulevard EmpÃ³rio;contato@emporioboulevard.com;;1197118-0202;São Paulo;;restaurante;2026-11-13;;;
+Boulevard Empório;contato@emporioboulevard.com;;1197118-0202;São Paulo;;restaurante;2026-11-13;;;
 CREATIVE GASTRONOMIA;atendimento@creativeworld.com.br;;11992607176 / Elaine (11) 99245-8431 / Leonardo (11) 99202-3022;São Paulo;;restaurante;2026-11-13;;;
 G&T GIN BAR;info@gtginbar.com;;11985358000;São Paulo;;bar;2026-11-12;;;
 Eat Asia;contato@eatasia.com.br;;1131320668;São Paulo;;restaurante;2026-11-13;;;
 POP DONUTS;pinheiros@popdonuts.com.br;;113082-6612;São Paulo;;restaurante;2026-11-13;;;
 SOLARA BAR;oi@solarabar.com.br;;1195268-6470;São Paulo;;restaurante;2026-11-13;;;
 EmpoÌrio Brownie;falecom@emporiobrownie.com.br;;(85) 3242-8256 / SÃ£o Paulo (11) 98819.8548 / Fortaleza (85) 98811.5211 / 11 95674-5599 BIANCA;São Paulo;;restaurante;2026-11-13;;;
-CHÃ YÃ;contato@chaye.com.br;;11 4175 3221;São Paulo;;restaurante;2026-11-13;;;
+CHÁ YÊ;contato@chaye.com.br;;11 4175 3221;São Paulo;;restaurante;2026-11-13;;;
 Cariri Cocktail;sergio@drinkstogo.com.br;;112548-3771 / 11 98801-5515 SERGIO;São Paulo;;restaurante;2026-11-13;;;
 La Coppa Ristorante;marketing@brasagastronomia.com.br;;1191465-2717;São Paulo;;restaurante;2026-11-13;;;
 Bocca Nera;contato@boccanerabar.com;;(11) 3031-5171;São Paulo;;adega;2026-11-14;;;
@@ -3038,7 +3038,7 @@ Candy Sushi Bar & Club;atendimento@candysp.com.br;;(11) 95602-2119;São Paulo;;b
 Bonita Bar e Cozinha;eventosbonita@bonitabar.com.br;;11 3297-7968/ 1195174-0583 EDRA;São Paulo;;restaurante;2026-11-13;;;
 Pizzaria Quattrata;contato@pizzariaquattrata.com.br;;11963355665;São Paulo;;restaurante;2026-11-13;;;
 Buteco da Carne;osvaldo.domingos@butecodacarne.com.br;;11932379437 / 113337-5788;São Paulo;;bar;2026-11-12;;;
-Balada Mix SÃ£o Paulo;bdiniz@baladamixsp.com.br;;(11) 3071-3801 ITAM / 11982276951;São Paulo;;restaurante;2026-11-13;;;
+Balada Mix São Paulo;bdiniz@baladamixsp.com.br;;(11) 3071-3801 ITAM / 11982276951;São Paulo;;restaurante;2026-11-13;;;
 BARCELONA PÃES;barcelona@barcelonapaes.com.br;;11 38264911 WPP / 11 947479578 VICENTE / 113826-4689 n tem whats;São Paulo;;restaurante;2026-11-13;;;
 A CASA DA PIZZA ESTUFADA;aletorres@acasadapizzaestufada.com.br;;11 2659-5944 / 1197846-3690;São Paulo;;restaurante;2026-11-13;;;
 Bar Em Nome do Pai;contato@baremnomedopai.com.br;;11 43232690 wpp;São Paulo;;bar;2026-11-12;;;
@@ -3051,8 +3051,8 @@ Genuino Bar;nelsinho@genuinochopp.com.br;;1150834040;São Paulo;;bar;2026-11-12;
 Restaurante Malagueta;contato@restaurantemalagueta.com.br;;14 3653-5552;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 TORNEIRA BAR;adm@torneirabar.com.br;;1193931-0468;São Paulo;;bar;2026-11-12;;;
 Dultier;contato@dultier.com.br;;(11) 99669-4264 /11 95441-1596 Michele;São Paulo;;restaurante;2026-11-14;2026-11-19;;
-Vaca CaiÃ§ara;contato@vacacaicara.com.br;;11966505136;São Paulo;;bar;2026-11-12;;;
-MomÃ´zinho;laura@labiamidias.com;;11950822091 /   99949-0110  LAURA;São Paulo;;restaurante;2026-11-14;2026-11-19;;
+Vaca Caiçara;contato@vacacaicara.com.br;;11966505136;São Paulo;;bar;2026-11-12;;;
+Momôzinho;laura@labiamidias.com;;11950822091 /   99949-0110  LAURA;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Ministro - Bar e Restaurante;contato@ministrobarerestaurante.com.br;;11992021360;São Paulo;;bar;2026-11-12;;;
 Filomena CafeÌ BistroÌ;contato@filomenacafebistro.com.br;;11947840199;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 ð£ðð­ð­ðð¥ðð ð ðð ð ð ð...;contato@pizzeriamammaconcetta.com.br;;11966950123 / Gleyce 11981718600;São Paulo;;restaurante;2026-11-14;2026-11-19;;
@@ -3063,18 +3063,18 @@ Clos Bar a Vin & BistroÌ;contato@closwinebar.com.br;;11 941880199 / 11 97059-
 Baco Dvino Wine Bar;raphael@dbacowinebar.com;;11930391306;São Paulo;;adega;2026-11-14;;;
 DOCEVIE;marketing@docevie.com.br;;11964779289;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 CITRINO BAR;contato@citrinobar.com.br;;11 97478-7838 Julio;São Paulo;;bar;2026-11-12;;;
-Cuattro EstaÃ§Ãµes;douglas@cuattroestacoes.com.br;;113040-1865;São Paulo;;restaurante;2026-11-14;2026-11-19;;
+Cuattro Estações;douglas@cuattroestacoes.com.br;;113040-1865;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Stop Dog;contato@lanchesstopdog.com.br;;115051-1760 / 11981884141 Paola;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Bar do Quintal;comercial@quintalpatroas.com.br;;11919352847 / 11 99176-3574 Pedro;São Paulo;;bar;2026-11-12;;;
 Giro Ristobar;adm@giroristobar.com.br;;1194112-1758;São Paulo;;restaurante;2026-11-14;2026-11-19;;
-Restaurante Vila CafÃ©;vilacafe@220.com;;1120520199 /  Diego (11)99735-1736;São Paulo;;restaurante;2026-11-14;2026-11-19;;
+Restaurante Vila Café;vilacafe@220.com;;1120520199 /  Diego (11)99735-1736;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Cangote Sorvetes;contato@cangoteservetes.com.br;;11978259452 Anderson;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Sidequest XP;contato@sidequest-xp.com.br;;11 94075-9270;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 ðð§ð¡ð ðð¥ð§ ððð¥;faleconosco@btnk.art.br;;11 2601-4110;São Paulo;;bar;2026-11-12;;;
 EspacÌ§o Manakah;contato@manakah.com.br;;11 943369319;São Paulo;;bar;2026-11-12;;;
 Beerwings Pub;beerwings@beerwings.com.br;;(11) 98129-8782 / 11 97110-3553 Stephano;São Paulo;;bar;2026-11-12;;;
 BurgerBits Hamburgueria;contato@burgerbits.com.br;;11 97993-9133;São Paulo;;restaurante;2026-11-14;2026-11-19;;
-FRITZÂ® - Santo AndreÌ;contato@fritzsantoandre.com.br;;11 27745322;São Paulo;;bar;2026-11-12;;;
+FRITZ® - Santo André;contato@fritzsantoandre.com.br;;11 27745322;São Paulo;;bar;2026-11-12;;;
 Bar e Hamburgueria Jardim;adm@hamburgueriajardim.com.br;;11 49944240 / 11 949294764 TIAGO;São Paulo;;bar;2026-11-12;;;
 Tanoshimi;henrique@duboie.com.br;;11 911090110;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Zombie Burger;contato@zombieburger.com.br;;(11)94541-9971 /  11 98760-6398 LARIELI;São Paulo;;restaurante;2026-11-14;2026-11-19;;
@@ -3083,12 +3083,12 @@ Boteco Brazuka;contato@botecobrazuka.com.br;;11 994589261;São Paulo;;bar;2026-1
 SAN MARCO;contato@sanmarconepizzaria.com.br;;11 49907900;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 garoupa frutos do mar;atendimento@garoupafrutosdomar.com;;(11) 4991-7669 / 4991-2133 Campestre | (11) 4994-4104 Jardim / 11 977210921 victor;São Paulo;;restaurante;2026-11-14;2026-11-19;;
 Kensei Sushi Bar;social@kenseisushibar.com.br;;11 34387787;São Paulo;;restaurante;2026-11-14;2026-11-19;;
-EstaÃ§Ã£o Leopoldina;adm@estacaoleopoldina.com.br;;11 25647445;São Paulo;;restaurante;2026-11-14;2026-11-20;;
+Estação Leopoldina;adm@estacaoleopoldina.com.br;;11 25647445;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 Tamagochi Sushi Garden;carlos@tamagochi.com.br;;11 4317-8262  |  (11) 2534-8262 WPP;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 La Revolucion Bar;contato@larevolucionbar.com.br;;11 984055489;São Paulo;;bar;2026-11-12;;;
 EspacÌ§oâ¢724;atendimento@espaco724.com.br;;11 54611017 / (11) 3164-4709 / (11) 2381-8088 /  114127-5577 COMPRAS TATIANA;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 Fica a Dica Gastrobar;ola@ficaadicabar.com.br;;11 991043435 / 11 965961312 LETICIA MKT;São Paulo;;bar;2026-11-12;;;
-Sr. Temaki CulinÃ¡ria Japonesa;adm@senhortemaki.com.br;;11 49412251 / 11 937480970;São Paulo;;restaurante;2026-11-14;2026-11-20;;
+Sr. Temaki Culinária Japonesa;adm@senhortemaki.com.br;;11 49412251 / 11 937480970;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 Underground Gastro Bar;bbq@underbbq.com.br;;11 44570387;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 Quintal das Figueiras;contato@quintaldasfigueiras.com.br;;11 963646191;São Paulo;;bar;2026-11-12;;;
 Asami Sushi SA;contato@asamisushi.com.br;;11 44278202  TEM WHATS;São Paulo;;restaurante;2026-11-14;2026-11-20;;
@@ -3101,7 +3101,7 @@ Mansion XV;contato@mansionxv.com.br;;2619-0817 / 3582-1076 / 26190817;São Paulo
 NANICA;administrativo@nanicabrasil.com;;97592-0997;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 MAIS BURGUINHO;contato@maisburguinho.com.br;;11 2339-6006 / 1194593-1890 JEFERSON;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 BurgUp Hamburgueria;contato@burgup.com.br;;3721-3456 // 3721-3564 /// 958391663;São Paulo;;restaurante;2026-11-14;2026-11-20;;
-PANTCHOÂ´S HOUSE BURGER;contato@pantchoshouse.com.br;;2589-0467 /984423786 REGIANE;São Paulo;;restaurante;2026-11-14;2026-11-20;;
+PANTCHO´S HOUSE BURGER;contato@pantchoshouse.com.br;;2589-0467 /984423786 REGIANE;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 ALL_IN SMOKED TASTE;adm@allinburger.com.br;;11 946809455 BRUNA  / 11 2738-3878 BRUNA;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 SAN DO IT;contato@sandoit.com.br;;11 3078-5831;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 ESTAÃÃO;atendimento@oestacao.com.br;;11 2674-3612;São Paulo;;bar;2026-11-12;;;
@@ -3109,7 +3109,7 @@ DoDuda;atendimento@doduda.com.br;;(11)2387-1510;São Paulo;;restaurante;2026-11-
 Drosophyla;drosophyla@drosophyla.com.br;;11 31205535;São Paulo;;bar;2026-11-05;;;
 TRABUCA;contato@trabuca.com.br;;;São Paulo;;bar;2026-11-12;;;
 Prainha Trambuca;prainha@trabuca.com.br;;11 941006014;São Paulo;;bar;2026-11-12;;;
-SUPLICY CAFÃS ESPECIAIS;sarita.ronchi@suplicycafes.com.br;;11 97624-3367;São Paulo;;restaurante;2026-11-14;2026-11-20;;
+SUPLICY CAFÉS ESPECIAIS;sarita.ronchi@suplicycafes.com.br;;11 97624-3367;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 JacarandaÌ;contato@grupofamiliafreitas.com.br;;11 30833003 / 1199634-6394 / 16 99117-5422 assessoria;São Paulo;;restaurante;2026-11-14;2026-11-20;;
 A Selva Bar;contato@aselva.com.br;;;Campinas (SP);Cambuí;bar;2026-11-10;;;
 Venda Dona Noêmia;contato@vendadonanoemia.com.br;;;Sorocaba (SP);Sorocaba;bar;2026-11-11;;;
@@ -4066,3 +4066,8 @@ Empório Tartufo Alphaville;alphavillesp@emporiotartufo.com.br;;(11) 97283-5006;
 Base Steakhouse - Pullman Guarulhos Airport;base.restaurante@accor.com;;(11) 2124-5800;Guarulhos;Cumbica;restaurante;2026-12-17;;;
 Empório Tartufo Moema;pedidos@emporiotartufo.com.br;;(11) 95056-3451;São Paulo;Moema;emporio_naturais;2026-11-25;;;
 Mica Chocolates;pedidos@micachocolates.com.br;;;São Paulo;;fabrica_alimentos;;;;
+Lelui Bar e Cozinha;contato@lelui.com.br;;;;;bar/restaurante;2026-12-18;;;
+Adega Alentejana;atendimento@adegaalentejana.com.br;;;;;emporio;2026-12-18;;;
+Ryo Gastronomia;reserva@ryogastronomia.com.br;;;;;restaurante;2026-12-18;;;
+Yorimichi Izakaya;contato@yorimichiizakaya.com.br;;;;;bar/restaurante;2026-12-18;;;
+Yubari;contato@yubari.com.br;;;;;restaurante;2026-12-18;;;
