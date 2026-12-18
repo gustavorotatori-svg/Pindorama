@@ -1,19 +1,19 @@
 {
-  "lastUpdate": "2026-12-18T14:53:25.110Z",
+  "lastUpdate": "2026-12-18T19:37:28.094Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4072,
   "emails": {
-    "email1": 2672,
+    "email1": 2678,
     "email2": 66,
     "email3": 0,
-    "total": 2738
+    "total": 2744
   },
   "whatsapp": {
     "today": 0,
     "total": 262
   },
   "responses": 9,
-  "pending": 528,
+  "pending": 522,
   "daily": [
     {
       "date": "2026-11-19",
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 0
+      "count": 6
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 918,
+      "email1": 924,
       "email2": 0,
       "email3": 0,
-      "total": 918
+      "total": 924
     }
   ],
   "topNeighborhoods": [
@@ -225,6 +225,49 @@
   ],
   "recentLeads": [
     {
+      "name": "Oficial Benedetto",
+      "type": "emporio",
+      "neighborhood": "S├úo Paulo",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
+      "name": "Lelui Bar e Cozinha",
+      "type": "bar/restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
+      "name": "Adega Alentejana",
+      "type": "emporio",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
+      "name": "Ryo Gastronomia",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
+      "name": "Yorimichi Izakaya",
+      "type": "bar/restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
+      "name": "Yubari",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-18"
+    },
+    {
       "name": "Evvai",
       "type": "restaurante",
       "neighborhood": "Pinheiros",
@@ -270,99 +313,52 @@
       "responded": false,
       "email1": true,
       "date1": "2026-12-17"
-    },
-    {
-      "name": "EXIT - Cocktail Bar",
-      "type": "bar",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "Nelita Restaurante",
-      "type": "restaurante",
-      "neighborhood": "Pinheiros",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "Pé de Manga",
-      "type": "bar/restaurante",
-      "neighborhood": "Vila Madalena",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "Patriarca Bar",
-      "type": "bar",
-      "neighborhood": "Vila Madalena",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "St. Paul's Pub",
-      "type": "bar/pub",
-      "neighborhood": "Vila Madalena",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "Una Rooftop",
-      "type": "rooftop/bar",
-      "neighborhood": "Santana",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
     }
   ],
   "funnel": {
     "leads": 4072,
-    "email1": 2672,
+    "email1": 2678,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 254,
+    "leads": 260,
     "emails": {
-      "email1": 254,
+      "email1": 260,
       "email2": 0,
       "email3": 0,
-      "total": 254,
+      "total": 260,
       "responses": 0
     }
   },
   "month": {
-    "leads": 918,
+    "leads": 924,
     "emails": {
-      "email1": 918,
+      "email1": 924,
       "email2": 0,
       "email3": 0,
-      "total": 918,
+      "total": 924,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2673,
+    "leads": 2679,
     "emails": {
-      "email1": 2672,
+      "email1": 2678,
       "email2": 66,
       "email3": 0,
-      "total": 2738,
+      "total": 2744,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4072,
     "emails": {
-      "email1": 2672,
+      "email1": 2678,
       "email2": 66,
       "email3": 0,
-      "total": 2738
+      "total": 2744
     },
     "responses": 9,
     "whatsapp": 262,
@@ -372,7 +368,7 @@
     {
       "name": "restaurante",
       "total": 2141,
-      "email1": 1541,
+      "email1": 1543,
       "responded": 1
     },
     {
@@ -456,7 +452,7 @@
     {
       "name": "emporio",
       "total": 23,
-      "email1": 17,
+      "email1": 19,
       "responded": 0
     },
     {
@@ -522,7 +518,7 @@
     {
       "name": "bar/restaurante",
       "total": 7,
-      "email1": 4,
+      "email1": 6,
       "responded": 0
     },
     {
