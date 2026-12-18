@@ -7704,20 +7704,25 @@
     "date1": "2026-11-24"
   },
   {
-    "name": "DUTCH FOOD BEER",
+    "name": "Dutch Food & Beer",
     "email": "contato@dutchfoodbeer.com.br",
-    "type": "bar",
+    "type": "bar/restaurante",
     "neighborhood": "",
     "address": "",
-    "context": "BAR e RESTAURANTE; respons├ível: MARCIO; instagram: https://www.instagram.com/dutchfoodbeer/",
+    "context": "Bar e restaurante na Anália Franco com cervejas e cardápio; contato público no site.",
     "phone": "3405-3903 / (11) 2507-0477 WPP",
     "template": "consultivo",
     "website": "",
     "email1": true,
     "email2": false,
-    "targetProfile": "C/D",
+    "targetProfile": "A/B",
     "email3": false,
-    "date1": "2026-11-24"
+    "date1": "2026-11-24",
+    "site": "https://dutchfoodbeer.com.br/bar-restaurante",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true
   },
   {
     "name": "GUILHOTINA",
@@ -10911,7 +10916,7 @@
     "type": "restaurante",
     "neighborhood": "",
     "address": "",
-    "context": "N/I; respons├ível: CRISTIANE; instagram: https://www.instagram.com/tantannb/; REPROSPECÇÃO 30/10 - novo ciclo iniciado",
+    "context": "N/I; respons\u001c�vel: CRISTIANE; instagram: https://www.instagram.com/tantannb/; REPROSPEC��O 30/10 - novo ciclo iniciado",
     "phone": "11 23733587",
     "template": "prova_social",
     "website": "https://www.instagram.com/tantannb/",
@@ -12277,7 +12282,7 @@
     "date1": "2026-11-29"
   },
   {
-    "name": "├░┬Ø┬Ö┬╗├░┬Ø┬Ö┬┤├░┬Ø┬Ö┬Â├░┬Ø┬Ö┬Â├░┬Ø┬Ö┬┤├░┬Ø┬Ü┬ü├░┬Ø┬Ö┬░ ├░┬Ø┬Ö┬┐├░┬Ø┬Ö┬©├░┬Ø┬Ü┬ë├░┬Ø┬Ü┬ë├░┬Ø┬Ö┬░ ├░┬Ø┬Ö┬¢├░┬Ø┬Ö...",
+    "name": "\u001c�,�,�,W\u001c�,�,�,$\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,$\u001c�,�,�,�\u001c�,�,�,� \u001c�,�,�,\u0010\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,� \u001c�,�,�,�\u001c�,�,�...",
     "email": "contato@pizzerialeggera.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -18571,13 +18576,18 @@
     "type": "restaurante",
     "neighborhood": "",
     "address": "",
-    "context": "CARNES; respons├ível: ROMEO; instagram: https://www.instagram.com/pateosaborpaulista/",
+    "context": "Restaurante e bar no Jardim Paulista com parrilla e drinks; contato público no site.",
     "phone": "(11) 93450.4233 / 3262-0881 WPP",
     "template": "consultivo",
     "website": "",
     "email1": true,
-    "targetProfile": "C/D",
-    "date1": "2026-12-01"
+    "targetProfile": "A",
+    "date1": "2026-12-01",
+    "site": "http://pateosaborpaulista.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true
   },
   {
     "name": "Vila daLi├î┬ü",
@@ -25128,7 +25138,7 @@
     "targetProfile": "C/D"
   },
   {
-    "name": "├░┬Ø┬ù┬ú├░┬Ø┬ù┬Â├░┬Ø┬ù┬░├░┬Ø┬ù┬░├░┬Ø┬ù┬Â├░┬Ø┬ù┬╗├░┬Ø┬ù┬Â ├░┬Ø┬ù┬û├░┬Ø┬ÿ┬é├░┬Ø┬ù┬░├░┬Ø┬ù┬Â├░┬Ø┬ù┬╗├░┬Ø┬ù┬«",
+    "name": "\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,W\u001c�,�,�,� \u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,�\u001c�,�,�,W\u001c�,�,�,�",
     "email": "mktpiccini@gmail.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -31359,7 +31369,7 @@
     "date1": "2026-12-05"
   },
   {
-    "name": "D├â┬Âner Shawarma",
+    "name": "D\u001c�,�ner Shawarma",
     "email": "falecomdoneshawarma@gmail.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -44469,7 +44479,7 @@
     "date1": "2026-11-11"
   },
   {
-    "name": "BIO - COMER SAUDÃVEL",
+    "name": "BIO - COMER SAUDÁVEL",
     "email": "adm@restaurantebio.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44512,7 +44522,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "KAÃ RESTAURANTE",
+    "name": "KAÁ RESTAURANTE",
     "email": "contato@kaarestaurante.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44554,7 +44564,7 @@
     "date1": "2026-11-11"
   },
   {
-    "name": "AteliÃª Dona Formiga",
+    "name": "Ateliê Dona Formiga",
     "email": "contato@ateliedonaformiga.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44596,7 +44606,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "LAPIN CAFÃ ET BISTROT",
+    "name": "LAPIN CAFÉ ET BISTROT",
     "email": "compras@lapinrestaurante.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44617,7 +44627,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "Black`n Load CafÃ©s Especiais",
+    "name": "Black`n Load Cafés Especiais",
     "email": "contato@blacknload.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -44680,7 +44690,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "el CarbÃ³n",
+    "name": "el Carbón",
     "email": "contato@elcarbon.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44764,7 +44774,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "MONTE LÃBANO",
+    "name": "MONTE LÍBANO",
     "email": "contato@gastronomiamontelibano.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -44806,7 +44816,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "NOX SANDUÃCHE BAR",
+    "name": "NOX SANDUÍCHE BAR",
     "email": "atendimento@noxsanduichebar.com",
     "type": "bar",
     "neighborhood": "",
@@ -45060,7 +45070,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "CÃR",
+    "name": "CÓR",
     "email": "contato@corgastronomia.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -45144,7 +45154,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "Rancho da TraÃ­ra",
+    "name": "Rancho da Traíra",
     "email": "mogi@ranchotraira.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -45186,7 +45196,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "Rota do AcarajÃ©",
+    "name": "Rota do Acarajé",
     "email": "restaurante@rotadoacarajã©.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -45271,7 +45281,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "Restaurante DÃ´ CulinÃ¡ria Japonesa",
+    "name": "Restaurante Dô Culinária Japonesa",
     "email": "contato@doculinariajaponesa.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -45377,7 +45387,7 @@
     "date1": "2026-11-10"
   },
   {
-    "name": "TASCA DO ZÃ E DA MARIA",
+    "name": "TASCA DO ZÉ E DA MARIA",
     "email": "tascazemaria@globomail.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -45736,7 +45746,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "TÃRREO BAR",
+    "name": "TÉRREO BAR",
     "email": "arouche@terreobar.com.br",
     "type": "bar",
     "neighborhood": "",
@@ -46093,7 +46103,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "EspaÃ§o ArimbÃ¡",
+    "name": "Espaço Arimbá",
     "email": "contato@arimbarestaurante.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -46387,7 +46397,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "FÃRNO",
+    "name": "FÔRNO",
     "email": "pedro@garagemdopadeiro.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -46450,7 +46460,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "GENUÃNO BAR",
+    "name": "GENUÍNO BAR",
     "email": "genuino@genuinochopp.com.br",
     "type": "bar",
     "neighborhood": "",
@@ -46555,7 +46565,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "ArmazÃ©n Paulista",
+    "name": "Armazén Paulista",
     "email": "bar@armazenpaulista.com.br",
     "type": "bar",
     "neighborhood": "",
@@ -46765,7 +46775,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "NirÃ¡ Sushi",
+    "name": "Nirá Sushi",
     "email": "contato@nirasushi.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -46849,7 +46859,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "VERÃSSIMO BAR",
+    "name": "VERÍSSIMO BAR",
     "email": "comunicacao@cgc.bar",
     "type": "bar",
     "neighborhood": "",
@@ -46919,7 +46929,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 30635074",
-    "context": "FRANCÃS; responsável: CÃCERO; instagram: https://www.instagram.com/bistrotvenuto/",
+    "context": "FRANCÊS; respons�vel: CÍCERO; instagram: https://www.instagram.com/bistrotvenuto/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47017,7 +47027,7 @@
     "date1": "2026-11-13"
   },
   {
-    "name": "BON CAFÃ",
+    "name": "BON CAFÉ",
     "email": "bon@bonrestaurante.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -47066,7 +47076,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "3758-2565 / (11)957593142 / 11 30520527 ESCRITORIO / 041 998221077  Vanessa / 11 98993-4912 TASSIA",
-    "context": "Restaurante japonÃªs; responsável: ANA; instagram: https://www.instagram.com/makotobrasil/",
+    "context": "Restaurante japonês; respons�vel: ANA; instagram: https://www.instagram.com/makotobrasil/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47149,7 +47159,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "(11) 3492-2058 (11) 3492-2530 / (11) 94507-4242",
-    "context": "ESPAÃO EVENTOS; responsável: GIULIANA; instagram: https://www.instagram.com/casabossa/",
+    "context": "ESPAÇO EVENTOS; respons�vel: GIULIANA; instagram: https://www.instagram.com/casabossa/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47170,7 +47180,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 3706.1460",
-    "context": "CAFÃ E DOCES; responsável: MONICA / BRUNA; instagram: https://www.instagram.com/cafedonuts_oficial/",
+    "context": "CAFÉ E DOCES; respons�vel: MONICA / BRUNA; instagram: https://www.instagram.com/cafedonuts_oficial/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47191,7 +47201,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 2737-6853 / 94806-8849",
-    "context": "BAR DE MÃSICA; instagram: https://www.instagram.com/eclairlounge/",
+    "context": "BAR DE MÚSICA; instagram: https://www.instagram.com/eclairlounge/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-15",
@@ -47205,7 +47215,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "Griffinn CafÃ© & Afins",
+    "name": "Griffinn Café & Afins",
     "email": "contato@griffinncafeeafins.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -47527,7 +47537,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 99761-8550 Gisele",
-    "context": "Restaurante japonÃªs; responsável: GISELE; instagram: https://www.instagram.com/restaurantesarusushi",
+    "context": "Restaurante japonês; respons�vel: GISELE; instagram: https://www.instagram.com/restaurantesarusushi",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47688,14 +47698,14 @@
     "date1": "2026-11-13"
   },
   {
-    "name": "Boulevard EmpÃ³rio",
+    "name": "Boulevard Empório",
     "email": "contato@emporioboulevard.com",
     "type": "restaurante",
     "neighborhood": "",
     "city": "São Paulo",
     "website": "",
     "phone": "1197118-0202",
-    "context": "EMPÃRIO; responsável: SILVIA/ EDUARDO; instagram: https://www.instagram.com/emporioblvd/",
+    "context": "EMPÓRIO; respons�vel: SILVIA/ EDUARDO; instagram: https://www.instagram.com/emporioblvd/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47716,7 +47726,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11992607176 / Elaine (11) 99245-8431 / Leonardo (11) 99202-3022",
-    "context": "CAFÃ E RESTAURANTE; responsável: ELAINE; instagram: https://www.instagram.com/creativegastronomia/",
+    "context": "CAFÉ E RESTAURANTE; respons�vel: ELAINE; instagram: https://www.instagram.com/creativegastronomia/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -47835,7 +47845,7 @@
     "date1": "2026-11-13"
   },
   {
-    "name": "CHÃ YÃ",
+    "name": "CHÁ YÊ",
     "email": "contato@chaye.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -47927,7 +47937,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "115182-4552",
-    "context": "ASIÃTICO; responsável: EDEMAR; instagram: https://www.instagram.com/dasiansp/",
+    "context": "ASIÁTICO; respons�vel: EDEMAR; instagram: https://www.instagram.com/dasiansp/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -48049,7 +48059,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "Balada Mix SÃ£o Paulo",
+    "name": "Balada Mix São Paulo",
     "email": "bdiniz@baladamixsp.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -48340,7 +48350,7 @@
     "date2": "2026-11-19"
   },
   {
-    "name": "Vaca CaiÃ§ara",
+    "name": "Vaca Caiçara",
     "email": "contato@vacacaicara.com.br",
     "type": "bar",
     "neighborhood": "",
@@ -48361,7 +48371,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "MomÃ´zinho",
+    "name": "Momôzinho",
     "email": "laura@labiamidias.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -48412,7 +48422,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11947840199",
-    "context": "CAFÃ BISTRO; instagram: https://www.instagram.com/filomenacafebistro/",
+    "context": "CAFÉ BISTRO; instagram: https://www.instagram.com/filomenacafebistro/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -48504,7 +48514,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "(11) 98527-3069 / 11 939039443 / 3062-2985/ 11994249817 FABIANO",
-    "context": "Restaurante mediterrÃ¢neo; responsável: FABIANO; instagram: https://www.instagram.com/dhomusrestaurante/",
+    "context": "Restaurante mediterrâneo; respons�vel: FABIANO; instagram: https://www.instagram.com/dhomusrestaurante/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -48569,7 +48579,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11964779289",
-    "context": "CAFÃ E CONFEITARIA; responsável: AMANDA MKT; instagram: https://www.instagram.com/docevie_/",
+    "context": "CAFÉ E CONFEITARIA; respons�vel: AMANDA MKT; instagram: https://www.instagram.com/docevie_/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -48606,7 +48616,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "Cuattro EstaÃ§Ãµes",
+    "name": "Cuattro Estações",
     "email": "douglas@cuattroestacoes.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -48696,7 +48706,7 @@
     "date2": "2026-11-19"
   },
   {
-    "name": "Restaurante Vila CafÃ©",
+    "name": "Restaurante Vila Café",
     "email": "vilacafe@220.com",
     "type": "restaurante",
     "neighborhood": "",
@@ -48749,7 +48759,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 94075-9270",
-    "context": "TEMATÃCO DE GAME; instagram: https://www.instagram.com/sidequest.xp/",
+    "context": "TEMATÍCO DE GAME; instagram: https://www.instagram.com/sidequest.xp/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -48851,7 +48861,7 @@
     "date2": "2026-11-19"
   },
   {
-    "name": "FRITZÂ® - Santo AndreÌ",
+    "name": "FRITZ® - Santo André",
     "email": "contato@fritzsantoandre.com.br",
     "type": "bar",
     "neighborhood": "",
@@ -49052,7 +49062,7 @@
     "date2": "2026-11-19"
   },
   {
-    "name": "EstaÃ§Ã£o Leopoldina",
+    "name": "Estação Leopoldina",
     "email": "adm@estacaoleopoldina.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -49082,7 +49092,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 4317-8262  |  (11) 2534-8262 WPP",
-    "context": "JAPONÃS; responsável: Carlos; instagram: https://www.instagram.com/tamagochisushigarden/",
+    "context": "JAPONÊS; respons�vel: Carlos; instagram: https://www.instagram.com/tamagochisushigarden/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -49163,7 +49173,7 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "Sr. Temaki CulinÃ¡ria Japonesa",
+    "name": "Sr. Temaki Culinária Japonesa",
     "email": "adm@senhortemaki.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -49456,7 +49466,7 @@
     "date2": "2026-11-20"
   },
   {
-    "name": "PANTCHOÂ´S HOUSE BURGER",
+    "name": "PANTCHO´S HOUSE BURGER",
     "email": "contato@pantchoshouse.com.br",
     "type": "restaurante",
     "neighborhood": "",
@@ -49509,7 +49519,7 @@
     "city": "São Paulo",
     "website": "",
     "phone": "11 3078-5831",
-    "context": "HAMBURGUERIA; responsável: SANDRO / MOISÃS; instagram: https://www.instagram.com/sandoit.sp/",
+    "context": "HAMBURGUERIA; respons�vel: SANDRO / MOISÉS; instagram: https://www.instagram.com/sandoit.sp/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -49631,14 +49641,14 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "SUPLICY CAFÃS ESPECIAIS",
+    "name": "SUPLICY CAFÉS ESPECIAIS",
     "email": "sarita.ronchi@suplicycafes.com.br",
     "type": "restaurante",
     "neighborhood": "",
     "city": "São Paulo",
     "website": "",
     "phone": "11 97624-3367",
-    "context": "CAFÃ; responsável: ANA RIBEIRO; instagram: https://www.instagram.com/suplicycafes/",
+    "context": "CAFÉ; respons�vel: ANA RIBEIRO; instagram: https://www.instagram.com/suplicycafes/",
     "emailVerified": true,
     "emailSource": "https://www.diariocidade.com/",
     "emailVerifiedAt": "2026-10-16",
@@ -56319,17 +56329,19 @@
     "city": "São Paulo",
     "website": "https://barkncrust.com.br",
     "phone": "(11) 2649-0950",
-    "context": "Restaurante Pinheiros",
+    "context": "Restaurante/pet friendly em SP com operação de bar e cozinha; contato público no site.",
     "emailVerified": true,
     "emailSource": "https://barkncrust.com.br",
-    "emailVerifiedAt": "2026-10-18",
+    "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
     "template": "consultivo",
     "email1": true,
     "email2": false,
-    "targetProfile": "A/B",
+    "targetProfile": "A",
     "email3": false,
-    "date1": "2026-11-02"
+    "date1": "2026-11-02",
+    "site": "https://barkncrust.com.br/contato",
+    "source": "site oficial"
   },
   {
     "name": "Cervejaria Los Santoz",
@@ -67662,5 +67674,17 @@
     "emailVerifiedAt": "2026-12-02",
     "mxVerified": true,
     "template": "consultivo"
+  },
+  {
+    "name": "Lelui Bar e Cozinha",
+    "email": "contato@lelui.com.br",
+    "type": "bar/restaurante",
+    "context": "Bar e cozinha na Zona Norte de SP com reservas e eventos; contato público no site.",
+    "site": "https://lelui.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true,
+    "targetProfile": "A/B"
   }
 ]
