@@ -858,12 +858,12 @@
     "date1": "2026-10-30"
   },
   {
-    "name": "Benedetto Adega Boutique",
+    "name": "Oficial Benedetto",
     "email": "contato@oficialbenedetto.com",
     "neighborhood": "S├úo Paulo",
-    "type": "adega",
+    "type": "emporio",
     "address": "S├úo Paulo - SP",
-    "context": "adega boutique online especializada em vinhos premium importados, tamb├®m vende cacha├ºas e destilados",
+    "context": "Adega boutique de vinhos premium em São Paulo; contato público no site.",
     "template": "consultivo",
     "phone": "(11) 95663-8464",
     "website": "https://oficialbenedetto.com",
@@ -872,7 +872,12 @@
     "whatsappDate": "2026-08-03",
     "email2": false,
     "email3": false,
-    "targetProfile": "C/D"
+    "targetProfile": "B",
+    "site": "https://oficialbenedetto.com/contato",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true
   },
   {
     "name": "├ömad├í Bar",
@@ -34995,16 +35000,16 @@
     "date1": "2026-11-14"
   },
   {
-    "name": "G&T Bar",
+    "name": "G&T Gin Bar",
     "email": "info@gtginbar.com.br",
-    "type": "bar",
+    "type": "bar_coquetelaria",
     "city": "S├úo Paulo",
     "neighborhood": "Jardins",
-    "context": "bar de alta coquetelaria com mais de 170 rótulos de gin e carta de destilados",
+    "context": "Bar de coquetelaria na Oscar Freire (Jardins), alta coquetelaria e eventos; contato público no site.",
     "website": "https://gtginbar.com.br/",
     "emailVerified": true,
     "emailSource": "https://gtginbar.com.br/",
-    "emailVerifiedAt": "2026-10-13",
+    "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
     "template": "consultivo",
     "email1": true,
@@ -35013,8 +35018,10 @@
     "whatsappSent": true,
     "whatsappDate": "2026-09-07",
     "whatsappSource": "https://gtginbar.com.br/",
-    "targetProfile": "A/B",
-    "date1": "2026-11-01"
+    "targetProfile": "A",
+    "date1": "2026-11-01",
+    "site": "https://gtginbar.com.br",
+    "source": "site oficial"
   },
   {
     "name": "WixBar",
@@ -37084,18 +37091,18 @@
     "date1": "2026-11-02"
   },
   {
-    "name": "Seen Restaurant & Bar",
+    "name": "SEEN São Paulo",
     "email": "reservas@seensp.com",
-    "type": "bar",
+    "type": "bar/restaurante",
     "neighborhood": "Jardins",
     "address": "Alameda Santos, 1437 - 23º andar - São Paulo/SP - 01419-002",
-    "context": "Bar e restaurante de alto padrão no Tivoli Mofarrej, ativo e focado em coquetelaria autoral; perfil do Tripadvisor com 4,7/5 e cerca de 3.000 avaliações, além de contato confirmado no site oficial.",
+    "context": "Restaurante e bar rooftop no Tivoli Mofarrej (23º andar), coquetelaria autoral; contato público no site.",
     "phone": "+55 11 91635-3751",
     "website": "https://seensp.com/",
     "emailVerified": true,
     "emailSource": "https://seensp.com/sobre-nos/",
     "discoverySource": "https://www.tripadvisor.com.br/Restaurant_Review-g303631-d12549009-Reviews-Seen_Restaurant_Bar-Sao_Paulo_State_of_Sao_Paulo.html",
-    "emailVerifiedAt": "2026-10-13",
+    "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
     "mxVerifiedAt": "2026-08-20",
     "template": "consultivo",
@@ -37105,8 +37112,10 @@
     "email1": true,
     "email2": false,
     "email3": false,
-    "targetProfile": "A/B",
-    "date1": "2026-11-01"
+    "targetProfile": "A",
+    "date1": "2026-11-01",
+    "site": "https://seensp.com",
+    "source": "site oficial"
   },
   {
     "name": "Adega Morais",
@@ -67706,5 +67715,53 @@
     "emailVerifiedAt": "2026-12-18",
     "mxVerified": true,
     "targetProfile": "A/B"
+  },
+  {
+    "name": "Adega Alentejana",
+    "email": "atendimento@adegaalentejana.com.br",
+    "type": "emporio",
+    "context": "Adega/loja de vinhos em SP com vendas e atendimento; contato público no site.",
+    "site": "http://alentejana.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true,
+    "targetProfile": "B"
+  },
+  {
+    "name": "Ryo Gastronomia",
+    "email": "reserva@ryogastronomia.com.br",
+    "type": "restaurante",
+    "context": "Restaurante japonês premium no Itaim Bibi com bar/experiência; contato público no site.",
+    "site": "https://ryogastronomia.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Yorimichi Izakaya",
+    "email": "contato@yorimichiizakaya.com.br",
+    "type": "bar/restaurante",
+    "context": "Izakaya japonesa em SP com drinks e cozinha; contato público no site.",
+    "site": "https://yorimichiizakaya.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Yubari",
+    "email": "contato@yubari.com.br",
+    "type": "restaurante",
+    "context": "Restaurante japonês na Avanhandava (SP) com reservas por e-mail público.",
+    "site": "https://yubarisp.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-18",
+    "mxVerified": true,
+    "targetProfile": "A"
   }
 ]
