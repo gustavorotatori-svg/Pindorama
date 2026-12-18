@@ -1,0 +1,77 @@
+name: Enviar Apresentação
+
+on:
+  workflow_dispatch:
+    inputs:
+      email:
+        description: 'E-mail do cliente (vazio = usar file)'
+        required: false
+        type: string
+      name:
+        description: 'Nome do cliente'
+        required: false
+        type: string
+      file:
+        description: 'Lote JSON (ex.: lote-interessados.json)'
+        required: false
+        type: string
+      limit:
+        description: 'Máximo de envios'
+        required: false
+        type: string
+      followup:
+        description: 'Modo follow-up (referencia apresentação já enviada)'
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: 'Dry run (sem envio)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/Sao_Paulo
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install deps
+        run: npm ci --no-audit --no-fund
+      - name: Enviar apresentação
+        env:
+          INPUT_EMAIL: ${{ github.event.inputs.email }}
+          INPUT_NAME: ${{ github.event.inputs.name }}
+          INPUT_FILE: ${{ github.event.inputs.file }}
+          INPUT_LIMIT: ${{ github.event.inputs.limit }}
+          INPUT_FOLLOWUP: ${{ github.event.inputs.followup }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          ARGS=""
+          if [ -n "$INPUT_EMAIL" ]; then ARGS="$ARGS --email $INPUT_EMAIL"; fi
+          if [ -n "$INPUT_NAME" ]; then ARGS="$ARGS --name \"$INPUT_NAME\""; fi
+          if [ -n "$INPUT_FILE" ]; then ARGS="$ARGS --file $INPUT_FILE"; fi
+          if [ -n "$INPUT_LIMIT" ]; then ARGS="$ARGS --limit $INPUT_LIMIT"; fi
+          if [ "$INPUT_FOLLOWUP" = "true" ]; then ARGS="$ARGS --followup"; fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "RUN: node scripts/enviar-apresentacao.mjs $ARGS"
+          eval node scripts/enviar-apresentacao.mjs $ARGS
+      - name: Commit log
+        run: |
+          git config user.name "pindorama-bot"
+          git config user.email "pindorama-bot@users.noreply.github.com"
+          git add apresentacao-sent-log.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "apresentacao: log de envios $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push origin HEAD:master || (git fetch origin master && git rebase origin/master && git push origin HEAD:master)
+          fi

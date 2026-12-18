@@ -29,3 +29,12 @@ test('render removes remote GIF + escapes inserted content + aligns email2 subje
   assert.ok(!source.includes("${p.replace(/\\n/g, '<br>')}"));
   assert.ok(source.includes("if (step === 'email2') return `Posso agendar 15 min para apresentação para a ${first}?`;"));
 });
+
+test('copy alinhada à apresentação 2026 (linha real, sem produto inventado)', () => {
+  assert.equal((templates.match(/jabuticaba/gi) || []).length, 0);
+  assert.equal((templates.match(/Cl\u00e1ssica/gi) || []).length, 0);
+  assert.ok(templates.includes('Prata'));
+  assert.ok(templates.includes('Amburana'));
+  assert.ok(templates.includes('Cobra Coral'));
+  assert.ok(templates.includes('apresentação completa'));
+});
