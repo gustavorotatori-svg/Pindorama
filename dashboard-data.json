@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-17T21:55:08.023Z",
+  "lastUpdate": "2026-12-18T04:47:18.292Z",
   "sinceDate": "2026-08-02",
-  "totalLeads": 4067,
+  "totalLeads": 4068,
   "emails": {
     "email1": 2672,
     "email2": 66,
@@ -13,12 +13,8 @@
     "total": 262
   },
   "responses": 9,
-  "pending": 522,
+  "pending": 523,
   "daily": [
-    {
-      "date": "2026-11-18",
-      "count": 30
-    },
     {
       "date": "2026-11-19",
       "count": 30
@@ -134,6 +130,10 @@
     {
       "date": "2026-12-17",
       "count": 20
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
   "monthly": [
@@ -176,7 +176,7 @@
   "topNeighborhoods": [
     {
       "name": "Sem bairro",
-      "count": 2621
+      "count": 2622
     },
     {
       "name": "São Paulo",
@@ -320,7 +320,7 @@
     }
   ],
   "funnel": {
-    "leads": 4067,
+    "leads": 4068,
     "email1": 2672,
     "email2": 66,
     "email3": 0,
@@ -357,7 +357,7 @@
     }
   },
   "sinceBeginning": {
-    "leads": 4067,
+    "leads": 4068,
     "emails": {
       "email1": 2672,
       "email2": 66,
@@ -377,8 +377,8 @@
     },
     {
       "name": "bar",
-      "total": 624,
-      "email1": 601,
+      "total": 623,
+      "email1": 600,
       "responded": 0
     },
     {
@@ -550,6 +550,12 @@
       "responded": 0
     },
     {
+      "name": "bar/restaurante",
+      "total": 5,
+      "email1": 3,
+      "responded": 0
+    },
+    {
       "name": "fabrica_bebidas",
       "total": 5,
       "email1": 0,
@@ -595,12 +601,6 @@
       "name": "rooftop/eventos",
       "total": 3,
       "email1": 0,
-      "responded": 0
-    },
-    {
-      "name": "bar/restaurante",
-      "total": 3,
-      "email1": 2,
       "responded": 0
     },
     {
