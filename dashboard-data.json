@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-18T07:57:11.037Z",
+  "lastUpdate": "2026-12-18T14:53:25.110Z",
   "sinceDate": "2026-08-02",
-  "totalLeads": 4068,
+  "totalLeads": 4072,
   "emails": {
     "email1": 2672,
     "email2": 66,
@@ -13,7 +13,7 @@
     "total": 262
   },
   "responses": 9,
-  "pending": 523,
+  "pending": 528,
   "daily": [
     {
       "date": "2026-11-19",
@@ -176,7 +176,7 @@
   "topNeighborhoods": [
     {
       "name": "Sem bairro",
-      "count": 2622
+      "count": 2626
     },
     {
       "name": "São Paulo",
@@ -320,7 +320,7 @@
     }
   ],
   "funnel": {
-    "leads": 4068,
+    "leads": 4072,
     "email1": 2672,
     "email2": 66,
     "email3": 0,
@@ -357,7 +357,7 @@
     }
   },
   "sinceBeginning": {
-    "leads": 4068,
+    "leads": 4072,
     "emails": {
       "email1": 2672,
       "email2": 66,
@@ -371,19 +371,19 @@
   "segments": [
     {
       "name": "restaurante",
-      "total": 2139,
+      "total": 2141,
       "email1": 1541,
       "responded": 1
     },
     {
       "name": "bar",
-      "total": 623,
-      "email1": 600,
+      "total": 621,
+      "email1": 598,
       "responded": 0
     },
     {
       "name": "adega",
-      "total": 272,
+      "total": 271,
       "email1": 90,
       "responded": 1
     },
@@ -455,7 +455,7 @@
     },
     {
       "name": "emporio",
-      "total": 21,
+      "total": 23,
       "email1": 17,
       "responded": 0
     },
@@ -520,6 +520,12 @@
       "responded": 0
     },
     {
+      "name": "bar/restaurante",
+      "total": 7,
+      "email1": 4,
+      "responded": 0
+    },
+    {
       "name": "acai",
       "total": 7,
       "email1": 0,
@@ -547,12 +553,6 @@
       "name": "gelateria",
       "total": 6,
       "email1": 0,
-      "responded": 0
-    },
-    {
-      "name": "bar/restaurante",
-      "total": 5,
-      "email1": 3,
       "responded": 0
     },
     {
@@ -655,6 +655,12 @@
       "name": "distribuidor",
       "total": 1,
       "email1": 0,
+      "responded": 0
+    },
+    {
+      "name": "bar_coquetelaria",
+      "total": 1,
+      "email1": 1,
       "responded": 0
     },
     {
