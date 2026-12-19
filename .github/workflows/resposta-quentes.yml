@@ -2,6 +2,12 @@ name: Resposta Quentes Comercial
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (sem envio)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -28,14 +34,22 @@ jobs:
       - name: Install deps
         if: steps.npm-cache.outputs.cache-hit != 'true'
         run: npm ci --no-audit --no-fund
-      - name: Enviar respostas comerciais
-        run: node scripts/resposta-quentes-2026-10-23.mjs
+      - name: Enviar apresentação para interessados
+        env:
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            node scripts/resposta-quentes-2026-10-23.mjs --dry-run
+          else
+            node scripts/resposta-quentes-2026-10-23.mjs
+          fi
       - name: Commit
+        if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "pindorama-bot"
           git config user.email "pindorama-bot@users.noreply.github.com"
-          git add -A
+          git add apresentacao-sent-log.json leads-qualificados.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "resposta: propostas comerciais para 5 leads quentes"
+            git commit -m "resposta: apresentação enviada para interessados"
             git push origin HEAD:master || (git fetch origin master && git rebase origin/master && git push origin HEAD:master)
           fi

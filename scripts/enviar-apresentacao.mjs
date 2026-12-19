@@ -30,7 +30,7 @@ const limit = Number.parseInt(arg('--limit') || '', 10);
 
 let targets = [];
 if (fileArg) {
-  const raw = JSON.parse(readFileSync(fileArg, 'utf-8'));
+  const raw = JSON.parse(readFileSync(fileArg, 'utf-8').replace(/^\uFEFF/, ''));
   const items = Array.isArray(raw) ? raw : (Array.isArray(raw.leads) ? raw.leads : []);
   targets = items
     .map(x => ({ email: String((x && x.email) || x || '').trim(), name: String((x && x.name) || '').trim() }))
@@ -46,7 +46,7 @@ if (!targets.length) {
   process.exit(1);
 }
 
-const SIG = '\n\nAbraço,\nGustavo\nPindorama — Cachaça Artesanal\n(11) 91357-7900';
+const SIG = '\n\nAbraço,\nGustavo\nPindorama — Cachaça Artesanal\n(11) 91357-7900\nwww.drinkpindorama.com | @drinkpindorama';
 
 function primeiroNome(name, email) {
   const n = String(name || '').trim() || String(email || '').split('@')[0];

@@ -21,7 +21,7 @@ const SUPPRESSED_EMAILS_FILE = 'suppressed-emails.json';
 const GIF_TAG = '';
 const DELAY_MS = 800;
 const FOLLOWUP_MAX_PER_RUN = 5; // teto por execucao (workflow roda a cada 15 min)
-const SIGNATURE = '\n\nAbra\u00e7o,\nGustavo\nPindorama \u2014 Cacha\u00e7a Artesanal\n(11) 91357-7900';
+const SIGNATURE = '\n\nAbra\u00e7o,\nGustavo\nPindorama \u2014 Cacha\u00e7a Artesanal\n(11) 91357-7900\nwww.drinkpindorama.com | @drinkpindorama';
 
 let _transporter = null;
 function getTransporter() {
