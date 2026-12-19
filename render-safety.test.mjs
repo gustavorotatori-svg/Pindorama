@@ -38,3 +38,8 @@ test('copy alinhada à apresentação 2026 (linha real, sem produto inventado)',
   assert.ok(templates.includes('Cobra Coral'));
   assert.ok(templates.includes('apresentação completa'));
 });
+
+test('assinatura alinhada ao material oficial (site + instagram)', () => {
+  assert.ok(source.includes('drinkpindorama.com'));
+  assert.ok(source.includes('@drinkpindorama'));
+});

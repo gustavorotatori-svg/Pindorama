@@ -1,69 +1,100 @@
+// Resposta comercial para leads interessados: envia a apresentação Pindorama 2026 em anexo.
+// Substitui a versão de 2026-10-23 (catálogo/condições/degustação), alinhado à política atual:
+// sem amostra, sem bonificação, sem condições comerciais; CTA de reunião/visita de 15 min.
+//
+// Fila esperada: fila-interessados.json -> [{ "email": "...", "name": "..." }, ...]
+// Execução: node scripts/resposta-quentes-2026-10-23.mjs [--dry-run]
+
 import nodemailer from 'nodemailer';
-import { readFileSync, writeFileSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { fileURLToPath } from 'url';
+import { emailQuotaAvailable, recordEmailOutput } from '../email-quota.mjs';
 
-const leads = JSON.parse(readFileSync('leads-qualificados.json', 'utf8'));
+const QUEUE_PATH = 'fila-interessados.json';
+const LOG_PATH = 'apresentacao-sent-log.json';
+const PDF_PATH = fileURLToPath(new URL('../apresentacao/Apresentacao-Pindorama-2026.pdf', import.meta.url));
 
+const dryRun = process.argv.includes('--dry-run');
 const MAIL_USER = process.env.GMAIL_USER;
 const MAIL_PASS = process.env.GMAIL_APP_PASSWORD;
-const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user: MAIL_USER, pass: MAIL_PASS } });
-const SIG = '\n\nAbraço,\nGustavo\nPindorama — Cachaça Artesanal\n(11) 9135-7790';
-
 const hoje = new Date().toISOString().slice(0, 10);
 
-const quentes = [
-  { name: 'Basilicata Pão Italiano e Restaurante', email: 'comercial@basilicata.com.br', contato: 'Washington', contatoTel: '(11) 99400-4272', contexto: 'Padaria, Empório e Restaurante italiano' },
-  { name: 'Imigrantes Bebidas', email: 'atendimento@imigrantesbebidas.com.br', contato: 'Luciana Muniz', contatoTel: '', contexto: 'rede com 6 lojas em SP (Água Funda, Vila Ema, Lapa, Butantã, Água Fria, Itaim Bibi)' },
-  { name: 'Chocolandia', email: 'sac@chocolandia.com.br', contato: 'Yngrid Silva', contatoTel: '', contexto: '6 lojas + atacado, SP + Guarulhos + Osasco' },
-  { name: 'Yacuy Indústria de Erva-Mate', email: 'atendimento@yacuy.com.br', contato: 'Rafael', contatoTel: '(47) 99129-8317', contexto: 'erva-mate orgânica brasileira, mais de 75 anos' },
-  { name: 'Selmi (Renata e Galo)', email: 'televendas@selmi.com.br', contato: 'Patricia João', contatoTel: '(19) 3873-8400 ramal 8514', contexto: 'biscoitos (marca Renata) e massas (marca Galo), exportação para mais de 30 países' },
-];
+const SIG = '\n\nAbraço,\nGustavo\nPindorama — Cachaça Artesanal\n(11) 91357-7900\nwww.drinkpindorama.com | @drinkpindorama';
 
-const textoPadrao = (c) => `Olá, ${c.contato}! Tudo bem?
+if (!existsSync(QUEUE_PATH)) {
+  console.log(`Nada a fazer: ${QUEUE_PATH} não existe. Crie a fila com [{ "email": "...", "name": "..." }].`);
+  process.exit(0);
+}
+if (!existsSync(PDF_PATH)) throw new Error('Apresentação não encontrada em ' + PDF_PATH);
 
-Sou o Gustavo, da Pindorama — cachaça artesanal premium de fazenda própria no Vale do Café (RJ), a mesma que atende Fasano, Hilton e Rosewood.
+const readJson = (p) => JSON.parse(readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
+const fila = readJson(QUEUE_PATH);
+const pdf = readFileSync(PDF_PATH);
+const log = existsSync(LOG_PATH) ? readJson(LOG_PATH) : [];
+const jaEnviados = new Set(log.map(x => String(x.email || '').toLowerCase()));
+const leadsPath = 'leads-qualificados.json';
+const leads = existsSync(leadsPath) ? readJson(leadsPath) : [];
 
-Grato pelo retorno. Como conversamos, segue abaixo o catálogo da nossa linha:
-
-LINHA PINDORAMA
-• Pindorama Clássica (prata envelhecida) — 700ml
-• Pindorama Ouro (envelhecida em carvalho) — 700ml
-• Cobra Coral de jabuticaba (premium) — 700ml
-
-CONDIÇÕES COMERCIAIS
-• Frete CIF por nossa conta
-• 21 dias para pagar no primeiro pedido
-• Margem de revenda de 35% a 45% sobre o preço recomendado ao varejo
-• Material de ponto de venda (plaquinhas, listras e ficha de degustação) sem custo
-
-Para eu te enviar a tabela de preços atualizada e condições exclusivas para a ${c.contexto}, preciso apenas dos dados cadastrais:
-
-• Razão social e CNPJ
-• Endereço de entrega completo (rua, número, complemento, bairro, cidade, CEP)
-• Nome do responsável e WhatsApp para contato
-
-Assim que receber, monto a proposta e envio a tabela imediatamente.` + SIG;
-
-for (const c of quentes) {
-  const lead = leads.find((l) => l.name === c.name);
-  const texto = textoPadrao(c);
-  const assunto = `Pindorama — catálogo e tabela de preços para ${c.contexto}`;
-
-  await transporter.sendMail({
-    from: `"Gustavo - Pindorama" <${MAIL_USER}>`,
-    to: c.email,
-    subject: assunto,
-    text: texto
-  });
-  console.log('EMAIL OK: ' + c.email + ' (' + c.name + ')');
-
-  if (lead) {
-    lead.responded = true;
-    lead.respondedAt = hoje;
-    lead.propostaEnviada = hoje;
-    lead.hot = true;
-    lead.context = ((lead.context || '') + ' | PROPOSTA ENVIADA ' + hoje + ': catálogo + tabela de preços solicitados; aguardando cadastro (CNPJ + endereço)').trim();
-  }
+let transporter = null;
+function getTransporter() {
+  if (!MAIL_USER || !MAIL_PASS) throw new Error('GMAIL_USER e GMAIL_APP_PASSWORD sao obrigatorios (exceto --dry-run)');
+  if (!transporter) transporter = nodemailer.createTransport({ service: 'gmail', auth: { user: MAIL_USER, pass: MAIL_PASS } });
+  return transporter;
 }
 
-writeFileSync('leads-qualificados.json', JSON.stringify(leads, null, 2));
-console.log('LEADS ATUALIZADOS: 5 propostas comerciais enviadas');
+function primeiroNome(name, email) {
+  const n = String(name || '').trim() || String(email || '').split('@')[0];
+  return n.split(/\s+/)[0];
+}
+
+function texto(nome) {
+  return `Olá ${nome},
+
+Que bom seu retorno! Segue em anexo a apresentação completa da Pindorama.
+
+Resumo: cachaça artesanal produzida na Fazenda das Palmas, no Vale do Café (RJ), com cana própria, sistema de agrofloresta e fermentação natural. Nossa linha:
+- Prata (750ml, 40%): leve e frutada, ideal pura ou em drinks
+- Ouro (700ml, 42%): envelhecida em Amburana, com notas de especiarias, baunilha e mel
+- Cobra Coral (600ml, 39%): blend jovem com lotes escolhidos de outros alambiques
+
+Podemos marcar 15 min ou uma visita para eu apresentar os produtos e a tabela? Qual o melhor dia e horário para você?` + SIG;
+}
+
+let sent = 0;
+for (const item of fila) {
+  const email = String(item.email || '').trim();
+  if (!email) continue;
+  const nome = primeiroNome(item.name, email);
+  if (jaEnviados.has(email.toLowerCase())) {
+    console.log('JÁ ENVIADO (skip): ' + email);
+    continue;
+  }
+  if (dryRun) {
+    console.log(`DRYRUN apresentacao: ${item.name || nome} <${email}> | anexo ${pdf.length} bytes`);
+    continue;
+  }
+  if (!emailQuotaAvailable()) { console.log('QUOTA ESGOTADA — parando'); break; }
+  await getTransporter().sendMail({
+    from: `"Gustavo - Pindorama" <${MAIL_USER}>`,
+    to: email,
+    subject: `Pindorama — apresentação da linha (${nome})`,
+    text: texto(nome),
+    attachments: [{ filename: 'Apresentacao-Pindorama-2026.pdf', content: pdf, contentType: 'application/pdf' }]
+  });
+  recordEmailOutput();
+  log.push({ email, name: item.name || '', kind: 'apresentacao', at: new Date().toISOString() });
+  const lead = leads.find(l => String(l.email || '').toLowerCase() === email.toLowerCase());
+  if (lead) {
+    lead.apresentacaoEnviada = hoje;
+    lead.context = ((lead.context || '') + ` | APRESENTAÇÃO ENVIADA ${hoje}`).trim();
+  }
+  jaEnviados.add(email.toLowerCase());
+  console.log('APRESENTACAO OK: ' + (item.name || nome) + ' <' + email + '>');
+  sent++;
+}
+
+if (!dryRun) {
+  writeFileSync(LOG_PATH, JSON.stringify(log, null, 2));
+  if (leads.length) writeFileSync(leadsPath, JSON.stringify(leads, null, 2) + '\n');
+  console.log('Enviados: ' + sent);
+}
