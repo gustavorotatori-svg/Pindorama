@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T21:45:34.356Z",
+  "lastUpdate": "2026-12-19T04:38:36.763Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4072,
   "emails": {
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 522,
   "daily": [
-    {
-      "date": "2026-11-19",
-      "count": 30
-    },
     {
       "date": "2026-11-20",
       "count": 100
@@ -134,6 +130,10 @@
     {
       "date": "2026-12-18",
       "count": 6
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
     }
   ],
   "monthly": [
