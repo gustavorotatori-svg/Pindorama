@@ -20672,8 +20672,9 @@
     "phone": "2679-6378",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "ROTTEN BURGER BEER",
@@ -20685,8 +20686,9 @@
     "phone": "11 2625-1695 / 11948320415",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Flying Sushi",
@@ -20726,8 +20728,9 @@
     "phone": "11 99138-8331CAIO / 11932493607 DELIVERY / 36452333 /  97658-3554 DANIELA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Coringa Do Beco",
@@ -20752,8 +20755,9 @@
     "phone": "11 4329 7780",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "LA MUSIQUE",
@@ -20765,8 +20769,9 @@
     "phone": "3705-4500 / (11) 94530-9843 GABRIELE",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "GRAÇA MINEIRA",
@@ -20778,8 +20783,9 @@
     "phone": "11 5579 9686 / 999019686 SOMENTE DELIVERY",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "PIT´S BURGER",
@@ -20835,8 +20841,9 @@
     "phone": "11 993916415",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "A BRUNCHERIA",
@@ -20848,8 +20855,9 @@
     "phone": "11 2537-2599",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "SPADACCINO",
@@ -20861,8 +20869,9 @@
     "phone": "3032-8605 / 95593.0505 DELIVERY / 971750440 ROBERTO",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Takk├â┬© Cafe├î┬ü Sa├î┬âo Paulo",
@@ -20902,8 +20911,9 @@
     "phone": "4113-1152",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Morada’s Burguer",
@@ -20915,8 +20925,9 @@
     "phone": "11 99997-3578",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Mr. Cheney",
@@ -20942,8 +20953,9 @@
     "phone": "11 930281194",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Joe Robert Pixel",
@@ -20955,8 +20967,9 @@
     "phone": "11 976799797",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Viva Bem Orgânicos",
@@ -20968,8 +20981,9 @@
     "phone": "11 34227473",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-20"
   },
   {
     "name": "Mr. Cheney - Santo André",
@@ -67607,7 +67621,7 @@
     "date1": "2026-11-25"
   },
   {
-    "email1": false,
+    "email1": true,
     "email2": false,
     "email3": false,
     "emailVerified": true,
@@ -67624,7 +67638,8 @@
     "template": "consultivo",
     "website": "https://bluetree.com.br/hotel/blue-tree-premium-alphaville",
     "emailSource": "https://bluetree.com.br/hotel/blue-tree-premium-alphaville",
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "date1": "2026-12-20"
   },
   {
     "email1": true,
