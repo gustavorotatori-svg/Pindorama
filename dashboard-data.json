@@ -1,24 +1,20 @@
 {
-  "lastUpdate": "2026-12-20T21:20:11.380Z",
+  "lastUpdate": "2026-12-21T04:53:33.705Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4072,
   "emails": {
-    "email1": 2678,
+    "email1": 2713,
     "email2": 66,
     "email3": 0,
-    "total": 2744
+    "total": 2779
   },
   "whatsapp": {
     "today": 0,
     "total": 262
   },
   "responses": 9,
-  "pending": 522,
+  "pending": 521,
   "daily": [
-    {
-      "date": "2026-11-21",
-      "count": 9
-    },
     {
       "date": "2026-11-22",
       "count": 0
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-20",
+      "count": 35
+    },
+    {
+      "date": "2026-12-21",
       "count": 0
     }
   ],
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 924,
+      "email1": 959,
       "email2": 0,
       "email3": 0,
-      "total": 924
+      "total": 959
     }
   ],
   "topNeighborhoods": [
@@ -225,140 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Oficial Benedetto",
-      "type": "emporio",
-      "neighborhood": "S├úo Paulo",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-18"
-    },
-    {
-      "name": "Lelui Bar e Cozinha",
-      "type": "bar/restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-18"
-    },
-    {
-      "name": "Adega Alentejana",
-      "type": "emporio",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-18"
-    },
-    {
-      "name": "Ryo Gastronomia",
+      "name": "MEATS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-18"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Yorimichi Izakaya",
-      "type": "bar/restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-18"
-    },
-    {
-      "name": "Yubari",
+      "name": "ROTTEN BURGER BEER",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-18"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Evvai",
-      "type": "restaurante",
-      "neighborhood": "Pinheiros",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-17"
-    },
-    {
-      "name": "VIGGA BAR",
+      "name": "HAMBURGUINHO 1974",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-17"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Barletta Ristorante",
+      "name": "WeLovCakes",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-17"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Exquisito ! Bar",
+      "name": "LA MUSIQUE",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-17"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Bar da Zilda",
-      "type": "bar_restaurante_cachaca_cambuci",
-      "neighborhood": "Paranapiacaba",
-      "city": "Santo Andre",
+      "name": "GRAÇA MINEIRA",
+      "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-17"
+      "date1": "2026-12-20"
     },
     {
-      "name": "Premier Haus Brooklin",
-      "type": "churrascaria",
-      "neighborhood": "Brooklin",
-      "city": "Sao Paulo",
+      "name": "Fogo & Fuego",
+      "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-17"
+      "date1": "2026-12-20"
+    },
+    {
+      "name": "A BRUNCHERIA",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-20"
+    },
+    {
+      "name": "SPADACCINO",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-20"
+    },
+    {
+      "name": "BURDEGA HAMBURGUER",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-20"
+    },
+    {
+      "name": "Morada’s Burguer",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-20"
+    },
+    {
+      "name": "Calabreja - Lanches e Cervejas",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-20"
     }
   ],
   "funnel": {
     "leads": 4072,
-    "email1": 2678,
+    "email1": 2713,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 177,
+    "leads": 113,
     "emails": {
-      "email1": 177,
+      "email1": 113,
       "email2": 0,
       "email3": 0,
-      "total": 177,
+      "total": 113,
       "responses": 0
     }
   },
   "month": {
-    "leads": 924,
+    "leads": 959,
     "emails": {
-      "email1": 924,
+      "email1": 959,
       "email2": 0,
       "email3": 0,
-      "total": 924,
+      "total": 959,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2679,
+    "leads": 2714,
     "emails": {
-      "email1": 2678,
+      "email1": 2713,
       "email2": 66,
       "email3": 0,
-      "total": 2744,
+      "total": 2779,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4072,
     "emails": {
-      "email1": 2678,
+      "email1": 2713,
       "email2": 66,
       "email3": 0,
-      "total": 2744
+      "total": 2779
     },
     "responses": 9,
     "whatsapp": 262,
@@ -368,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2141,
-      "email1": 1543,
+      "email1": 1577,
       "responded": 1
     },
     {
@@ -464,7 +458,7 @@
     {
       "name": "hotel",
       "total": 16,
-      "email1": 14,
+      "email1": 15,
       "responded": 0
     },
     {
