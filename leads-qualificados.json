@@ -67809,5 +67809,53 @@
     "targetProfile": "A",
     "email1": true,
     "date1": "2026-12-18"
+  },
+  {
+    "name": "Willi Willie Bar",
+    "email": "contato@williwillie.com.br",
+    "type": "bar",
+    "context": "Bar de rock em São Paulo com drinks e caipirinhas; contato público no site.",
+    "site": "http://williwillie.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-22",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Loup Restaurante",
+    "email": "reservas@louprestaurante.com.br",
+    "type": "restaurante",
+    "context": "Restaurante no Jardim Paulistano (SP) com reservas por e-mail público.",
+    "site": "http://louprestaurante.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-22",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Florella Bistrô",
+    "email": "contato@florellabistro.com.br",
+    "type": "bistro",
+    "context": "Bistrô em São Paulo com reservas online; contato público no site.",
+    "site": "https://florellabistro.com/contato",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-22",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Rico Sabor",
+    "email": "atendimento@ricosabor.com.br",
+    "type": "restaurante",
+    "context": "Restaurante em Moema (SP) com reservas e atendimento; contato público no site.",
+    "site": "https://ricosabor.com.br/contato",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-22",
+    "mxVerified": true,
+    "targetProfile": "A"
   }
 ]
