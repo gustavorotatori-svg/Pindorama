@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22T13:45:13.932Z",
+  "lastUpdate": "2026-12-22T22:52:34.837Z",
   "sinceDate": "2026-08-02",
-  "totalLeads": 4072,
+  "totalLeads": 4076,
   "emails": {
-    "email1": 2713,
+    "email1": 2731,
     "email2": 66,
     "email3": 0,
-    "total": 2779
+    "total": 2797
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 0
+      "count": 18
     }
   ],
   "monthly": [
@@ -167,16 +167,16 @@
     },
     {
       "month": "2026-12",
-      "email1": 959,
+      "email1": 977,
       "email2": 0,
       "email3": 0,
-      "total": 959
+      "total": 977
     }
   ],
   "topNeighborhoods": [
     {
       "name": "Sem bairro",
-      "count": 2626
+      "count": 2630
     },
     {
       "name": "São Paulo",
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "MEATS",
+      "name": "Dita Cabrita",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "ROTTEN BURGER BEER",
+      "name": "Casa da Pizza",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "HAMBURGUINHO 1974",
+      "name": "WN FOOD TRUCK",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "WeLovCakes",
+      "name": "Grill Burger's - Interlagos",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "LA MUSIQUE",
+      "name": "100% Burger Sorocaba",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "GRAÇA MINEIRA",
+      "name": "JIM BURGER",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "Fogo & Fuego",
+      "name": "BURGER + PORTAL DO MORUMBI",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "A BRUNCHERIA",
+      "name": "Trigêmeos Burger",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "SPADACCINO",
+      "name": "PÉ DE FAVA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "BURDEGA HAMBURGUER",
+      "name": "AlTanur",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "Morada’s Burguer",
+      "name": "DE LA PAIX",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     },
     {
-      "name": "Calabreja - Lanches e Cervejas",
+      "name": "Fresh Cake Factory",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-20"
+      "date1": "2026-12-22"
     }
   ],
   "funnel": {
-    "leads": 4072,
-    "email1": 2713,
+    "leads": 4076,
+    "email1": 2731,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 96,
+    "leads": 114,
     "emails": {
-      "email1": 96,
+      "email1": 114,
       "email2": 0,
       "email3": 0,
-      "total": 96,
+      "total": 114,
       "responses": 0
     }
   },
   "month": {
-    "leads": 959,
+    "leads": 977,
     "emails": {
-      "email1": 959,
+      "email1": 977,
       "email2": 0,
       "email3": 0,
-      "total": 959,
+      "total": 977,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2714,
+    "leads": 2732,
     "emails": {
-      "email1": 2713,
+      "email1": 2731,
       "email2": 66,
       "email3": 0,
-      "total": 2779,
+      "total": 2797,
       "responses": 9
     }
   },
   "sinceBeginning": {
-    "leads": 4072,
+    "leads": 4076,
     "emails": {
-      "email1": 2713,
+      "email1": 2731,
       "email2": 66,
       "email3": 0,
-      "total": 2779
+      "total": 2797
     },
     "responses": 9,
     "whatsapp": 262,
@@ -361,14 +361,14 @@
   "segments": [
     {
       "name": "restaurante",
-      "total": 2141,
-      "email1": 1577,
+      "total": 2143,
+      "email1": 1593,
       "responded": 1
     },
     {
       "name": "bar",
-      "total": 621,
-      "email1": 598,
+      "total": 622,
+      "email1": 599,
       "responded": 0
     },
     {
@@ -967,6 +967,12 @@
     },
     {
       "name": "bar/rooftop",
+      "total": 1,
+      "email1": 1,
+      "responded": 0
+    },
+    {
+      "name": "bistro",
       "total": 1,
       "email1": 1,
       "responded": 0
