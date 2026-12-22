@@ -22393,8 +22393,9 @@
     "phone": "113868-2463 // 11 95637-9072",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "Casa da Pizza",
@@ -22406,8 +22407,9 @@
     "phone": "11 56686387",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "WN FOOD TRUCK",
@@ -22419,8 +22421,9 @@
     "phone": "9 4751-9558",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "Grill Burger's - Interlagos",
@@ -22432,8 +22435,9 @@
     "phone": "5666-4669 / 988258661",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "100% Burger Sorocaba",
@@ -22445,8 +22449,9 @@
     "phone": "N TEM",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "TUJUÍNA",
@@ -22472,8 +22477,9 @@
     "phone": "98613-3574 CARINA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "BURGER + PORTAL DO MORUMBI",
@@ -22485,8 +22491,9 @@
     "phone": "(11) 4858-5000 / 011 97275-7791 BRUNA / (11) 37721238",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "K'Pop Chicken",
@@ -22540,8 +22547,9 @@
     "phone": "11 93464-3180",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "WHITEBOX SMASHOUSE",
@@ -22611,8 +22619,9 @@
     "phone": "1196829-0676",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "AlTanur",
@@ -22624,8 +22633,9 @@
     "phone": "11 3227-0916 / (11) 984999909 loja",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "DE LA PAIX",
@@ -22637,8 +22647,9 @@
     "phone": "11 3666-9841 / 11 95334-1635 / 11 38054470 DIRETO",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "Fresh Cake Factory",
@@ -22650,8 +22661,9 @@
     "phone": "11 3311-6362 / 11995503501 Marcelo",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "MEDÍ",
@@ -22676,8 +22688,9 @@
     "phone": "11988439181 / 1198108-5887 (Dante)",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "BRÁZ ELETTRICA",
@@ -22857,8 +22870,9 @@
     "phone": "1191118-0025",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-22"
   },
   {
     "name": "Opera Ganache Alta Confeitaria",
@@ -67820,7 +67834,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-22",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-22"
   },
   {
     "name": "Loup Restaurante",
@@ -67832,7 +67848,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-22",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-22"
   },
   {
     "name": "Florella Bistrô",
@@ -67844,7 +67862,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-22",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-22"
   },
   {
     "name": "Rico Sabor",
@@ -67856,6 +67876,8 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-22",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-22"
   }
 ]
