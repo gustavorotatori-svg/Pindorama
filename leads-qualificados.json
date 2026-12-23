@@ -20749,8 +20749,9 @@
     "phone": "11985857294 LU├â┬ìSA",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "WeLovCakes",
@@ -21776,8 +21777,9 @@
     "phone": "11 2076-0712 / 83 986505779 ANTONIO N TEM WPP / 11 96160-0954 DELIVERY / 11 985601661 loja",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "ABRUZZI - RESTAURANTE",
@@ -21803,8 +21805,9 @@
     "phone": "11 3667-0744  /  11 2304-5094 / 2441-0322",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "JESUÍNO BRILHANTE",
@@ -21830,8 +21833,9 @@
     "phone": "11 4303-6454 / 1198767-3797 ANA CLAUDIA",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "SPOT",
@@ -21871,8 +21875,9 @@
     "phone": "112925-1157 / 1198201-5802",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Ecully Gastronomia",
