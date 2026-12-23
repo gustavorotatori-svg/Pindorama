@@ -68037,5 +68037,41 @@
     "emailVerifiedAt": "2026-12-23",
     "mxVerified": true,
     "targetProfile": "B"
+  },
+  {
+    "name": "Veloso Bar",
+    "email": "info@velosobar.com.br",
+    "type": "bar",
+    "context": "Bar icônico na Vila Mariana (SP), forte em caipirinha de cachaça e coxinha; contato público no site oficial.",
+    "site": "https://velosobar.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Trend Empório & Bebidas",
+    "email": "contato@emporiotrend.com.br",
+    "type": "emporio",
+    "context": "Empório sofisticado de bebidas no Morumbi (SP): vinhos, destilados, cervejas; contato público no site.",
+    "site": "https://emporiotrend.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "B"
+  },
+  {
+    "name": "Empório Vila Anália",
+    "email": "reservas@vilaanalia.com.br",
+    "type": "emporio",
+    "context": "Empório e espaço gastronômico da Grande São Paulo (Mogi das Cruzes) com centenas de rótulos de vinhos; contato público no site.",
+    "site": "https://vilaanalia.com.br/gastronomia/emporio-vila-analia",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "B"
   }
 ]
