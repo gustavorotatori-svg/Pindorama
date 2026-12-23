@@ -23430,8 +23430,9 @@
     "phone": "(11) 2364-5664 / 11 95190-9375",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Deodoro",
@@ -23457,8 +23458,9 @@
     "phone": "1199156-8300 / 11961655575 / 11 98475-5267 DANIEL",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Forno Fecchio",
@@ -23470,8 +23472,9 @@
     "phone": "1197969-3386",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "DOZZA",
@@ -23497,8 +23500,9 @@
     "phone": "1191488-2895 / 1199275-3209 / 11993098407 GEORGE",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Shahiya",
@@ -23585,8 +23589,9 @@
     "phone": "(11) 3766-9078 / 11 94568-3203 JO",
     "template": "consultivo",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Zillis Bar Lounge",
@@ -23654,8 +23659,9 @@
     "phone": "11 97690-0606/ 11991444416",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Notiê",
@@ -23723,8 +23729,9 @@
     "phone": "1196617-2326",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "AMMA CHOCOLATE CAFÉ",
@@ -23750,8 +23757,9 @@
     "phone": "11 914401004 thiago / 81987993987",
     "template": "prova_social",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Dumbo Finest Ice Cream & More",
@@ -23763,8 +23771,9 @@
     "phone": "N TEM",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "Art Esfiha",
@@ -23776,8 +23785,9 @@
     "phone": "(11) 3051-3992 / 11 3885-6711/ 1197539-4262 ROSA  HELENA / 11 98419.0094",
     "template": "pergunta",
     "website": "",
-    "email1": false,
-    "targetProfile": "C/D"
+    "email1": true,
+    "targetProfile": "C/D",
+    "date1": "2026-12-23"
   },
   {
     "name": "BICOL Korean Cuisine",
@@ -67919,7 +67929,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-23",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-23"
   },
   {
     "name": "Compa Bar e Restaurante",
@@ -67931,7 +67943,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-23",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-23"
   },
   {
     "name": "Hotel Panamby Bar",
@@ -67943,7 +67957,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-23",
     "mxVerified": true,
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "email1": true,
+    "date1": "2026-12-23"
   },
   {
     "name": "New Juice Distribuidora",
