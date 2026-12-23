@@ -1001,7 +1001,7 @@
     "neighborhood": "Tucuruvi",
     "type": "distribuidora",
     "address": "Av. Nova Cantareira, 330 - Tucuruvi",
-    "context": "Site oficial ativo e rastreado em agosto de 2026 publica operacao de distribuidora de bebidas online em Sao Paulo, endereco na Nova Cantareira, Tucuruvi, email empresarial e categoria de destilados. Fato: vende bebidas e destilados por canal online. Inferencia comercial: perfil com potencial de recompra e inclusao de cachaca no mix.",
+    "context": "Distribuidora de bebidas em São Paulo (Tucuruvi); contato público no site.",
     "template": "revenda",
     "phone": "(11) 2959-2659",
     "website": "https://freitasbebidas.com.br/",
@@ -1010,16 +1010,18 @@
     "email3": false,
     "emailVerified": true,
     "emailSource": "https://freitasbebidas.com.br/",
-    "emailVerifiedAt": "2026-11-17",
+    "emailVerifiedAt": "2026-12-23",
     "whatsappSent": true,
     "whatsappDate": "2026-10-20",
     "whatsappSource": "https://freitasbebidas.com.br/",
-    "targetProfile": "A/B",
+    "targetProfile": "B",
     "score": 14,
     "mxVerified": true,
     "emailFrozenUntil": null,
     "emailCycleClosed": false,
-    "date1": "2026-11-17"
+    "date1": "2026-11-17",
+    "site": "https://freitasbebidas.com.br",
+    "source": "site oficial"
   },
   {
     "name": "JG Bebidas",
@@ -1836,18 +1838,23 @@
     "targetProfile": "C/D"
   },
   {
-    "name": "Distribuidora Hideal",
+    "name": "Hideal Distribuidora",
     "email": "sac@distribuidorahideal.com.br",
     "neighborhood": "Jabaquara",
     "type": "distribuidora",
     "address": "Rua Alberto Sampaio, 147 - São Paulo - SP",
-    "context": "Nova União Distribuidora de Bebidas, atacadista de bebidas na zona sul",
+    "context": "Distribuidora de bebidas e snacks no atacado em SP; contato público no site.",
     "template": "consultivo",
     "website": "distribuidorahideal.com.br",
     "email1": false,
     "email2": false,
     "email3": false,
-    "targetProfile": "C/D"
+    "targetProfile": "B",
+    "site": "https://distribuidorahideal.com.br/contato",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true
   },
   {
     "name": "Pirâmides Distribuidora de Águas e Bebidas",
@@ -35025,11 +35032,11 @@
     "email": "contato@forcato.com.br",
     "type": "distribuidora",
     "city": "Guarulhos",
-    "context": "distribuidora de bebidas para pessoas jurídicas, atendendo adegas, bares e restaurantes na Grande São Paulo",
+    "context": "Distribuidora B2B de bebidas quentes em São Paulo; contato público no site.",
     "website": "https://www.forcato.com.br/",
     "emailVerified": true,
     "emailSource": "https://www.forcato.com.br/",
-    "emailVerifiedAt": "2026-10-13",
+    "emailVerifiedAt": "2026-12-23",
     "mxVerified": true,
     "neighborhood": "",
     "template": "revenda",
@@ -35039,10 +35046,12 @@
     "whatsappDate": "2026-08-22",
     "whatsappSource": "https://www.forcato.com.br/",
     "email3": false,
-    "targetProfile": "A/B",
+    "targetProfile": "B",
     "emailFrozenUntil": null,
     "emailCycleClosed": false,
-    "date1": "2026-11-14"
+    "date1": "2026-11-14",
+    "site": "https://forcato.com.br",
+    "source": "site oficial"
   },
   {
     "name": "Distribuidora de Bebidas JG",
@@ -35268,17 +35277,17 @@
     "date1": "2026-11-12"
   },
   {
-    "name": "New Cia Experience & Drinks",
+    "name": "New Cia Coquetelaria",
     "email": "contato@newcia.com.br",
-    "type": "bar",
+    "type": "coquetelaria",
     "neighborhood": "Pinheiros",
     "address": "Rua Henrique Schaumann, 286 - Pinheiros - Sao Paulo/SP",
-    "context": "Operacao de bares itinerantes de alto padrao com mais de 18 anos, especializada em coquetelaria para eventos sociais, corporativos e grandes shows.",
+    "context": "Coquetelaria clássica em Pinheiros (SP) com atendimento e orçamento; contato público no site.",
     "phone": "(11) 3675-6749",
     "website": "https://newcia.com.br/sobre/",
     "emailVerified": true,
     "emailSource": "https://newcia.com.br/sobre/",
-    "emailVerifiedAt": "2026-10-13",
+    "emailVerifiedAt": "2026-12-23",
     "template": "consultivo",
     "email1": true,
     "email2": false,
@@ -35286,8 +35295,11 @@
     "whatsappSent": true,
     "whatsappDate": "2026-09-05",
     "whatsappSource": "https://newcia.com.br/sobre/",
-    "targetProfile": "A/B",
-    "date1": "2026-11-01"
+    "targetProfile": "A",
+    "date1": "2026-11-01",
+    "site": "https://newcia.com.br/contato",
+    "source": "site oficial",
+    "mxVerified": true
   },
   {
     "name": "Feline Bartender",
@@ -67896,5 +67908,53 @@
     "targetProfile": "A",
     "email1": true,
     "date1": "2026-12-22"
+  },
+  {
+    "name": "Harrys Bar e Restaurante",
+    "email": "gerencia@harrysrestaurante.com.br",
+    "type": "bar/restaurante",
+    "context": "Bar e restaurante em São Paulo com gerência e reservas; contato público no site.",
+    "site": "https://harrysrestaurante.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Compa Bar e Restaurante",
+    "email": "eduardo@compabar.com.br",
+    "type": "bar/restaurante",
+    "context": "Bar e restaurante na Chácara Santo Antônio (SP); contato público no site.",
+    "site": "https://compabar.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Hotel Panamby Bar",
+    "email": "reservas.sp@panamby.com.br",
+    "type": "hotel",
+    "context": "Hotel em Barra Funda (SP) com bar e restaurante; reservas por e-mail público.",
+    "site": "https://lp.hotelpanambysaopaulo.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "B"
+  },
+  {
+    "name": "New Juice Distribuidora",
+    "email": "contato@newjuice.com.br",
+    "type": "distribuidora",
+    "context": "Distribuidora de bebidas em Vila Almeida (SP); contato público no site.",
+    "site": "https://newjuice.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-23",
+    "mxVerified": true,
+    "targetProfile": "B"
   }
 ]
