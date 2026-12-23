@@ -1,19 +1,19 @@
 {
-  "lastUpdate": "2026-12-23T13:26:55.270Z",
+  "lastUpdate": "2026-12-23T22:44:30.000Z",
   "sinceDate": "2026-08-02",
-  "totalLeads": 4076,
+  "totalLeads": 4083,
   "emails": {
-    "email1": 2748,
+    "email1": 2829,
     "email2": 66,
     "email3": 0,
-    "total": 2814
+    "total": 2895
   },
   "whatsapp": {
     "today": 0,
     "total": 262
   },
   "responses": 9,
-  "pending": 521,
+  "pending": 523,
   "daily": [
     {
       "date": "2026-11-24",
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 17
+      "count": 98
     }
   ],
   "monthly": [
@@ -167,16 +167,16 @@
     },
     {
       "month": "2026-12",
-      "email1": 994,
+      "email1": 1075,
       "email2": 0,
       "email3": 0,
-      "total": 994
+      "total": 1075
     }
   ],
   "topNeighborhoods": [
     {
       "name": "Sem bairro",
-      "count": 2630
+      "count": 2637
     },
     {
       "name": "São Paulo",
@@ -225,84 +225,84 @@
   ],
   "recentLeads": [
     {
-      "name": "mori chazeria",
+      "name": "Coringa Do Beco",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "ANIMUS",
+      "name": "Nakayama Sushi",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "Yǒng Dim Sum Bar",
+      "name": "JUN JAPANESE FOOD",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "THE PUNCH BAR",
+      "name": "Armaz├â┬®m do Espeto",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "Canto do Picuí",
+      "name": "GUSTA CAFÉ BAR E GASTRONOMIA",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "Marialva Cozinha Portuguesa",
+      "name": "ZOE SANDWICH SHOP",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "31 RESTAURANTE",
+      "name": "BURGER HAPPENS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "ConSentido",
+      "name": "OTUGUI Supermercado",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "BOCADA`S PIZZA SP",
+      "name": "BLUE NOTE S├â┬âO PAULO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "LANIKAI",
+      "name": "Izumi Sushi Tatuap├â┬®",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "Koa by Kauai",
+      "name": "MEDÍ",
       "type": "restaurante",
       "responded": false,
       "email1": true,
       "date1": "2026-12-23"
     },
     {
-      "name": "SELVAGEM",
+      "name": "PISTOR P├â┬âES ARTESANAIS",
       "type": "restaurante",
       "responded": false,
       "email1": true,
@@ -310,49 +310,49 @@
     }
   ],
   "funnel": {
-    "leads": 4076,
-    "email1": 2748,
+    "leads": 4083,
+    "email1": 2829,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 96,
+    "leads": 177,
     "emails": {
-      "email1": 96,
+      "email1": 177,
       "email2": 0,
       "email3": 0,
-      "total": 96,
+      "total": 177,
       "responses": 0
     }
   },
   "month": {
-    "leads": 994,
+    "leads": 1075,
     "emails": {
-      "email1": 994,
+      "email1": 1075,
       "email2": 0,
       "email3": 0,
-      "total": 994,
+      "total": 1075,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2749,
+    "leads": 2830,
     "emails": {
-      "email1": 2748,
+      "email1": 2829,
       "email2": 66,
       "email3": 0,
-      "total": 2814,
+      "total": 2895,
       "responses": 9
     }
   },
   "sinceBeginning": {
-    "leads": 4076,
+    "leads": 4083,
     "emails": {
-      "email1": 2748,
+      "email1": 2829,
       "email2": 66,
       "email3": 0,
-      "total": 2814
+      "total": 2895
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2143,
-      "email1": 1610,
+      "email1": 1685,
       "responded": 1
     },
     {
@@ -379,7 +379,7 @@
     },
     {
       "name": "distribuidora",
-      "total": 195,
+      "total": 196,
       "email1": 96,
       "responded": 1
     },
@@ -438,16 +438,16 @@
       "responded": 0
     },
     {
+      "name": "emporio",
+      "total": 25,
+      "email1": 21,
+      "responded": 0
+    },
+    {
       "name": "cervejaria",
       "total": 25,
       "email1": 21,
       "responded": 1
-    },
-    {
-      "name": "emporio",
-      "total": 23,
-      "email1": 19,
-      "responded": 0
     },
     {
       "name": "fabrica_biscoitos",
@@ -457,8 +457,8 @@
     },
     {
       "name": "hotel",
-      "total": 16,
-      "email1": 15,
+      "total": 17,
+      "email1": 16,
       "responded": 0
     },
     {
@@ -504,15 +504,15 @@
       "responded": 0
     },
     {
-      "name": "atacadista",
-      "total": 8,
-      "email1": 0,
+      "name": "bar/restaurante",
+      "total": 9,
+      "email1": 8,
       "responded": 0
     },
     {
-      "name": "bar/restaurante",
-      "total": 7,
-      "email1": 6,
+      "name": "atacadista",
+      "total": 8,
+      "email1": 0,
       "responded": 0
     },
     {
@@ -649,6 +649,12 @@
     },
     {
       "name": "bar_coquetelaria",
+      "total": 1,
+      "email1": 1,
+      "responded": 0
+    },
+    {
+      "name": "coquetelaria",
       "total": 1,
       "email1": 1,
       "responded": 0
