@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-24T13:34:03.328Z",
+  "lastUpdate": "2026-12-24T22:38:33.020Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4083,
   "emails": {
-    "email1": 2829,
+    "email1": 2918,
     "email2": 66,
     "email3": 0,
-    "total": 2895
+    "total": 2984
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 0
+      "count": 89
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 1075,
+      "email1": 1164,
       "email2": 0,
       "email3": 0,
-      "total": 1075
+      "total": 1164
     }
   ],
   "topNeighborhoods": [
@@ -225,134 +225,134 @@
   ],
   "recentLeads": [
     {
-      "name": "Coringa Do Beco",
+      "name": "Augustus Bar",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "Nakayama Sushi",
+      "name": "RESTAURANTE TEMPERO INDIANO",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "JUN JAPANESE FOOD",
+      "name": "13 da Yakuza",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "Armaz├â┬®m do Espeto",
+      "name": "Le Petit Gabriele",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "GUSTA CAFÉ BAR E GASTRONOMIA",
+      "name": "Rodizio de Hamburguer",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "ZOE SANDWICH SHOP",
+      "name": "TICANOS, Comida Mexicana",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "BURGER HAPPENS",
+      "name": "O Coyote",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "OTUGUI Supermercado",
+      "name": "Donuts Dahouse",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "BLUE NOTE S├â┬âO PAULO",
+      "name": "Mack’s Burger",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "Izumi Sushi Tatuap├â┬®",
+      "name": "Lo Sal Peruano",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "MEDÍ",
+      "name": "EXPEDITO BAR",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     },
     {
-      "name": "PISTOR P├â┬âES ARTESANAIS",
+      "name": "Sr Gelatto Gourmet",
       "type": "restaurante",
       "responded": false,
       "email1": true,
-      "date1": "2026-12-23"
+      "date1": "2026-12-24"
     }
   ],
   "funnel": {
     "leads": 4083,
-    "email1": 2829,
+    "email1": 2918,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 177,
+    "leads": 266,
     "emails": {
-      "email1": 177,
+      "email1": 266,
       "email2": 0,
       "email3": 0,
-      "total": 177,
+      "total": 266,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1075,
+    "leads": 1164,
     "emails": {
-      "email1": 1075,
+      "email1": 1164,
       "email2": 0,
       "email3": 0,
-      "total": 1075,
+      "total": 1164,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2830,
+    "leads": 2919,
     "emails": {
-      "email1": 2829,
+      "email1": 2918,
       "email2": 66,
       "email3": 0,
-      "total": 2895,
+      "total": 2984,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4083,
     "emails": {
-      "email1": 2829,
+      "email1": 2918,
       "email2": 66,
       "email3": 0,
-      "total": 2895
+      "total": 2984
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2143,
-      "email1": 1685,
+      "email1": 1774,
       "responded": 1
     },
     {
