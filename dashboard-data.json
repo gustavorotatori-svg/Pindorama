@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-25T13:25:05.752Z",
+  "lastUpdate": "2026-12-25T22:38:49.996Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4083,
   "emails": {
-    "email1": 2918,
+    "email1": 2929,
     "email2": 66,
     "email3": 0,
-    "total": 2984
+    "total": 2995
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0
+      "count": 11
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 1164,
+      "email1": 1175,
       "email2": 0,
       "email3": 0,
-      "total": 1164
+      "total": 1175
     }
   ],
   "topNeighborhoods": [
@@ -225,84 +225,84 @@
   ],
   "recentLeads": [
     {
+      "name": "GUERREIRO BURGUER",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Doceria La Rose",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Bar Guanabara",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "The buurger",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Churras do Gu",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Jabulanches",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Maninhos Steak House",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "HOJIRO SUSHI",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Comino Tex Mex Joint",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Restaurante A Candeia",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
+      "name": "Parrilla Del Carmem",
+      "type": "restaurante",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-25"
+    },
+    {
       "name": "Augustus Bar",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "RESTAURANTE TEMPERO INDIANO",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "13 da Yakuza",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Le Petit Gabriele",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Rodizio de Hamburguer",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "TICANOS, Comida Mexicana",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "O Coyote",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Donuts Dahouse",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Mack’s Burger",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Lo Sal Peruano",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "EXPEDITO BAR",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-24"
-    },
-    {
-      "name": "Sr Gelatto Gourmet",
       "type": "restaurante",
       "responded": false,
       "email1": true,
@@ -311,48 +311,48 @@
   ],
   "funnel": {
     "leads": 4083,
-    "email1": 2918,
+    "email1": 2929,
     "email2": 66,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 246,
+    "leads": 257,
     "emails": {
-      "email1": 246,
+      "email1": 257,
       "email2": 0,
       "email3": 0,
-      "total": 246,
+      "total": 257,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1164,
+    "leads": 1175,
     "emails": {
-      "email1": 1164,
+      "email1": 1175,
       "email2": 0,
       "email3": 0,
-      "total": 1164,
+      "total": 1175,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2919,
+    "leads": 2930,
     "emails": {
-      "email1": 2918,
+      "email1": 2929,
       "email2": 66,
       "email3": 0,
-      "total": 2984,
+      "total": 2995,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4083,
     "emails": {
-      "email1": 2918,
+      "email1": 2929,
       "email2": 66,
       "email3": 0,
-      "total": 2984
+      "total": 2995
     },
     "responses": 9,
     "whatsapp": 262,
@@ -362,7 +362,7 @@
     {
       "name": "restaurante",
       "total": 2143,
-      "email1": 1774,
+      "email1": 1785,
       "responded": 1
     },
     {
