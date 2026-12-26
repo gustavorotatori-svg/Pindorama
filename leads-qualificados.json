@@ -8231,10 +8231,11 @@
     "template": "consultivo",
     "website": "",
     "email1": true,
-    "email2": false,
+    "email2": true,
     "targetProfile": "C/D",
     "email3": false,
-    "date1": "2026-11-26"
+    "date1": "2026-11-26",
+    "date2": "2026-12-26"
   },
   {
     "name": "MOCOTÓ CAFÉ",
@@ -33775,7 +33776,9 @@
     "mxVerified": true,
     "emailSource": "https://barfigueiras.com.br/bar_figueiras.html",
     "city": "Santo André",
-    "date1": "2026-12-07"
+    "date1": "2026-12-07",
+    "email2": true,
+    "date2": "2026-12-26"
   },
   {
     "name": "Trip Food SP",
@@ -68190,7 +68193,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-26",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-26"
   },
   {
     "name": "Grupo Botequim São Paulo",
@@ -68202,7 +68207,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-26",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-26"
   },
   {
     "name": "Empório ABC Wine Bar",
@@ -68214,6 +68221,8 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-26",
     "mxVerified": true,
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "email1": true,
+    "date1": "2026-12-26"
   }
 ]
