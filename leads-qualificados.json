@@ -68179,5 +68179,41 @@
     "targetProfile": "B",
     "email1": true,
     "date1": "2026-12-23"
+  },
+  {
+    "name": "Bar do Zinho",
+    "email": "contato@bardozinho.com.br",
+    "type": "bar/restaurante",
+    "context": "Bar e restaurante típico paulistano na Vila Maria (SP) com drinks e double caipirinha às quintas; contato público no site.",
+    "site": "https://bardozinho.com.br/bdz",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-26",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Grupo Botequim São Paulo",
+    "email": "contato@grupobotequim.com.br",
+    "type": "bar",
+    "context": "Grupo de bares no Grande ABC e São Paulo com caipirinhas e operação forte em happy hour; contato público no site.",
+    "site": "https://botequimsaopaulo.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-26",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Empório ABC Wine Bar",
+    "email": "contato@emporioabcwinebar.com.br",
+    "type": "emporio",
+    "context": "Empório e wine bar sofisticado em Santo André (Grande SP) com +400 rótulos de vinhos, cachaças, whiskies e destilados; contato público.",
+    "site": "https://emporioabcwinebar.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-26",
+    "mxVerified": true,
+    "targetProfile": "B"
   }
 ]
