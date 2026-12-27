@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-27T19:32:25.147Z",
+  "lastUpdate": "2026-12-27T23:37:55.496Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4086,
   "emails": {
     "email1": 2933,
-    "email2": 68,
+    "email2": 70,
     "email3": 0,
-    "total": 3001
+    "total": 3003
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 1
+      "count": 3
     }
   ],
   "monthly": [
@@ -168,9 +168,9 @@
     {
       "month": "2026-12",
       "email1": 1179,
-      "email2": 2,
+      "email2": 4,
       "email3": 0,
-      "total": 1181
+      "total": 1183
     }
   ],
   "topNeighborhoods": [
@@ -313,27 +313,27 @@
   "funnel": {
     "leads": 4086,
     "email1": 2933,
-    "email2": 68,
+    "email2": 70,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 257,
+    "leads": 259,
     "emails": {
-      "email1": 257,
-      "email2": 2,
+      "email1": 259,
+      "email2": 4,
       "email3": 0,
-      "total": 259,
+      "total": 263,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1180,
+    "leads": 1182,
     "emails": {
-      "email1": 1180,
-      "email2": 2,
+      "email1": 1182,
+      "email2": 4,
       "email3": 0,
-      "total": 1182,
+      "total": 1186,
       "responses": 0
     }
   },
@@ -341,9 +341,9 @@
     "leads": 2934,
     "emails": {
       "email1": 2933,
-      "email2": 68,
+      "email2": 70,
       "email3": 0,
-      "total": 3001,
+      "total": 3003,
       "responses": 9
     }
   },
@@ -351,9 +351,9 @@
     "leads": 4086,
     "emails": {
       "email1": 2933,
-      "email2": 68,
+      "email2": 70,
       "email3": 0,
-      "total": 3001
+      "total": 3003
     },
     "responses": 9,
     "whatsapp": 262,
