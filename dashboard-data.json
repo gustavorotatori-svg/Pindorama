@@ -1,19 +1,19 @@
 {
-  "lastUpdate": "2026-12-27T12:55:19.726Z",
+  "lastUpdate": "2026-12-27T21:59:51.250Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4086,
   "emails": {
-    "email1": 2932,
-    "email2": 68,
+    "email1": 2933,
+    "email2": 70,
     "email3": 0,
-    "total": 3000
+    "total": 3003
   },
   "whatsapp": {
     "today": 0,
     "total": 262
   },
   "responses": 9,
-  "pending": 523,
+  "pending": 522,
   "daily": [
     {
       "date": "2026-11-28",
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 0
+      "count": 3
     }
   ],
   "monthly": [
@@ -167,10 +167,10 @@
     },
     {
       "month": "2026-12",
-      "email1": 1178,
-      "email2": 2,
+      "email1": 1179,
+      "email2": 4,
       "email3": 0,
-      "total": 1180
+      "total": 1183
     }
   ],
   "topNeighborhoods": [
@@ -224,6 +224,14 @@
     }
   ],
   "recentLeads": [
+    {
+      "name": "Cachacaria SP",
+      "type": "loja_bebidas",
+      "neighborhood": "Centro Historico",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-27"
+    },
     {
       "name": "Bar do Zinho",
       "type": "bar/restaurante",
@@ -300,59 +308,52 @@
       "responded": false,
       "email1": true,
       "date1": "2026-12-25"
-    },
-    {
-      "name": "Comino Tex Mex Joint",
-      "type": "restaurante",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-25"
     }
   ],
   "funnel": {
     "leads": 4086,
-    "email1": 2932,
-    "email2": 68,
+    "email1": 2933,
+    "email2": 70,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 256,
+    "leads": 259,
     "emails": {
-      "email1": 256,
-      "email2": 2,
+      "email1": 259,
+      "email2": 4,
       "email3": 0,
-      "total": 258,
+      "total": 263,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1179,
+    "leads": 1182,
     "emails": {
-      "email1": 1179,
-      "email2": 2,
+      "email1": 1182,
+      "email2": 4,
       "email3": 0,
-      "total": 1181,
+      "total": 1186,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2933,
+    "leads": 2934,
     "emails": {
-      "email1": 2932,
-      "email2": 68,
+      "email1": 2933,
+      "email2": 70,
       "email3": 0,
-      "total": 3000,
+      "total": 3003,
       "responses": 9
     }
   },
   "sinceBeginning": {
     "leads": 4086,
     "emails": {
-      "email1": 2932,
-      "email2": 68,
+      "email1": 2933,
+      "email2": 70,
       "email3": 0,
-      "total": 3000
+      "total": 3003
     },
     "responses": 9,
     "whatsapp": 262,
@@ -482,7 +483,7 @@
     {
       "name": "loja_bebidas",
       "total": 14,
-      "email1": 1,
+      "email1": 2,
       "responded": 0
     },
     {
