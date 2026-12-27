@@ -10216,9 +10216,10 @@
     "template": "pergunta",
     "website": "",
     "email1": true,
-    "email2": false,
+    "email2": true,
     "targetProfile": "C/D",
-    "date1": "2026-11-27"
+    "date1": "2026-11-27",
+    "date2": "2026-12-27"
   },
   {
     "name": "PICCOLO",
