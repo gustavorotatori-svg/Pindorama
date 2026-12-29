@@ -68270,5 +68270,29 @@
     "targetProfile": "A",
     "email1": true,
     "date1": "2026-12-29"
+  },
+  {
+    "name": "Tropikall Bar",
+    "email": "tropikallbar@gmail.com",
+    "type": "bar",
+    "context": "Bar na Vila Madalena (SP) com coquetelaria/caipirinhas e drinks autorais, happy hour e musica ao vivo; contato publico no site.",
+    "site": "https://bartropikall.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Bar do Baixo",
+    "email": "baixo.girassol@gmail.com",
+    "type": "bar",
+    "context": "Bar na Vila Madalena/Pinheiros (SP) com samba ao vivo e caipirinhas; contato publico listado.",
+    "site": "https://www.instagram.com/bardobaixo/",
+    "source": "BaresSP/Instagram",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
   }
 ]
