@@ -68309,7 +68309,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-29",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-29"
   },
   {
     "name": "Cachaçaria Central",
@@ -68321,7 +68323,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-29",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-29"
   },
   {
     "name": "Água Doce Cachaçaria Guarulhos",
@@ -68333,7 +68337,9 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-29",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-29"
   },
   {
     "name": "Mandacaru Cachaçaria",
@@ -68345,6 +68351,8 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-29",
     "mxVerified": true,
-    "targetProfile": "A"
+    "targetProfile": "A",
+    "email1": true,
+    "date1": "2026-12-29"
   }
 ]
