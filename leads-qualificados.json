@@ -68298,5 +68298,53 @@
     "targetProfile": "A",
     "email1": true,
     "date1": "2026-12-29"
+  },
+  {
+    "name": "Cachaça Oryx",
+    "email": "alo@cachacaoryx.com",
+    "type": "bar",
+    "context": "Bar/restaurante e loja de cachaça em Santo André (Grande SP), foco em cachaças e coquetelaria; contato público no site.",
+    "site": "https://www.cachacaoryx.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Cachaçaria Central",
+    "email": "contato@cachacariacentral.com.br",
+    "type": "bar",
+    "context": "Cachaçaria/boteco em Santo André (ABC/Grande SP), foco em cachaças e petiscos; contato público no site.",
+    "site": "https://www.cachacariacentral.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Água Doce Cachaçaria Guarulhos",
+    "email": "guarulhos@aguadoce.com.br",
+    "type": "bar",
+    "context": "Cachaçaria em Guarulhos (Grande SP) com cardápio de cachaças e caipirinhas; e-mail público da unidade.",
+    "site": "https://www.aguadoce.com.br",
+    "source": "site/listagem oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
+  },
+  {
+    "name": "Mandacaru Cachaçaria",
+    "email": "contato@mandacarucachacaria.com.br",
+    "type": "bar",
+    "context": "Restaurante e cachaçaria em Guarulhos (Grande SP) com carta de cachaças e coquetéis; contato público no site.",
+    "site": "https://mandacarucachacaria.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
   }
 ]
