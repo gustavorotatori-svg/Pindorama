@@ -68227,5 +68227,17 @@
     "targetProfile": "B",
     "email1": true,
     "date1": "2026-12-26"
+  },
+  {
+    "name": "Empório Santo Expedito",
+    "email": "contato@emporiosantoexpedito.com.br",
+    "type": "emporio",
+    "context": "Empório gourmet em Campo Belo (Zona Sul, SP) com azeites, queijos, vinhos, grãos e mercearia fina; contato público no site.",
+    "site": "https://www.emporiosantoexpedito.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "B"
   }
 ]
