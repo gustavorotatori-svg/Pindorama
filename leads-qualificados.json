@@ -67105,7 +67105,7 @@
   },
   {
     "email1": true,
-    "email2": false,
+    "email2": true,
     "email3": false,
     "emailVerified": true,
     "emailVerifiedAt": "2026-11-18",
@@ -67121,7 +67121,8 @@
     "website": "https://www.pedemanga.com.br/",
     "emailSource": "https://www.pedemanga.com.br/coquetelaria/",
     "targetProfile": "A",
-    "date1": "2026-12-17"
+    "date1": "2026-12-17",
+    "date2": "2026-12-29"
   },
   {
     "email1": true,
