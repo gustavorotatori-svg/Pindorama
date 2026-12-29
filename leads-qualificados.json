@@ -68241,5 +68241,29 @@
     "targetProfile": "B",
     "email1": true,
     "date1": "2026-12-29"
+  },
+  {
+    "name": "Adega Pelotas",
+    "email": "contato@adegapelotas.com.br",
+    "type": "emporio",
+    "context": "Emporio Adega Pelotas (Vila Mariana, SP): vinhos, cervejas e destilados; loja com espaço para eventos; contato público no site/LinkedIn.",
+    "site": "https://www.adegapelotas.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "B"
+  },
+  {
+    "name": "Copacabana Bar",
+    "email": "contato@copacabanabar.com.br",
+    "type": "bar",
+    "context": "Bar no Tatuapé (SP) inspirado em botequins cariocas; caipirinhas, batidas e coquetelaria; contato público no site.",
+    "site": "https://copacabanabar.com.br",
+    "source": "site oficial",
+    "emailVerified": true,
+    "emailVerifiedAt": "2026-12-29",
+    "mxVerified": true,
+    "targetProfile": "A"
   }
 ]
