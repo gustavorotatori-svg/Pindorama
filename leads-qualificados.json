@@ -68238,6 +68238,8 @@
     "emailVerified": true,
     "emailVerifiedAt": "2026-12-29",
     "mxVerified": true,
-    "targetProfile": "B"
+    "targetProfile": "B",
+    "email1": true,
+    "date1": "2026-12-29"
   }
 ]
