@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-30T11:41:24.303Z",
+  "lastUpdate": "2026-12-30T19:18:02.259Z",
   "sinceDate": "2026-08-02",
-  "totalLeads": 4095,
+  "totalLeads": 4096,
   "emails": {
-    "email1": 2942,
+    "email1": 2943,
     "email2": 71,
     "email3": 0,
-    "total": 3013
+    "total": 3014
   },
   "whatsapp": {
     "today": 0,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 0
+      "count": 1
     }
   ],
   "monthly": [
@@ -167,16 +167,16 @@
     },
     {
       "month": "2026-12",
-      "email1": 1188,
+      "email1": 1189,
       "email2": 5,
       "email3": 0,
-      "total": 1193
+      "total": 1194
     }
   ],
   "topNeighborhoods": [
     {
       "name": "Sem bairro",
-      "count": 2649
+      "count": 2650
     },
     {
       "name": "São Paulo",
@@ -224,6 +224,13 @@
     }
   ],
   "recentLeads": [
+    {
+      "name": "Barnabé Restaurante & Cachaçaria",
+      "type": "bar",
+      "responded": false,
+      "email1": true,
+      "date1": "2026-12-30"
+    },
     {
       "name": "Empório Santo Expedito",
       "type": "emporio",
@@ -301,59 +308,52 @@
       "responded": false,
       "email1": true,
       "date1": "2026-12-26"
-    },
-    {
-      "name": "Grupo Botequim São Paulo",
-      "type": "bar",
-      "responded": false,
-      "email1": true,
-      "date1": "2026-12-26"
     }
   ],
   "funnel": {
-    "leads": 4095,
-    "email1": 2942,
+    "leads": 4096,
+    "email1": 2943,
     "email2": 71,
     "email3": 0,
     "responded": 9
   },
   "week": {
-    "leads": 216,
+    "leads": 217,
     "emails": {
-      "email1": 216,
+      "email1": 217,
       "email2": 5,
       "email3": 0,
-      "total": 221,
+      "total": 222,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1191,
+    "leads": 1192,
     "emails": {
-      "email1": 1191,
+      "email1": 1192,
       "email2": 5,
       "email3": 0,
-      "total": 1196,
+      "total": 1197,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2943,
+    "leads": 2944,
     "emails": {
-      "email1": 2942,
+      "email1": 2943,
       "email2": 71,
       "email3": 0,
-      "total": 3013,
+      "total": 3014,
       "responses": 9
     }
   },
   "sinceBeginning": {
-    "leads": 4095,
+    "leads": 4096,
     "emails": {
-      "email1": 2942,
+      "email1": 2943,
       "email2": 71,
       "email3": 0,
-      "total": 3013
+      "total": 3014
     },
     "responses": 9,
     "whatsapp": 262,
@@ -368,8 +368,8 @@
     },
     {
       "name": "bar",
-      "total": 630,
-      "email1": 607,
+      "total": 631,
+      "email1": 608,
       "responded": 0
     },
     {
