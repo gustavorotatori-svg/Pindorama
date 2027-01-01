@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T23:19:27.276Z",
+  "lastUpdate": "2027-01-01T06:06:06.430Z",
   "sinceDate": "2026-08-02",
   "totalLeads": 4096,
   "emails": {
@@ -15,10 +15,6 @@
   "responses": 9,
   "pending": 522,
   "daily": [
-    {
-      "date": "2026-12-02",
-      "count": 84
-    },
     {
       "date": "2026-12-03",
       "count": 100
@@ -133,6 +129,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
@@ -318,33 +318,33 @@
     "responded": 9
   },
   "week": {
-    "leads": 119,
+    "leads": 30,
     "emails": {
-      "email1": 119,
+      "email1": 30,
       "email2": 5,
       "email3": 0,
-      "total": 124,
+      "total": 35,
       "responses": 0
     }
   },
   "month": {
-    "leads": 1192,
+    "leads": 0,
     "emails": {
-      "email1": 1192,
-      "email2": 5,
+      "email1": 0,
+      "email2": 0,
       "email3": 0,
-      "total": 1197,
+      "total": 0,
       "responses": 0
     }
   },
   "year": {
-    "leads": 2944,
+    "leads": 0,
     "emails": {
-      "email1": 2943,
-      "email2": 71,
+      "email1": 0,
+      "email2": 0,
       "email3": 0,
-      "total": 3014,
-      "responses": 9
+      "total": 0,
+      "responses": 0
     }
   },
   "sinceBeginning": {
